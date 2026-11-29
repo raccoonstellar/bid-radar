@@ -72,39 +72,6 @@
 "fetchedOn":"2026-10-24"
 },
 {
-"id":"R26BD00285426",
-"name":"한국해양과학기술원 연구·행정 지원 AI Agent 개발 및 적용",
-"inst":"한국해양과학기술원",
-"order":"한국해양과학기술원",
-"amount":150000000,
-"rgst":"2026-10-15 15:31",
-"opnClse":"2026-10-20 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"이소명",
-"tel":"051-664-9143",
-"dlvr":"",
-"dlvrDays":150,
-"div":"일반용역",
-"chg":"2026-10-15 15:31",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00285426",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00285426&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":15,
-"keywords":[
-"Agent",
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-16"
-},
-{
 "id":"R26BD00286939",
 "name":"ISTANS 인공지능 챗봇 구축 사업",
 "inst":"산업연구원",
