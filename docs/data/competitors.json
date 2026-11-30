@@ -1,5 +1,123 @@
 [
 {
+"id":"R26BK01808565-000",
+"kind":"용역",
+"name":"한국 영화 IP「서편제」생성형 AI 기반 장편 애니메이션 제작 용역",
+"inst":"동서대학교산학협력단",
+"winner":"주식회사 스튜디오메타케이",
+"amount":81000000,
+"budget":0,
+"rate":100.0,
+"rateEst":null,
+"bidders":3,
+"score":13,
+"bucket":"DROP",
+"fit":"소액(0.81억 < 1억)",
+"date":"2026-11-30",
+"result":"낙찰",
+"tag":"competitor",
+"fetchedOn":"2026-12-01",
+"raw":{
+"bidwinnrNm":"주식회사 스튜디오메타케이",
+"sucsfbidAmt":"81000000",
+"sucsfbidRate":"100"
+}
+},
+{
+"id":"R26BK01813493-000",
+"kind":"용역",
+"name":"NHU AX 기반 초개인화 학습생태계 구축 용역",
+"inst":"농협대학교 산학협력단",
+"winner":"주식회사 씨오씨씨",
+"amount":55000000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":4,
+"score":13,
+"bucket":"DROP",
+"fit":"소액(0.55억 < 1억)",
+"date":"2026-11-30",
+"result":"낙찰",
+"tag":"competitor",
+"fetchedOn":"2026-12-01",
+"raw":{
+"bidwinnrNm":"주식회사 씨오씨씨",
+"sucsfbidAmt":"55000000"
+}
+},
+{
+"id":"R26BK01861912-000",
+"kind":"용역",
+"name":"AI완전자율운항선박 기술개발사업 통합사업단 홈페이지 구축",
+"inst":"한국해양과학기술원 부설 선박해양플랜트연구소",
+"winner":"와이브릿지(주)",
+"amount":42000000,
+"budget":0,
+"rate":99.53,
+"rateEst":null,
+"bidders":1,
+"score":10,
+"bucket":"DROP",
+"fit":"소액(0.42억 < 1억)",
+"date":"2026-11-30",
+"result":"낙찰",
+"tag":"competitor",
+"fetchedOn":"2026-12-01",
+"raw":{
+"bidwinnrNm":"와이브릿지(주)",
+"sucsfbidAmt":"42000000",
+"sucsfbidRate":"99.526"
+}
+},
+{
+"id":"R26BK01826952-000",
+"kind":"용역",
+"name":"﻿「디지털 제품 여권(DPP) 설계 (DPP 기술 개발)」 용역 (광주첨단 스마트그린 AX실증산단 구축사업)",
+"inst":"주식회사 레플러스",
+"winner":"주식회사 아미텍",
+"amount":64900000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":2,
+"score":13,
+"bucket":"DROP",
+"fit":"소액(0.65억 < 1억)",
+"date":"2026-11-30",
+"result":"낙찰",
+"tag":"competitor",
+"fetchedOn":"2026-12-01",
+"raw":{
+"bidwinnrNm":"주식회사 아미텍",
+"sucsfbidAmt":"64900000"
+}
+},
+{
+"id":"R26BK01861527-000",
+"kind":"용역",
+"name":"[앵커사업] AI 공공혁신 CHALLENGE 2026 운영 용역",
+"inst":"연세대학교 미래캠퍼스",
+"winner":"원주진로지원센터 이룸협동조합",
+"amount":20235000,
+"budget":0,
+"rate":95.0,
+"rateEst":null,
+"bidders":1,
+"score":9,
+"bucket":"DROP",
+"fit":"소액(0.20억 < 1억)",
+"date":"2026-11-30",
+"result":"낙찰",
+"tag":"competitor",
+"fetchedOn":"2026-12-01",
+"raw":{
+"bidwinnrNm":"원주진로지원센터 이룸협동조합",
+"sucsfbidAmt":"20235000",
+"sucsfbidRate":"95"
+}
+},
+{
 "id":"R26BK01665320-000",
 "kind":"용역",
 "name":"DGIST 산업AX혁신허브 조성사업 설계 용역",
@@ -92,6 +210,29 @@
 "bidwinnrNm":"주식회사 제이디원",
 "sucsfbidAmt":"23200000",
 "sucsfbidRate":"100"
+}
+},
+{
+"id":"R26BK01820347-000",
+"kind":"용역",
+"name":"전자제어 제품 펌웨어 및 수리이력 통합관리 AX 솔루션 개발 용역",
+"inst":"재단법인 경남테크노파크",
+"winner":"씨맥스 주식회사",
+"amount":47500000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":2,
+"score":13,
+"bucket":"DROP",
+"fit":"소액(0.47억 < 1억)",
+"date":"2026-11-26",
+"result":"낙찰",
+"tag":"competitor",
+"fetchedOn":"2026-12-01",
+"raw":{
+"bidwinnrNm":"씨맥스 주식회사",
+"sucsfbidAmt":"47500000"
 }
 },
 {
@@ -283,6 +424,29 @@
 "raw":{
 "bidwinnrNm":"(주)티에스엘",
 "sucsfbidAmt":"264670000"
+}
+},
+{
+"id":"R26BK01780436-000",
+"kind":"용역",
+"name":"지능형 포렌식센터 프라이빗 클라우드 도입 및 구축",
+"inst":"한국인터넷진흥원",
+"winner":"주식회사 진인프라",
+"amount":2996400000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":2,
+"score":11,
+"bucket":"OPEN",
+"fit":"키워드 적합",
+"date":"2026-11-24",
+"result":"낙찰",
+"tag":"competitor",
+"fetchedOn":"2026-12-01",
+"raw":{
+"bidwinnrNm":"주식회사 진인프라",
+"sucsfbidAmt":"2996400000"
 }
 },
 {

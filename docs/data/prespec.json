@@ -175,44 +175,6 @@
 "fetchedOn":"2026-11-06"
 },
 {
-"id":"R26BD00285841",
-"name":"2027~2028년 AI 민원상담시스템 유지관리 용역",
-"inst":"서울특별시 서울아리수본부",
-"order":"서울특별시 서울아리수본부",
-"amount":756482000,
-"rgst":"2026-10-16 10:45",
-"opnClse":"2026-10-21 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"정영희",
-"tel":"02-3146-1555",
-"dlvr":"2028-12-31 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-16 10:47",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00285841",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00285841&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00285841&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":14,
-"keywords":[
-"상담",
-"민원",
-"AI"
-],
-"position":"단독 가능 — 실적요건 50% 기준이면 통과, 100%면 컨소 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-17"
-},
-{
 "id":"R26BD00307684",
 "name":"외부 상용 AI 연계 및 AI Agent 구축을 위한 생성형 AI 플랫폼 고도화 사업 용역",
 "inst":"(주)한국가스기술공사",
@@ -242,36 +204,41 @@
 "fetchedOn":"2026-11-28"
 },
 {
-"id":"R26BD00285952",
-"name":"「AICC 도입방안 수립 컨설팅」",
-"inst":"국민연금공단",
-"order":"국민연금공단",
-"amount":251000000,
-"rgst":"2026-10-16 13:50",
-"opnClse":"2026-10-23 18:00",
+"id":"R26BD00308707",
+"name":"대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
+"inst":"영남이공대학교",
+"order":"영남이공대학교",
+"amount":726000000,
+"rgst":"2026-11-30 14:09",
+"opnClse":"2026-12-05 23:59",
 "bidNos":[],
-"sw":"Y",
-"ofcl":"이우림",
-"tel":"",
-"dlvr":"2026-10-23 00:00",
+"sw":"N",
+"ofcl":"반병탁",
+"tel":"053-650-9163",
+"dlvr":"2027-07-30 00:00",
 "dlvrDays":0,
 "div":"일반용역",
-"chg":"2026-10-16 13:50",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00285952",
+"chg":"2026-11-30 14:09",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00308707",
 "files":[
 {
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00285952&fileType=BFDTL&fileSeq=4",
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00308707&fileType=BFDTL&fileSeq=1",
 "name":"사전규격 첨부 1"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00308707&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 2"
 }
 ],
 "bucket":"OPEN",
 "reason":"키워드 적합",
-"score":13,
+"score":14,
 "keywords":[
-"AICC"
+"생성형",
+"AI"
 ],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-17"
+"position":"단독 가능 — 실적요건 50% 기준이면 통과, 100%면 컨소 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-01"
 },
 {
 "id":"R26BD00291461",
@@ -1783,5 +1750,37 @@
 ],
 "position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
 "fetchedOn":"2026-11-27"
+},
+{
+"id":"R26BD00308492",
+"name":"미래교원 역량 강화를 위한 ｢AI 마이크로티칭 랩｣ 1단계 구축 사업",
+"inst":"부산대학교",
+"order":"조달청 부산지방조달청",
+"amount":205376750,
+"rgst":"2026-11-30 09:10",
+"opnClse":"2026-12-05 23:59",
+"bidNos":[],
+"sw":"Y",
+"ofcl":"윤태영",
+"tel":"070-4056-6581",
+"dlvr":"2027-02-28 00:00",
+"dlvrDays":0,
+"div":"일반용역",
+"chg":"2026-11-30 09:10",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00308492",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00308492&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-01"
 }
 ]
