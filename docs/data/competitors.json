@@ -21,7 +21,10 @@
 "bidwinnrNm":"주식회사 스튜디오메타케이",
 "sucsfbidAmt":"81000000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01813493-000",
@@ -44,7 +47,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 씨오씨씨",
 "sucsfbidAmt":"55000000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01861912-000",
@@ -68,7 +74,10 @@
 "bidwinnrNm":"와이브릿지(주)",
 "sucsfbidAmt":"42000000",
 "sucsfbidRate":"99.526"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01826952-000",
@@ -91,7 +100,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 아미텍",
 "sucsfbidAmt":"64900000"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01861527-000",
@@ -115,7 +127,10 @@
 "bidwinnrNm":"원주진로지원센터 이룸협동조합",
 "sucsfbidAmt":"20235000",
 "sucsfbidRate":"95"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01665320-000",
@@ -138,7 +153,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 범건축종합건축사사무소",
 "sucsfbidAmt":"0"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01849260-000",
@@ -162,7 +180,10 @@
 "bidwinnrNm":"에이비비로보틱스코리아 유한회사",
 "sucsfbidAmt":"143000000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01842499-000",
@@ -186,7 +207,10 @@
 "bidwinnrNm":"주식회사 아이모션",
 "sucsfbidAmt":"22000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01847961-000",
@@ -210,7 +234,10 @@
 "bidwinnrNm":"주식회사 제이디원",
 "sucsfbidAmt":"23200000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01820347-000",
@@ -233,7 +260,10 @@
 "raw":{
 "bidwinnrNm":"씨맥스 주식회사",
 "sucsfbidAmt":"47500000"
-}
+},
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01852200-000",
@@ -257,7 +287,10 @@
 },
 "score":13,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01850866-000",
@@ -281,7 +314,10 @@
 "bidwinnrNm":"주식회사 인텍코포레이션",
 "sucsfbidAmt":"270700000",
 "sucsfbidRate":"99.969"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01852043-000",
@@ -305,7 +341,10 @@
 "bidwinnrNm":"주식회사 잇츠센서",
 "sucsfbidAmt":"83600000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01844654-000",
@@ -329,7 +368,10 @@
 },
 "score":15,
 "bucket":"DROP",
-"fit":"소액(0.18억 < 1억)"
+"fit":"소액(0.18억 < 1억)",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01841029-000",
@@ -353,7 +395,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.88억 < 1억)"
+"fit":"소액(0.88억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"국방·치안·안전"
 },
 {
 "id":"R26BK01848324-000",
@@ -377,7 +422,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.37억 < 1억)"
+"fit":"소액(0.37억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01839383-000",
@@ -401,7 +449,10 @@
 },
 "score":13,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01807034-000",
@@ -424,7 +475,10 @@
 "raw":{
 "bidwinnrNm":"(주)티에스엘",
 "sucsfbidAmt":"264670000"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01780436-000",
@@ -447,7 +501,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 진인프라",
 "sucsfbidAmt":"2996400000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01796464-000",
@@ -471,7 +528,10 @@
 },
 "score":15,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01847358-000",
@@ -495,7 +555,10 @@
 },
 "score":15,
 "bucket":"DROP",
-"fit":"소액(0.45억 < 1억)"
+"fit":"소액(0.45억 < 1억)",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01848751-000",
@@ -519,7 +582,10 @@
 },
 "score":10,
 "bucket":"DROP",
-"fit":"소액(0.20억 < 1억)"
+"fit":"소액(0.20억 < 1억)",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01834017-000",
@@ -543,7 +609,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.13억 < 1억)"
+"fit":"소액(0.13억 < 1억)",
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01800009-000",
@@ -566,7 +635,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 크림소프트",
 "sucsfbidAmt":"99800000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01780002-000",
@@ -589,7 +661,10 @@
 },
 "score":13,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01802380-000",
@@ -612,7 +687,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 케이티",
 "sucsfbidAmt":"30000080"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01765824-000",
@@ -635,7 +713,10 @@
 },
 "score":15,
 "bucket":"DROP",
-"fit":"소액(0.95억 < 1억)"
+"fit":"소액(0.95억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01828510-000",
@@ -659,7 +740,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.08억 < 1억)"
+"fit":"소액(0.08억 < 1억)",
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01831293-000",
@@ -683,7 +767,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.87억 < 1억)"
+"fit":"소액(0.87억 < 1억)",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"기타"
 },
 {
 "id":"R26BK01819479-000",
@@ -707,7 +794,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"저점(9) Fit2"
+"fit":"저점(9) Fit2",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01791366-000",
@@ -730,7 +820,10 @@
 },
 "score":12,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01795517-000",
@@ -753,7 +846,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"저점(9) Fit2"
+"fit":"저점(9) Fit2",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01797064-000",
@@ -776,7 +872,10 @@
 "raw":{
 "bidwinnrNm":"(주)디지캡",
 "sucsfbidAmt":"95700000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01802851-000",
@@ -799,7 +898,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 케이에스씨",
 "sucsfbidAmt":"152475000"
-}
+},
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육"
 },
 {
 "id":"R26BK01779858-000",
@@ -822,7 +924,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"저점(9) Fit4"
+"fit":"저점(9) Fit4",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01824348-000",
@@ -846,7 +951,10 @@
 },
 "score":15,
 "bucket":"DROP",
-"fit":"소액(0.14억 < 1억)"
+"fit":"소액(0.14억 < 1억)",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01790310-001",
@@ -869,7 +977,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.99억 < 1억)"
+"fit":"소액(0.99억 < 1억)",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01792917-000",
@@ -892,7 +1003,10 @@
 },
 "score":11,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01756240-000",
@@ -915,7 +1029,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 디윅스",
 "sucsfbidAmt":"574275000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"금융·보험"
 },
 {
 "id":"R26BK01798325-001",
@@ -938,7 +1055,10 @@
 },
 "score":12,
 "bucket":"DROP",
-"fit":"소액(0.50억 < 1억)"
+"fit":"소액(0.50억 < 1억)",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01769802-000",
@@ -961,7 +1081,10 @@
 },
 "score":6,
 "bucket":"WATCH",
-"fit":"AI 요소 미확인 — 과업에 AI·OCR·챗봇 요건 있으면 검토"
+"fit":"AI 요소 미확인 — 과업에 AI·OCR·챗봇 요건 있으면 검토",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01798533-000",
@@ -984,7 +1107,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.27억 < 1억)"
+"fit":"소액(0.27억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01783947-000",
@@ -1008,7 +1134,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"저점(9) Fit2"
+"fit":"저점(9) Fit2",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"국방·치안·안전"
 },
 {
 "id":"R26BK01829240-000",
@@ -1032,7 +1161,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.65억 < 1억)"
+"fit":"소액(0.65억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01788041-000",
@@ -1055,7 +1187,10 @@
 },
 "score":15,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01795787-000",
@@ -1079,7 +1214,10 @@
 },
 "score":15,
 "bucket":"DROP",
-"fit":"소액(0.47억 < 1억)"
+"fit":"소액(0.47억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01797537-000",
@@ -1102,7 +1240,10 @@
 },
 "score":10,
 "bucket":"DROP",
-"fit":"소액(0.98억 < 1억)"
+"fit":"소액(0.98억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01821370-000",
@@ -1126,7 +1267,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.10억 < 1억)"
+"fit":"소액(0.10억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01781683-000",
@@ -1149,7 +1293,10 @@
 },
 "score":10,
 "bucket":"DROP",
-"fit":"소액(0.90억 < 1억)"
+"fit":"소액(0.90억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01823913-000",
@@ -1173,7 +1320,10 @@
 },
 "score":15,
 "bucket":"DROP",
-"fit":"소액(0.19억 < 1억)"
+"fit":"소액(0.19억 < 1억)",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01777457-000",
@@ -1196,7 +1346,10 @@
 },
 "score":10,
 "bucket":"DROP",
-"fit":"소액(0.66억 < 1억)"
+"fit":"소액(0.66억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01783881-000",
@@ -1219,7 +1372,10 @@
 },
 "score":8,
 "bucket":"DROP",
-"fit":"저점(8) Fit2"
+"fit":"저점(8) Fit2",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교육"
 },
 {
 "id":"R26BK01787371-000",
@@ -1242,7 +1398,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.45억 < 1억)"
+"fit":"소액(0.45억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01804555-000",
@@ -1266,7 +1425,10 @@
 "bidwinnrNm":"(주)한텍시스템",
 "sucsfbidAmt":"179850000",
 "sucsfbidRate":"92.23"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01802150-000",
@@ -1290,7 +1452,10 @@
 "bidwinnrNm":"마인드로직 주식회사",
 "sucsfbidAmt":"79340800",
 "sucsfbidRate":"80"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01770994-000",
@@ -1313,7 +1478,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.72억 < 1억)"
+"fit":"소액(0.72억 < 1억)",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01792006-000",
@@ -1336,7 +1504,10 @@
 },
 "score":11,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01773484-000",
@@ -1359,7 +1530,10 @@
 },
 "score":13,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R25BK00998307-000",
@@ -1383,7 +1557,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"저점(9) Fit3"
+"fit":"저점(9) Fit3",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01777349-000",
@@ -1407,7 +1584,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"저점(9) Fit2"
+"fit":"저점(9) Fit2",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01792858-000",
@@ -1431,7 +1611,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.29억 < 1억)"
+"fit":"소액(0.29억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01805143-000",
@@ -1455,7 +1638,10 @@
 },
 "score":10,
 "bucket":"DROP",
-"fit":"소액(0.17억 < 1억)"
+"fit":"소액(0.17억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01811236-000",
@@ -1479,7 +1665,10 @@
 },
 "score":6,
 "bucket":"WATCH",
-"fit":"AI 요소 미확인 — 과업에 AI·OCR·챗봇 요건 있으면 검토"
+"fit":"AI 요소 미확인 — 과업에 AI·OCR·챗봇 요건 있으면 검토",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01780236-000",
@@ -1502,7 +1691,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.41억 < 1억)"
+"fit":"소액(0.41억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01778399-000",
@@ -1525,7 +1717,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.93억 < 1억)"
+"fit":"소액(0.93억 < 1억)",
+"instGroup":"민간",
+"instType":"협회·조합",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01783175-000",
@@ -1548,7 +1743,10 @@
 },
 "score":10,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01760208-000",
@@ -1571,7 +1769,10 @@
 },
 "score":10,
 "bucket":"DROP",
-"fit":"소액(0.45억 < 1억)"
+"fit":"소액(0.45억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01769546-001",
@@ -1594,7 +1795,10 @@
 },
 "score":8,
 "bucket":"DROP",
-"fit":"저점(8) Fit2"
+"fit":"저점(8) Fit2",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01788950-000",
@@ -1617,7 +1821,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 더 웰컴",
 "sucsfbidAmt":"148300000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01733921-000",
@@ -1640,7 +1847,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.30억 < 1억)"
+"fit":"소액(0.30억 < 1억)",
+"instGroup":"민간",
+"instType":"협회·조합",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01797577-000",
@@ -1664,7 +1874,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.44억 < 1억)"
+"fit":"소액(0.44억 < 1억)",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01812428-000",
@@ -1688,7 +1901,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.40억 < 1억)"
+"fit":"소액(0.40억 < 1억)",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01774755-000",
@@ -1711,7 +1927,10 @@
 },
 "score":14,
 "bucket":"OPEN",
-"fit":"기존 구축사 존재 추정(F2)"
+"fit":"기존 구축사 존재 추정(F2)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01786466-000",
@@ -1735,7 +1954,10 @@
 },
 "score":15,
 "bucket":"DROP",
-"fit":"소액(0.84억 < 1억)"
+"fit":"소액(0.84억 < 1억)",
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육"
 },
 {
 "id":"R26BK01785770-000",
@@ -1759,7 +1981,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"저점(9) Fit2"
+"fit":"저점(9) Fit2",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01762605-000",
@@ -1782,7 +2007,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 타임리",
 "sucsfbidAmt":"840000000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01764403-000",
@@ -1805,7 +2033,10 @@
 },
 "score":10,
 "bucket":"DROP",
-"fit":"소액(0.44억 < 1억)"
+"fit":"소액(0.44억 < 1억)",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01808544-000",
@@ -1829,7 +2060,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.98억 < 1억)"
+"fit":"소액(0.98억 < 1억)",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01796628-000",
@@ -1853,7 +2087,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.27억 < 1억)"
+"fit":"소액(0.27억 < 1억)",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01801662-000",
@@ -1877,7 +2114,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.07억 < 1억)"
+"fit":"소액(0.07억 < 1억)",
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01795639-000",
@@ -1901,7 +2141,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.55억 < 1억)"
+"fit":"소액(0.55억 < 1억)",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01772590-000",
@@ -1924,7 +2167,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"저점(9) Fit2"
+"fit":"저점(9) Fit2",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01798983-000",
@@ -1948,7 +2194,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.59억 < 1억)"
+"fit":"소액(0.59억 < 1억)",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01788550-000",
@@ -1972,7 +2221,10 @@
 },
 "score":10,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01760029-000",
@@ -1995,7 +2247,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.24억 < 1억)"
+"fit":"소액(0.24억 < 1억)",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"금융·보험"
 },
 {
 "id":"R26BK01807501-000",
@@ -2019,7 +2274,10 @@
 },
 "score":10,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01804589-000",
@@ -2043,7 +2301,10 @@
 },
 "score":10,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01732487-000",
@@ -2067,7 +2328,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"저점(9) Fit3"
+"fit":"저점(9) Fit3",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01758297-000",
@@ -2090,7 +2354,10 @@
 },
 "score":15,
 "bucket":"DROP",
-"fit":"소액(0.18억 < 1억)"
+"fit":"소액(0.18억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01792345-000",
@@ -2114,7 +2381,10 @@
 "bidwinnrNm":"주식회사 신한아리스",
 "sucsfbidAmt":"131749000",
 "sucsfbidRate":"88.023"
-}
+},
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01773679-000",
@@ -2137,7 +2407,10 @@
 },
 "score":10,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01759092-000",
@@ -2161,7 +2434,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"저점(9) Fit4"
+"fit":"저점(9) Fit4",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01805469-000",
@@ -2185,7 +2461,10 @@
 },
 "score":10,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육"
 },
 {
 "id":"R26BK01793500-000",
@@ -2209,7 +2488,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.18억 < 1억)"
+"fit":"소액(0.18억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01767839-000",
@@ -2232,7 +2514,10 @@
 },
 "score":11,
 "bucket":"DROP",
-"fit":"소액(0.81억 < 1억)"
+"fit":"소액(0.81억 < 1억)",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01802564-000",
@@ -2256,7 +2541,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.22억 < 1억)"
+"fit":"소액(0.22억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01779091-000",
@@ -2279,7 +2567,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.94억 < 1억)"
+"fit":"소액(0.94억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01793213-000",
@@ -2303,7 +2594,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.04억 < 1억)"
+"fit":"소액(0.04억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01791922-000",
@@ -2327,7 +2621,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.77억 < 1억)"
+"fit":"소액(0.77억 < 1억)",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01792922-000",
@@ -2351,7 +2648,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.08억 < 1억)"
+"fit":"소액(0.08억 < 1억)",
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01761868-000",
@@ -2374,7 +2674,10 @@
 },
 "score":11,
 "bucket":"DROP",
-"fit":"소액(0.98억 < 1억)"
+"fit":"소액(0.98억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01776982-000",
@@ -2398,7 +2701,10 @@
 },
 "score":15,
 "bucket":"DROP",
-"fit":"소액(0.33억 < 1억)"
+"fit":"소액(0.33억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01786874-000",
@@ -2422,7 +2728,10 @@
 },
 "score":10,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"국방·치안·안전"
 },
 {
 "id":"R26BK01797169-000",
@@ -2446,7 +2755,10 @@
 },
 "score":11,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"의료·보건·복지"
 },
 {
 "id":"R26BK01769691-000",
@@ -2469,7 +2781,10 @@
 },
 "score":15,
 "bucket":"DROP",
-"fit":"소액(0.45억 < 1억)"
+"fit":"소액(0.45억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01761942-000",
@@ -2492,7 +2807,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"저점(9) Fit2"
+"fit":"저점(9) Fit2",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01758265-000",
@@ -2515,7 +2833,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.55억 < 1억)"
+"fit":"소액(0.55억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01705373-000",
@@ -2538,7 +2859,10 @@
 "raw":{
 "bidwinnrNm":"한국생산성본부",
 "sucsfbidAmt":"6731711343"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"기타"
 },
 {
 "id":"R26BK01796470-000",
@@ -2562,7 +2886,10 @@
 },
 "score":11,
 "bucket":"DROP",
-"fit":"소액(0.36억 < 1억)"
+"fit":"소액(0.36억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01787856-000",
@@ -2586,7 +2913,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.19억 < 1억)"
+"fit":"소액(0.19억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01796536-000",
@@ -2610,7 +2940,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.09억 < 1억)"
+"fit":"소액(0.09억 < 1억)",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01726242-000",
@@ -2633,7 +2966,10 @@
 },
 "score":15,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01797851-000",
@@ -2657,7 +2993,10 @@
 },
 "score":10,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육"
 },
 {
 "id":"R26BK01783335-000",
@@ -2681,7 +3020,10 @@
 },
 "score":11,
 "bucket":"DROP",
-"fit":"소액(0.27억 < 1억)"
+"fit":"소액(0.27억 < 1억)",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01725538-000",
@@ -2705,7 +3047,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"저점(9) Fit3"
+"fit":"저점(9) Fit3",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01753412-000",
@@ -2728,7 +3073,10 @@
 },
 "score":6,
 "bucket":"DROP",
-"fit":"저점(6) Fit2"
+"fit":"저점(6) Fit2",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01705928-001",
@@ -2752,7 +3100,10 @@
 },
 "score":13,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01723903-000",
@@ -2775,7 +3126,10 @@
 },
 "score":6,
 "bucket":"WATCH",
-"fit":"AI 요소 미확인 — 과업에 AI·OCR·챗봇 요건 있으면 검토"
+"fit":"AI 요소 미확인 — 과업에 AI·OCR·챗봇 요건 있으면 검토",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"금융·보험"
 },
 {
 "id":"R26BK01792951-000",
@@ -2799,7 +3153,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.18억 < 1억)"
+"fit":"소액(0.18억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01756748-000",
@@ -2822,7 +3179,10 @@
 },
 "score":15,
 "bucket":"DROP",
-"fit":"소액(0.94억 < 1억)"
+"fit":"소액(0.94억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01782252-000",
@@ -2846,7 +3206,10 @@
 },
 "score":10,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01762882-000",
@@ -2869,7 +3232,10 @@
 },
 "score":10,
 "bucket":"DROP",
-"fit":"소액(0.97억 < 1억)"
+"fit":"소액(0.97억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01758734-000",
@@ -2892,7 +3258,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.64억 < 1억)"
+"fit":"소액(0.64억 < 1억)",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01722145-000",
@@ -2915,7 +3284,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"저점(9) Fit2"
+"fit":"저점(9) Fit2",
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육"
 },
 {
 "id":"R26BK01793176-000",
@@ -2939,7 +3311,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.22억 < 1억)"
+"fit":"소액(0.22억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01762144-000",
@@ -2962,7 +3337,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.40억 < 1억)"
+"fit":"소액(0.40억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01760105-000",
@@ -2986,7 +3364,10 @@
 },
 "score":10,
 "bucket":"DROP",
-"fit":"소액(0.79억 < 1억)"
+"fit":"소액(0.79억 < 1억)",
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육"
 },
 {
 "id":"R26BK01762995-000",
@@ -3009,7 +3390,10 @@
 },
 "score":10,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01733433-000",
@@ -3032,7 +3416,10 @@
 },
 "score":10,
 "bucket":"DROP",
-"fit":"소액(1.00억 < 1억)"
+"fit":"소액(1.00억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01704565-000",
@@ -3056,7 +3443,10 @@
 },
 "score":10,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01776590-000",
@@ -3080,7 +3470,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.22억 < 1억)"
+"fit":"소액(0.22억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01790638-000",
@@ -3104,7 +3497,10 @@
 },
 "score":15,
 "bucket":"DROP",
-"fit":"소액(0.29억 < 1억)"
+"fit":"소액(0.29억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01788063-000",
@@ -3128,7 +3524,10 @@
 },
 "score":13,
 "bucket":"DROP",
-"fit":"소액(0.10억 < 1억)"
+"fit":"소액(0.10억 < 1억)",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01749340-001",
@@ -3151,7 +3550,10 @@
 },
 "score":14,
 "bucket":"DROP",
-"fit":"소액(0.74억 < 1억)"
+"fit":"소액(0.74억 < 1억)",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01773988-000",
@@ -3175,7 +3577,10 @@
 },
 "score":9,
 "bucket":"DROP",
-"fit":"소액(0.33억 < 1억)"
+"fit":"소액(0.33억 < 1억)",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01749239-000",
@@ -3198,7 +3603,10 @@
 },
 "score":10,
 "bucket":"OPEN",
-"fit":"키워드 적합"
+"fit":"키워드 적합",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01753444-000",
@@ -3221,7 +3629,10 @@
 },
 "score":10,
 "bucket":"DROP",
-"fit":"소액(0.82억 < 1억)"
+"fit":"소액(0.82억 < 1억)",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01763750-000",
@@ -3244,7 +3655,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 블루소프트",
 "sucsfbidAmt":"90000000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01785505-000",
@@ -3268,7 +3682,10 @@
 "bidwinnrNm":"주식회사 에이비웍스",
 "sucsfbidAmt":"89500000",
 "sucsfbidRate":"99.614"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01763411-000",
@@ -3291,7 +3708,10 @@
 "raw":{
 "bidwinnrNm":"우리시스템",
 "sucsfbidAmt":"43500000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01779286-000",
@@ -3315,7 +3735,10 @@
 "bidwinnrNm":"에스디 바이오센서 주식회사",
 "sucsfbidAmt":"45000000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"의료·보건·복지"
 },
 {
 "id":"R26BK01759687-000",
@@ -3338,7 +3761,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 에코디자인센터",
 "sucsfbidAmt":"87120000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01750115-000",
@@ -3361,7 +3787,10 @@
 "raw":{
 "bidwinnrNm":"셀렉트스타 주식회사",
 "sucsfbidAmt":"86800000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01781418-000",
@@ -3385,7 +3814,10 @@
 "bidwinnrNm":"주식회사 이노에프앤지",
 "sucsfbidAmt":"27900000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01741088-000",
@@ -3409,7 +3841,10 @@
 "bidwinnrNm":"주식회사 제오노스 (Xeonos Inc.)",
 "sucsfbidAmt":"27620000",
 "sucsfbidRate":"96.915"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01768274-000",
@@ -3433,7 +3868,10 @@
 "bidwinnrNm":"주식회사 에이아이이와이",
 "sucsfbidAmt":"330000000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01664051-000",
@@ -3456,7 +3894,10 @@
 "raw":{
 "bidwinnrNm":"지엔코리아 주식회사",
 "sucsfbidAmt":"214003000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교육"
 },
 {
 "id":"R26BK01755090-001",
@@ -3479,7 +3920,10 @@
 "raw":{
 "bidwinnrNm":"(주)미디어큐브",
 "sucsfbidAmt":"74690000"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01776540-000",
@@ -3503,7 +3947,10 @@
 "bidwinnrNm":"주식회사 엔에스지",
 "sucsfbidAmt":"19300000",
 "sucsfbidRate":"99.741"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01754338-000",
@@ -3527,7 +3974,10 @@
 "bidwinnrNm":"주식회사 아름정보",
 "sucsfbidAmt":"49000000",
 "sucsfbidRate":"99.006"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01754241-000",
@@ -3550,7 +4000,10 @@
 "raw":{
 "bidwinnrNm":"(주)스마트소셜",
 "sucsfbidAmt":"64350000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01736293-000",
@@ -3573,7 +4026,10 @@
 "raw":{
 "bidwinnrNm":"(주)다이퀘스트",
 "sucsfbidAmt":"113400000"
-}
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"의료·보건·복지"
 },
 {
 "id":"R26BK01770159-000",
@@ -3597,7 +4053,10 @@
 "bidwinnrNm":"한국에너지공과대학교",
 "sucsfbidAmt":"53900000",
 "sucsfbidRate":"99.336"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01770134-000",
@@ -3621,7 +4080,10 @@
 "bidwinnrNm":"호서대학교 산학협력단",
 "sucsfbidAmt":"53900000",
 "sucsfbidRate":"99.336"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01752693-000",
@@ -3644,7 +4106,10 @@
 "raw":{
 "bidwinnrNm":"(사)한국에이아이사물인터넷협회",
 "sucsfbidAmt":"36000000"
-}
+},
+"instGroup":"민간",
+"instType":"협회·조합",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01766051-000",
@@ -3668,7 +4133,10 @@
 "bidwinnrNm":"향상연구소",
 "sucsfbidAmt":"31900000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01739394-000",
@@ -3691,7 +4159,10 @@
 "raw":{
 "bidwinnrNm":"사단법인 한국정당학회",
 "sucsfbidAmt":"49958034"
-}
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01740849-000",
@@ -3714,7 +4185,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 레스온",
 "sucsfbidAmt":"53000000"
-}
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01745574-000",
@@ -3737,7 +4211,10 @@
 "raw":{
 "bidwinnrNm":"도시혁신그룹 무브먼트 주식회사",
 "sucsfbidAmt":"50000000"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01760464-000",
@@ -3761,7 +4238,10 @@
 "bidwinnrNm":"주식회사 새온",
 "sucsfbidAmt":"42240000",
 "sucsfbidRate":"96.758"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01759415-000",
@@ -3785,7 +4265,10 @@
 "bidwinnrNm":"주식회사 투비와이드",
 "sucsfbidAmt":"3025000",
 "sucsfbidRate":"88.028"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01748836-000",
@@ -3808,7 +4291,10 @@
 "raw":{
 "bidwinnrNm":"셀파이엔씨(주)",
 "sucsfbidAmt":"752700000"
-}
+},
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01753188-000",
@@ -3831,7 +4317,10 @@
 "raw":{
 "bidwinnrNm":"아이움",
 "sucsfbidAmt":"45000000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01730521-000",
@@ -3854,7 +4343,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 선도소프트",
 "sucsfbidAmt":"1296900000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01685823-000",
@@ -3877,7 +4369,10 @@
 "raw":{
 "bidwinnrNm":"국민대학교산학협력단",
 "sucsfbidAmt":"163300000"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01747588-000",
@@ -3901,7 +4396,10 @@
 "bidwinnrNm":"주식회사 소사이어티",
 "sucsfbidAmt":"22403332",
 "sucsfbidRate":"88.167"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01734970-000",
@@ -3925,7 +4423,10 @@
 "bidwinnrNm":"주식회사 지미션",
 "sucsfbidAmt":"80586000",
 "sucsfbidRate":"98.882"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01752163-000",
@@ -3949,7 +4450,10 @@
 "bidwinnrNm":"(주)오픈네트웍시스템",
 "sucsfbidAmt":"52140000",
 "sucsfbidRate":"87.015"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01749095-000",
@@ -3972,7 +4476,10 @@
 "raw":{
 "bidwinnrNm":"(주)리키항공",
 "sucsfbidAmt":"69850000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01728112-000",
@@ -3996,7 +4503,10 @@
 "bidwinnrNm":"주식회사 새임",
 "sucsfbidAmt":"125400000",
 "sucsfbidRate":"96.277"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01720378-000",
@@ -4019,7 +4529,10 @@
 "raw":{
 "bidwinnrNm":"한국정보경영평가(주)",
 "sucsfbidAmt":"54000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01709561-000",
@@ -4042,7 +4555,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 엠큐닉",
 "sucsfbidAmt":"128144000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01761623-000",
@@ -4066,7 +4582,10 @@
 "bidwinnrNm":"주식회사 프로젝트여름",
 "sucsfbidAmt":"8817050",
 "sucsfbidRate":"97.967"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01761813-000",
@@ -4090,7 +4609,10 @@
 "bidwinnrNm":"주식회사 에이아이쓰리",
 "sucsfbidAmt":"27000000",
 "sucsfbidRate":"90"
-}
+},
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01730063-000",
@@ -4113,7 +4635,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 제이케이코어(JKCORE Co.,Ltd.)",
 "sucsfbidAmt":"39353000"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01750779-000",
@@ -4137,7 +4662,10 @@
 "bidwinnrNm":"주식회사 동양엔지니어링",
 "sucsfbidAmt":"40125640",
 "sucsfbidRate":"88.607"
-}
+},
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01753341-000",
@@ -4161,7 +4689,10 @@
 "bidwinnrNm":"(주)아이와이시스템",
 "sucsfbidAmt":"18100000",
 "sucsfbidRate":"92.723"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01716977-000",
@@ -4184,7 +4715,10 @@
 "raw":{
 "bidwinnrNm":"(주)듀얼소프트",
 "sucsfbidAmt":"50000000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01738166-000",
@@ -4208,7 +4742,10 @@
 "bidwinnrNm":"진진시스템(주)",
 "sucsfbidAmt":"194000000",
 "sucsfbidRate":"96.642"
-}
+},
+"instGroup":"민간",
+"instType":"협회·조합",
+"sector":"기타"
 },
 {
 "id":"R26BK01743487-000",
@@ -4231,7 +4768,10 @@
 "raw":{
 "bidwinnrNm":"(주)링크스타트",
 "sucsfbidAmt":"50000000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01701747-000",
@@ -4254,7 +4794,10 @@
 "raw":{
 "bidwinnrNm":"(주)유비온",
 "sucsfbidAmt":"400000000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01736829-000",
@@ -4277,7 +4820,10 @@
 "raw":{
 "bidwinnrNm":"티쓰리큐 주식회사",
 "sucsfbidAmt":"385000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01719764-000",
@@ -4300,7 +4846,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 써밋소프트",
 "sucsfbidAmt":"194000000"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01720335-000",
@@ -4323,7 +4872,10 @@
 "raw":{
 "bidwinnrNm":"재단법인 차세대융합기술연구원",
 "sucsfbidAmt":"40000000"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01710670-000",
@@ -4346,7 +4898,10 @@
 "raw":{
 "bidwinnrNm":"에이윈소프트",
 "sucsfbidAmt":"108117900"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01751347-000",
@@ -4370,7 +4925,10 @@
 "bidwinnrNm":"주식회사 한컴이노스트림",
 "sucsfbidAmt":"30866000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01751348-000",
@@ -4394,7 +4952,10 @@
 "bidwinnrNm":"주식회사 한컴이노스트림",
 "sucsfbidAmt":"46530000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01749501-000",
@@ -4418,7 +4979,10 @@
 "bidwinnrNm":"주식회사 프리윌린",
 "sucsfbidAmt":"53900000",
 "sucsfbidRate":"98.27"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01759668-000",
@@ -4442,7 +5006,10 @@
 "bidwinnrNm":"국립부경대학교 산학협력단",
 "sucsfbidAmt":"79600000",
 "sucsfbidRate":"99.5"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01732564-000",
@@ -4465,7 +5032,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 파란샘",
 "sucsfbidAmt":"196602000"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01736960-001",
@@ -4488,7 +5058,10 @@
 "raw":{
 "bidwinnrNm":"유프스튜디오",
 "sucsfbidAmt":"94050000"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01746008-000",
@@ -4512,7 +5085,10 @@
 "bidwinnrNm":"주식회사 풍선껌",
 "sucsfbidAmt":"29983667",
 "sucsfbidRate":"90.397"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01717746-000",
@@ -4536,7 +5112,10 @@
 "bidwinnrNm":"(주)바이오플러스",
 "sucsfbidAmt":"283192470",
 "sucsfbidRate":"98.606"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01747722-000",
@@ -4560,7 +5139,10 @@
 "bidwinnrNm":"주식회사 투비와이드",
 "sucsfbidAmt":"5588000",
 "sucsfbidRate":"88.091"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01756238-000",
@@ -4584,7 +5166,10 @@
 "bidwinnrNm":"디자인잇오앤오 주식회사",
 "sucsfbidAmt":"10785000",
 "sucsfbidRate":"96.997"
-}
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01721025-000",
@@ -4607,7 +5192,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 케이원",
 "sucsfbidAmt":"367990000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"의료·보건·복지"
 },
 {
 "id":"R26BK01748821-000",
@@ -4631,7 +5219,10 @@
 "bidwinnrNm":"(주)애드아임",
 "sucsfbidAmt":"70400000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01751555-000",
@@ -4655,7 +5246,10 @@
 "bidwinnrNm":"유한회사 대성기계",
 "sucsfbidAmt":"67540000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01749107-000",
@@ -4679,7 +5273,10 @@
 "bidwinnrNm":"(주)아이엠씨에스",
 "sucsfbidAmt":"71500000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01699669-000",
@@ -4702,7 +5299,10 @@
 "raw":{
 "bidwinnrNm":"유니콘스(주)",
 "sucsfbidAmt":"217855000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01715921-000",
@@ -4725,7 +5325,10 @@
 "raw":{
 "bidwinnrNm":"서울대학교 산학협력단",
 "sucsfbidAmt":"100000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"의료·보건·복지"
 },
 {
 "id":"R26BK01704406-000",
@@ -4748,7 +5351,10 @@
 "raw":{
 "bidwinnrNm":"클라우드스퀘어 주식회사",
 "sucsfbidAmt":"61710000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01746540-000",
@@ -4772,7 +5378,10 @@
 "bidwinnrNm":"반사",
 "sucsfbidAmt":"52000000",
 "sucsfbidRate":"99.464"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01748852-000",
@@ -4796,7 +5405,10 @@
 "bidwinnrNm":"유미특허법인",
 "sucsfbidAmt":"104718500",
 "sucsfbidRate":"95"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01730483-000",
@@ -4819,7 +5431,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 슘페터",
 "sucsfbidAmt":"38000000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01742631-000",
@@ -4843,7 +5458,10 @@
 "bidwinnrNm":"금오방역",
 "sucsfbidAmt":"87242200",
 "sucsfbidRate":"88.05"
-}
+},
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01742616-000",
@@ -4867,7 +5485,10 @@
 "bidwinnrNm":"에코시스템",
 "sucsfbidAmt":"38748370",
 "sucsfbidRate":"88.271"
-}
+},
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01748404-000",
@@ -4891,7 +5512,10 @@
 "bidwinnrNm":"한솔피엔에스주식회사",
 "sucsfbidAmt":"209500000",
 "sucsfbidRate":"99.997"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01751725-000",
@@ -4915,7 +5539,10 @@
 "bidwinnrNm":"주식회사 피플데이터랩",
 "sucsfbidAmt":"50960000",
 "sucsfbidRate":"98"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01709093-000",
@@ -4938,7 +5565,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 마이스피플",
 "sucsfbidAmt":"279000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01744508-000",
@@ -4962,7 +5592,10 @@
 "bidwinnrNm":"주식회사 스마트지오",
 "sucsfbidAmt":"98546432",
 "sucsfbidRate":"87.983"
-}
+},
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01724246-000",
@@ -4985,7 +5618,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 상상력집단",
 "sucsfbidAmt":"32600000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01718593-000",
@@ -5008,7 +5644,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 수퍼센츄리",
 "sucsfbidAmt":"92400000"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01720491-000",
@@ -5032,7 +5671,10 @@
 "bidwinnrNm":"펜타시스템테크놀러지(주)",
 "sucsfbidAmt":"74470000",
 "sucsfbidRate":"99.705"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01741334-000",
@@ -5056,7 +5698,10 @@
 "bidwinnrNm":"경북대학교 산학협력단",
 "sucsfbidAmt":"49000000",
 "sucsfbidRate":"99.24"
-}
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01715636-000",
@@ -5079,7 +5724,10 @@
 "raw":{
 "bidwinnrNm":"세인트원 주식회사",
 "sucsfbidAmt":"23166000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01696186-000",
@@ -5102,7 +5750,10 @@
 "raw":{
 "bidwinnrNm":"네플라 주식회사",
 "sucsfbidAmt":"55000000"
-}
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01748371-000",
@@ -5126,7 +5777,10 @@
 "bidwinnrNm":"주식회사 한테크",
 "sucsfbidAmt":"123950000",
 "sucsfbidRate":"97.996"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01707365-000",
@@ -5149,7 +5803,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 인실리콕스",
 "sucsfbidAmt":"140000000"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01688299-000",
@@ -5172,7 +5829,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 비오피",
 "sucsfbidAmt":"237500000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01706717-000",
@@ -5195,7 +5855,10 @@
 "raw":{
 "bidwinnrNm":"고려대학교산학협력단",
 "sucsfbidAmt":"79678000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01715519-000",
@@ -5218,7 +5881,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 에스에스엘",
 "sucsfbidAmt":"332500000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01684971-000",
@@ -5242,7 +5908,10 @@
 "bidwinnrNm":"싸이버테크 주식회사",
 "sucsfbidAmt":"143280000",
 "sucsfbidRate":"99.452"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01738575-000",
@@ -5266,7 +5935,10 @@
 "bidwinnrNm":"주식회사 스마트밸리",
 "sucsfbidAmt":"54950000",
 "sucsfbidRate":"99.909"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01727982-000",
@@ -5289,7 +5961,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 잼머스",
 "sucsfbidAmt":"100000000"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01728046-001",
@@ -5312,7 +5987,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 애니버디즈스튜디오",
 "sucsfbidAmt":"51502000"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01741735-000",
@@ -5336,7 +6014,10 @@
 "bidwinnrNm":"주식회사 티이에프",
 "sucsfbidAmt":"98560000",
 "sucsfbidRate":"99.555"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01721686-001",
@@ -5359,7 +6040,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 왓위케어",
 "sucsfbidAmt":"220000000"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01709864-000",
@@ -5382,7 +6066,10 @@
 "raw":{
 "bidwinnrNm":"(주)싸이웍스",
 "sucsfbidAmt":"80000000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01712310-000",
@@ -5405,7 +6092,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 지오시스템리서치",
 "sucsfbidAmt":"113000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01738238-000",
@@ -5429,7 +6119,10 @@
 "bidwinnrNm":"(주)사강랩사이언스",
 "sucsfbidAmt":"10450000",
 "sucsfbidRate":"95"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01706954-000",
@@ -5453,7 +6146,10 @@
 "bidwinnrNm":"(주)아이네크",
 "sucsfbidAmt":"190500000",
 "sucsfbidRate":"82.862"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01712731-000",
@@ -5476,7 +6172,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 망고스타코리아",
 "sucsfbidAmt":"27070000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"의료·보건·복지"
 },
 {
 "id":"R26BK01716629-000",
@@ -5499,7 +6198,10 @@
 "raw":{
 "bidwinnrNm":"망고클라우드 주식회사",
 "sucsfbidAmt":"236500000"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01716223-000",
@@ -5522,7 +6224,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 아이리스테크놀로지",
 "sucsfbidAmt":"56715000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01659989-000",
@@ -5545,7 +6250,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 연은테크",
 "sucsfbidAmt":"258000000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01680386-000",
@@ -5568,7 +6276,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 유알피",
 "sucsfbidAmt":"710000000"
-}
+},
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01709016-000",
@@ -5591,7 +6302,10 @@
 "raw":{
 "bidwinnrNm":"(주)날리지리서치그룹",
 "sucsfbidAmt":"36000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01701699-000",
@@ -5614,7 +6328,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 엑스퍼트컨설팅",
 "sucsfbidAmt":"131590000"
-}
+},
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01713507-000",
@@ -5637,7 +6354,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 제이씨지",
 "sucsfbidAmt":"33250000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01718657-000",
@@ -5660,7 +6380,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 노타",
 "sucsfbidAmt":"45000000"
-}
+},
+"instGroup":"민간",
+"instType":"협회·조합",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01668764-000",
@@ -5683,7 +6406,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 케이티",
 "sucsfbidAmt":"350001000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"의료·보건·복지"
 },
 {
 "id":"R26BK01700386-000",
@@ -5706,7 +6432,10 @@
 "raw":{
 "bidwinnrNm":"(주)메타로직컨설팅",
 "sucsfbidAmt":"66000000"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01722092-000",
@@ -5729,7 +6458,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 나우리",
 "sucsfbidAmt":"47300000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01702723-000",
@@ -5752,7 +6484,10 @@
 "raw":{
 "bidwinnrNm":"(주)엔에스데블",
 "sucsfbidAmt":"480000000"
-}
+},
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육"
 },
 {
 "id":"R26BK01727576-000",
@@ -5776,7 +6511,10 @@
 "bidwinnrNm":"참조은환경",
 "sucsfbidAmt":"53640280",
 "sucsfbidRate":"88.419"
-}
+},
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01735175-000",
@@ -5800,7 +6538,10 @@
 "bidwinnrNm":"주식회사 내가시스템",
 "sucsfbidAmt":"179685000",
 "sucsfbidRate":"99"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01736318-000",
@@ -5824,7 +6565,10 @@
 "bidwinnrNm":"발라흐연구소",
 "sucsfbidAmt":"21630000",
 "sucsfbidRate":"88.001"
-}
+},
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01715416-000",
@@ -5847,7 +6591,10 @@
 "raw":{
 "bidwinnrNm":"주식회사대륙정공",
 "sucsfbidAmt":"165000000"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01661488-000",
@@ -5870,7 +6617,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 인실리코젠",
 "sucsfbidAmt":"485100000"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01729805-000",
@@ -5894,7 +6644,10 @@
 "bidwinnrNm":"삼성에스디에스 주식회사",
 "sucsfbidAmt":"6505000000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01639098-000",
@@ -5917,7 +6670,10 @@
 "raw":{
 "bidwinnrNm":"(주)와이즈넛",
 "sucsfbidAmt":"1989900000"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"금융·보험"
 },
 {
 "id":"R26BK01659837-001",
@@ -5940,7 +6696,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 업스테이지",
 "sucsfbidAmt":"3118500000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교육"
 },
 {
 "id":"R26BK01704259-000",
@@ -5963,7 +6722,10 @@
 "raw":{
 "bidwinnrNm":"주식회사유니에스아이엔씨",
 "sucsfbidAmt":"2560000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교육"
 },
 {
 "id":"R26BK01732047-000",
@@ -5987,7 +6749,10 @@
 "bidwinnrNm":"(주)에이치피씨랩",
 "sucsfbidAmt":"24332000",
 "sucsfbidRate":"99.314"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01686488-000",
@@ -6010,7 +6775,10 @@
 "raw":{
 "bidwinnrNm":"주식회사  온피아",
 "sucsfbidAmt":"220000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"국방·치안·안전"
 },
 {
 "id":"R26BK01705850-000",
@@ -6033,7 +6801,10 @@
 "raw":{
 "bidwinnrNm":"(주)엔에스데블",
 "sucsfbidAmt":"480000000"
-}
+},
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육"
 },
 {
 "id":"R26BK01712569-000",
@@ -6057,7 +6828,10 @@
 "bidwinnrNm":"이한크리에이티브 주식회사",
 "sucsfbidAmt":"168000000",
 "sucsfbidRate":"84.934"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01730987-000",
@@ -6081,7 +6855,10 @@
 "bidwinnrNm":"우리시스템",
 "sucsfbidAmt":"122000000",
 "sucsfbidRate":"94.573"
-}
+},
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육"
 },
 {
 "id":"R26BK01675791-000",
@@ -6104,7 +6881,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 아키브소프트",
 "sucsfbidAmt":"177400000"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01727130-000",
@@ -6128,7 +6908,10 @@
 "bidwinnrNm":"가천대학교산학협력단",
 "sucsfbidAmt":"14000000",
 "sucsfbidRate":"94.276"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01697360-000",
@@ -6151,7 +6934,10 @@
 "raw":{
 "bidwinnrNm":"마인드로직 주식회사",
 "sucsfbidAmt":"109500000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01700682-000",
@@ -6175,7 +6961,10 @@
 "bidwinnrNm":"주식회사 현영소프트",
 "sucsfbidAmt":"88593750",
 "sucsfbidRate":"75.175"
-}
+},
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육"
 },
 {
 "id":"R26BK01721139-000",
@@ -6199,7 +6988,10 @@
 "bidwinnrNm":"주식회사 아이언닉스",
 "sucsfbidAmt":"44899999",
 "sucsfbidRate":"89.853"
-}
+},
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01688530-000",
@@ -6223,7 +7015,10 @@
 "bidwinnrNm":"주식회사 드랩",
 "sucsfbidAmt":"56000000",
 "sucsfbidRate":"98.1"
-}
+},
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01701131-000",
@@ -6246,7 +7041,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 미제이",
 "sucsfbidAmt":"68000000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01713859-000",
@@ -6269,7 +7067,10 @@
 "raw":{
 "bidwinnrNm":"컴피아",
 "sucsfbidAmt":"44000000"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01701257-003",
@@ -6293,7 +7094,10 @@
 "bidwinnrNm":"신영이엔씨 주식회사",
 "sucsfbidAmt":"135165691",
 "sucsfbidRate":"89.816"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01649516-000",
@@ -6316,7 +7120,10 @@
 "raw":{
 "bidwinnrNm":"(주)이스트소프트",
 "sucsfbidAmt":"719748000"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01716896-000",
@@ -6340,7 +7147,10 @@
 "bidwinnrNm":"씨씨벤처스 주식회사",
 "sucsfbidAmt":"30000000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01696980-000",
@@ -6364,7 +7174,10 @@
 "bidwinnrNm":"주식회사 웰메이드컴퓨터",
 "sucsfbidAmt":"971579600",
 "sucsfbidRate":"86.38"
-}
+},
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01719734-000",
@@ -6388,7 +7201,10 @@
 "bidwinnrNm":"주식회사 유스페이스",
 "sucsfbidAmt":"41800000",
 "sucsfbidRate":"95.346"
-}
+},
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01702200-000",
@@ -6411,7 +7227,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 나도기브",
 "sucsfbidAmt":"58500000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01692338-001",
@@ -6434,7 +7253,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 아이액츠",
 "sucsfbidAmt":"138200000"
-}
+},
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01680717-000",
@@ -6457,7 +7279,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 에이엑스",
 "sucsfbidAmt":"63630000"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01697082-000",
@@ -6480,7 +7305,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 자몽컴퍼니",
 "sucsfbidAmt":"341000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01722198-000",
@@ -6504,7 +7332,10 @@
 "bidwinnrNm":"주식회사 대광로보틱스",
 "sucsfbidAmt":"129800000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01719705-000",
@@ -6528,7 +7359,10 @@
 "bidwinnrNm":"한국공공클라우드연구원 주식회사",
 "sucsfbidAmt":"10000000000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01695082-000",
@@ -6551,7 +7385,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 비오피",
 "sucsfbidAmt":"63700000"
-}
+},
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01707933-000",
@@ -6575,7 +7412,10 @@
 "bidwinnrNm":"주식회사 대영에스텍",
 "sucsfbidAmt":"179300000",
 "sucsfbidRate":"99.239"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01707438-000",
@@ -6599,7 +7439,10 @@
 "bidwinnrNm":"희망산업",
 "sucsfbidAmt":"161858000",
 "sucsfbidRate":"88.041"
-}
+},
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01703937-000",
@@ -6623,7 +7466,10 @@
 "bidwinnrNm":"주식회사 시즌",
 "sucsfbidAmt":"68000000",
 "sucsfbidRate":"98.336"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01672378-000",
@@ -6646,7 +7492,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 비욘드테크",
 "sucsfbidAmt":"115000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01689692-000",
@@ -6669,7 +7518,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 쇼우테크",
 "sucsfbidAmt":"180000000"
-}
+},
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01684335-000",
@@ -6692,7 +7544,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 에이투엠",
 "sucsfbidAmt":"91300000"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01646839-000",
@@ -6715,7 +7570,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 엘지씨엔에스",
 "sucsfbidAmt":"638000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"금융·보험"
 },
 {
 "id":"R26BK01709991-000",
@@ -6739,7 +7597,10 @@
 "bidwinnrNm":"피에스건축사사무소",
 "sucsfbidAmt":"82947315",
 "sucsfbidRate":"88.001"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01685562-001",
@@ -6762,7 +7623,10 @@
 "raw":{
 "bidwinnrNm":"디토닉 주식회사",
 "sucsfbidAmt":"1898974000"
-}
+},
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01716100-000",
@@ -6786,7 +7650,10 @@
 "bidwinnrNm":"주식회사 클라이온",
 "sucsfbidAmt":"525964880",
 "sucsfbidRate":"99.993"
-}
+},
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01714575-000",
@@ -6810,7 +7677,10 @@
 "bidwinnrNm":"(주)바벨브레인",
 "sucsfbidAmt":"43000000",
 "sucsfbidRate":"96.629"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01682451-000",
@@ -6833,7 +7703,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 하이코아시스템",
 "sucsfbidAmt":"611305145"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01699163-000",
@@ -6856,7 +7729,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 인하앤니즈랩",
 "sucsfbidAmt":"55000000"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01675718-000",
@@ -6880,7 +7756,10 @@
 "bidwinnrNm":"주식회사 스튜디오랩",
 "sucsfbidAmt":"50000000",
 "sucsfbidRate":"86.985"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01706118-000",
@@ -6904,7 +7783,10 @@
 "bidwinnrNm":"한국과학기술원",
 "sucsfbidAmt":"220000000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01541185-001",
@@ -6927,7 +7809,10 @@
 "raw":{
 "bidwinnrNm":"비비디글로벌 주식회사",
 "sucsfbidAmt":"89954700"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01682368-000",
@@ -6950,7 +7835,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 위더스업",
 "sucsfbidAmt":"39330000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01633521-000",
@@ -6974,7 +7862,10 @@
 "bidwinnrNm":"전북대학교산학협력단",
 "sucsfbidAmt":"271251793",
 "sucsfbidRate":"79.748"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01700668-000",
@@ -6998,7 +7889,10 @@
 "bidwinnrNm":"(주)리더스시스템즈",
 "sucsfbidAmt":"40480000",
 "sucsfbidRate":"90.895"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01681767-000",
@@ -7021,7 +7915,10 @@
 "raw":{
 "bidwinnrNm":"진진시스템(주)",
 "sucsfbidAmt":"120000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01702312-000",
@@ -7045,7 +7942,10 @@
 "bidwinnrNm":"주식회사 램아이티",
 "sucsfbidAmt":"38984000",
 "sucsfbidRate":"94.577"
-}
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01710356-000",
@@ -7069,7 +7969,10 @@
 "bidwinnrNm":"주식회사 웨이브웨어",
 "sucsfbidAmt":"49000000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01710823-000",
@@ -7093,7 +7996,10 @@
 "bidwinnrNm":"주식회사 블룸에이아이",
 "sucsfbidAmt":"19522800",
 "sucsfbidRate":"90"
-}
+},
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01689645-001",
@@ -7116,7 +8022,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 하이퍼클라우드",
 "sucsfbidAmt":"77000000"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01689624-001",
@@ -7139,7 +8048,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 하이퍼클라우드",
 "sucsfbidAmt":"132000000"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01643007-000",
@@ -7162,7 +8074,10 @@
 "raw":{
 "bidwinnrNm":"한국토코넷(주)",
 "sucsfbidAmt":"445000000"
-}
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"에너지·환경"
 },
 {
 "id":"R26BK01707012-000",
@@ -7186,7 +8101,10 @@
 "bidwinnrNm":"주식회사 한국아이티컨설팅",
 "sucsfbidAmt":"304000000",
 "sucsfbidRate":"99.77"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01666539-000",
@@ -7209,7 +8127,10 @@
 "raw":{
 "bidwinnrNm":"인터젠컨설팅 주식회사",
 "sucsfbidAmt":"114000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01540517-001",
@@ -7232,7 +8153,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 텀타",
 "sucsfbidAmt":"97350000"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01686579-000",
@@ -7255,7 +8179,10 @@
 "raw":{
 "bidwinnrNm":"컬처코리아(주)",
 "sucsfbidAmt":"250000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01606495-001",
@@ -7278,7 +8205,10 @@
 "raw":{
 "bidwinnrNm":"(주)종합건축사사무소 선기획",
 "sucsfbidAmt":"0"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01685458-002",
@@ -7302,7 +8232,10 @@
 "bidwinnrNm":"주식회사 모노플로우",
 "sucsfbidAmt":"57565200",
 "sucsfbidRate":"96.798"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01685526-002",
@@ -7326,7 +8259,10 @@
 "bidwinnrNm":"주식회사 모노플로우",
 "sucsfbidAmt":"56271600",
 "sucsfbidRate":"98.702"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01689169-000",
@@ -7350,7 +8286,10 @@
 "bidwinnrNm":"주식회사 드랩",
 "sucsfbidAmt":"57000000",
 "sucsfbidRate":"96.712"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01655690-000",
@@ -7373,7 +8312,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 비오피",
 "sucsfbidAmt":"80000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01689902-000",
@@ -7396,7 +8338,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 에이티앤아이",
 "sucsfbidAmt":"116000000"
-}
+},
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01685324-000",
@@ -7419,7 +8364,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 엠앤씨커뮤니케이션즈",
 "sucsfbidAmt":"240000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교육"
 },
 {
 "id":"R26BK01699055-000",
@@ -7443,7 +8391,10 @@
 "bidwinnrNm":"(주)인프라칩",
 "sucsfbidAmt":"41901000",
 "sucsfbidRate":"85.33"
-}
+},
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01653844-000",
@@ -7466,7 +8417,10 @@
 "raw":{
 "bidwinnrNm":"(주)일주지앤에스",
 "sucsfbidAmt":"75000000"
-}
+},
+"instGroup":"민간",
+"instType":"협회·조합",
+"sector":"기타"
 },
 {
 "id":"R26BK01702404-000",
@@ -7490,7 +8444,10 @@
 "bidwinnrNm":"별별기획",
 "sucsfbidAmt":"29500000",
 "sucsfbidRate":"97.901"
-}
+},
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"기타"
 },
 {
 "id":"R26BK01664735-000",
@@ -7513,7 +8470,10 @@
 "raw":{
 "bidwinnrNm":"한국기술교육대학교 산학협력단",
 "sucsfbidAmt":"75000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"의료·보건·복지"
 },
 {
 "id":"R26BK01691091-000",
@@ -7537,7 +8497,10 @@
 "bidwinnrNm":"주식회사 드랩",
 "sucsfbidAmt":"54000000",
 "sucsfbidRate":"91.056"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01682812-000",
@@ -7561,7 +8524,10 @@
 "bidwinnrNm":"주식회사 시즌",
 "sucsfbidAmt":"41700000",
 "sucsfbidRate":"98.349"
-}
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01679438-000",
@@ -7584,7 +8550,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 크라우드웍스",
 "sucsfbidAmt":"261104800"
-}
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"국방·치안·안전"
 },
 {
 "id":"R26BK01626217-000",
@@ -7607,7 +8576,10 @@
 "raw":{
 "bidwinnrNm":"(주)와이즈넛",
 "sucsfbidAmt":"1123400000"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01628568-000",
@@ -7630,7 +8602,10 @@
 "raw":{
 "bidwinnrNm":"(주)가온아이",
 "sucsfbidAmt":"2778000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"금융·보험"
 },
 {
 "id":"R26BK01704951-000",
@@ -7654,7 +8629,10 @@
 "bidwinnrNm":"주식회사 드림정보",
 "sucsfbidAmt":"39200000",
 "sucsfbidRate":"98"
-}
+},
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육"
 },
 {
 "id":"R26BK01697559-000",
@@ -7678,7 +8656,10 @@
 "bidwinnrNm":"주식회사 한국안전101",
 "sucsfbidAmt":"1015030",
 "sucsfbidRate":"90.184"
-}
+},
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01674435-000",
@@ -7701,7 +8682,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 티유컨설팅",
 "sucsfbidAmt":"45553200"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01673018-000",
@@ -7725,7 +8709,10 @@
 "bidwinnrNm":"주식회사에코페이스",
 "sucsfbidAmt":"334290000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01696309-000",
@@ -7749,7 +8736,10 @@
 "bidwinnrNm":"주식회사 센티널테크놀로지",
 "sucsfbidAmt":"9955000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01680670-000",
@@ -7773,7 +8763,10 @@
 "bidwinnrNm":"주식회사 선도소프트",
 "sucsfbidAmt":"95000000",
 "sucsfbidRate":"94.437"
-}
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"농림·해양수산"
 },
 {
 "id":"R26BK01698697-000",
@@ -7797,7 +8790,10 @@
 "bidwinnrNm":"주식회사 에이아이웍스( AIWORKX Inc.)",
 "sucsfbidAmt":"99990000",
 "sucsfbidRate":"99.99"
-}
+},
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01688774-000",
@@ -7821,7 +8817,10 @@
 "bidwinnrNm":"주식회사 에이엑스",
 "sucsfbidAmt":"27500000",
 "sucsfbidRate":"100"
-}
+},
+"instGroup":"민간",
+"instType":"협회·조합",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01678113-000",
@@ -7844,7 +8843,10 @@
 "raw":{
 "bidwinnrNm":"마이스토리돌 주식회사",
 "sucsfbidAmt":"75000000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01671764-000",
@@ -7867,7 +8869,10 @@
 "raw":{
 "bidwinnrNm":"주식회사 메트릭스알앤씨",
 "sucsfbidAmt":"56900000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01655589-000",
@@ -7890,7 +8895,10 @@
 "raw":{
 "bidwinnrNm":"무한지식공작소 주식회사",
 "sucsfbidAmt":"68310000"
-}
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01674171-000",
@@ -7913,6 +8921,9 @@
 "raw":{
 "bidwinnrNm":"코데이터솔루션 주식회사",
 "sucsfbidAmt":"102400000"
-}
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"산업·기업지원"
 }
 ]

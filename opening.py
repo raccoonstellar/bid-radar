@@ -6,7 +6,7 @@
  - 유찰(낙찰금액 0·"공고문참조")은 재공고 신호로 별도 표기
  - 콜센터·BPO 운영 낙찰사는 경쟁자가 아니라 AICC 도입 접점 → tag "partner"
 
-사용: python3 opening.py                 # 마지막 성공일-1 ~ 오늘 (3~14일)
+사용: python3 opening.py                 # 마지막 성공일-1 ~ 오늘 (3~14일) + 1년 소급 이어받기
       python3 opening.py 20260910 20260917
       python3 opening.py --probe         # API 응답 필드명 1건 출력 (첫 연결 확인용)
 필요: data.go.kr 「조달청_나라장터 낙찰정보서비스」 활용신청 승인 + G2B_KEY
@@ -37,7 +37,12 @@ import importlib.util as _iu
 _spec = _iu.spec_from_file_location("screen_g2b", os.path.join(os.path.dirname(os.path.abspath(__file__)), "screen_g2b.py"))
 _sg = _iu.module_from_spec(_spec); _spec.loader.exec_module(_sg)
 STRONG = ["챗봇","콜봇","AICC","IPCC","생성형","LLM","RAG","OCR","콜센터","상담","음성인식","에이전트","Agent","AI","인공지능","비정형","문서","STT","TTS","민원"]
-KEEP_DAYS = 92   # 개찰일 기준 보관기간 (약 3개월)
+KEEP_DAYS = 365  # 개찰일 기준 보관기간 (1년)
+# 1년 소급 — 일일 한도(1,000회)를 넘지 않게 하루에 정해진 구간(7일 단위)만 받고 다음 실행이 이어받는다.
+# 진행 위치는 docs/data/backfill.json 에 기록 (coveredFrom = 이 날짜부터 오늘까지는 수집 완료)
+BACKFILL_RANGES = int(os.environ.get("BACKFILL_RANGES", "13"))   # 하루 13구간 ≈ 300회 호출 → 39구간을 3일에
+BACKFILL = f"{DATA}/backfill.json"
+from inst_class import classify_inst
 PARTNER = re.compile(r"콜센터.*(운영|위탁)|상담센터.*(운영|위탁)|BPO|고객센터 운영")
 
 def _keep(bucket, reason):
@@ -55,9 +60,11 @@ def money(v):
     except Exception: return 0
 
 LAST_ERR = {}
+FETCH = {"ok": True, "calls": 0}   # 직전 fetch() 가 빠짐없이 받았는지 / 누적 호출 수
 def _try(base, op, bgn, end):
     params = {"inqryDiv": "1", "type": "json", "inqryBgnDt": bgn, "inqryEndDt": end, "pageNo": "1", "numOfRows": "1", "ServiceKey": KEY}
     url = f"{base}/{op}?" + urllib.parse.urlencode(params, safe="")
+    FETCH["calls"] += 1
     try:
         with urllib.request.urlopen(url, timeout=60) as r: body = r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
@@ -74,6 +81,7 @@ def _try(base, op, bgn, end):
 def fetch(ops, bgn, end, rows=200, max_pages=25, tries=6):
     """ops: 오퍼레이션 후보 리스트. 첫 성공 조합으로 페이징."""
     base_used = op = None
+    FETCH["ok"] = True
     for o in (ops if isinstance(ops, list) else [ops]):
         for base in BASES:
             for a in range(5):
@@ -84,7 +92,7 @@ def fetch(ops, bgn, end, rows=200, max_pages=25, tries=6):
             if base_used: break
         if base_used: break
     if not base_used:
-        print(f"  ! 낙찰정보서비스 연결 실패 — " + " | ".join(f"{k}: {v}" for k, v in LAST_ERR.items()), file=sys.stderr); return []
+        print(f"  ! 낙찰정보서비스 연결 실패 — " + " | ".join(f"{k}: {v}" for k, v in LAST_ERR.items()), file=sys.stderr); FETCH["ok"] = False; return []
     print(f"  · 오퍼레이션 {op}", file=sys.stderr)
     got, page, total, failed = [], 1, None, []
     while True:
@@ -92,6 +100,7 @@ def fetch(ops, bgn, end, rows=200, max_pages=25, tries=6):
         url = f"{base_used}/{op}?" + urllib.parse.urlencode(params, safe="")
         j = None
         for a in range(tries):
+            FETCH["calls"] += 1
             try:
                 with urllib.request.urlopen(url, timeout=60) as r: j = json.loads(r.read().decode("utf-8", "replace")); break
             except Exception: j = None; time.sleep(1.5 * (a + 1))
@@ -105,7 +114,9 @@ def fetch(ops, bgn, end, rows=200, max_pages=25, tries=6):
             got.extend(items); total = int(bd.get("totalCount") or 0)
         if total is not None and (page * rows >= total or page >= max_pages): break
         page += 1; time.sleep(0.3)
-    if failed: print(f"  ! {op}: 실패 페이지 {failed}", file=sys.stderr)
+    if failed: print(f"  ! {op}: 실패 페이지 {failed}", file=sys.stderr); FETCH["ok"] = False
+    if total and total > max_pages * rows:
+        print(f"  ! {op} {bgn[:8]}~{end[:8]}: 총 {total}건 중 {max_pages * rows}건까지만 받음 (구간당 상한)", file=sys.stderr)
     return got
 
 def main():
@@ -126,25 +137,30 @@ def main():
     except Exception: comps = []
     if len(sys.argv) >= 3 and not sys.argv[1].startswith("--"): b, e = sys.argv[1], sys.argv[2]
     else:
-        back = KEEP_DAYS if not comps else 3   # 첫 적재는 보관기간 전체 소급
+        back = 14 if not comps else 3   # 첫 적재는 2주만 — 나머지는 아래 소급이 나눠 받는다
         try:
             last = dt.date.fromisoformat(max(c["fetchedOn"] for c in comps if c.get("fetchedOn")))
             back = max(3, min(14, (today - last).days + 1))
         except Exception: pass
         b = (today - dt.timedelta(days=back)).strftime("%Y%m%d"); e = today.strftime("%Y%m%d")
+    manual = len(sys.argv) >= 3 and not sys.argv[1].startswith("--")
     ranges = [(b, e)]
-    # 보관기간 소급 (v0.9: 30일 → 90일 확장) — 보관분의 가장 오래된 개찰일이 보관 시작보다 5일 넘게 늦으면 그 구간을 7일 단위로 메운다 (1회성, ~200회 호출)
-    if comps and not (len(sys.argv) >= 3 and not sys.argv[1].startswith("--")):
-        oldest = min((c.get("date") or c.get("fetchedOn") or today.isoformat()) for c in comps)
-        start = today - dt.timedelta(days=KEEP_DAYS)
-        gap_end = dt.date.fromisoformat(oldest)
-        if (gap_end - start).days > 5:
-            print(f"  · 소급 수집 {start} ~ {gap_end} (보관 {KEEP_DAYS}일 확장)", file=sys.stderr)
-            cur = start
-            while cur <= gap_end:
-                nxt = min(cur + dt.timedelta(days=6), gap_end)
-                ranges.append((cur.strftime("%Y%m%d"), nxt.strftime("%Y%m%d"))); cur = nxt + dt.timedelta(days=1)
-    print(f"[개찰결과] {ranges[0][0]}0000 ~ {ranges[0][1]}2359" + (f" + 소급 {len(ranges)-1}구간" if len(ranges) > 1 else ""))
+    # 1년 소급 — coveredFrom 앞쪽을 7일 구간으로, 최신 → 과거 순서로 하루 BACKFILL_RANGES 개씩 메운다.
+    # 구간을 빠짐없이 받았을 때만 coveredFrom 을 당긴다 → 중단돼도 다음 실행이 같은 자리부터 이어받고, 재실행해도 중복이 없다(공고번호-차수로 거름)
+    start = today - dt.timedelta(days=KEEP_DAYS)
+    try: bf = json.load(open(BACKFILL, encoding="utf-8"))
+    except Exception: bf = {}
+    if not bf.get("coveredFrom"):
+        dates = [c["date"] for c in comps if c.get("date")]
+        bf["coveredFrom"] = min(dates) if dates else (today - dt.timedelta(days=14)).isoformat()
+    covered = max(dt.date.fromisoformat(bf["coveredFrom"]), start)
+    back_ranges = []
+    if not manual:
+        cur = covered
+        while cur > start and len(back_ranges) < BACKFILL_RANGES:
+            lo = max(cur - dt.timedelta(days=7), start)
+            back_ranges.append((lo, cur - dt.timedelta(days=1))); cur = lo
+    print(f"[개찰결과] {ranges[0][0]}0000 ~ {ranges[0][1]}2359" + (f" + 소급 {len(back_ranges)}구간" if back_ranges else ""))
 
     before = len(comps)
     kept = []
@@ -152,16 +168,16 @@ def main():
         bk, rs, sc, *_ = _sg.classify({"bidNtceNm": c.get("name",""), "presmptPrce": c.get("budget") or c.get("amount",0), "dminsttNm": c.get("inst","")}, c.get("kind","용역"), today)
         if not _keep(bk, rs): continue
         c["score"], c["bucket"], c["fit"] = sc, bk, rs          # 규칙 갱신 시 적합도도 재판정
+        c["instGroup"], c["instType"], c["sector"] = classify_inst(c.get("inst", ""))   # 기관 분류도 같은 규칙으로 재분류
         kept.append(c)
     comps = kept
     if len(comps) != before: print(f"  · 누적 재필터: {before} → {len(comps)}건", file=sys.stderr)
     seen = {c["id"] for c in comps}
     try: est = {b.get("bidNo") or str(b["id"]).rsplit("-",1)[0]: b.get("amount") for b in json.load(open(f"{DATA}/bids.json", encoding="utf-8"))}
     except Exception: est = {}
-    added = 0
-    for (rb, re_), kind in [(r, k) for r in ranges for k in OPS]:
-        items = fetch(OPS[kind], rb + "0000", re_ + "2359")
-        print(f"  {kind} {rb}~{re_}: {len(items)}건")
+    def ingest(items, kind):
+        """응답 항목 → comps 추가. 추가 건수 반환"""
+        n = 0
         for it in items:
             name = str(pick(it, F["name"]))
             # 입찰공고와 같은 필터 통과 건만 (OPEN 이 됐을 사업 = 우리가 경쟁했을 사업). 감리·연구(SIGNAL)·노이즈는 제외
@@ -176,6 +192,7 @@ def main():
             except Exception: rate = None
             if rate is None and amt and budget: rate_est = round(amt / budget * 100, 1)   # 추정가격 대비 (예정가격 미공개)
             winner = str(pick(it, F["winner"]))
+            ig, it_, sec = classify_inst(pick(it, F["inst"]))
             failed = (amt == 0) or ("유찰" in str(pick(it, F["flag"]))) or (winner == "")
             comps.append({
                 "id": cid, "kind": kind, "name": name, "inst": str(pick(it, F["inst"])),
@@ -184,17 +201,43 @@ def main():
                 "date": re.sub(r"\D", "", str(pick(it, F["date"])))[:8] and dt.datetime.strptime(re.sub(r"\D", "", str(pick(it, F["date"])))[:8], "%Y%m%d").date().isoformat(),
                 "result": "유찰" if failed else "낙찰",
                 "tag": "partner" if PARTNER.search(name) else "competitor",
+                "instGroup": ig, "instType": it_, "sector": sec,
                 "fetchedOn": today.isoformat(),
                 "raw": {k: it.get(k) for k in ("bidwinnrNm","sucsfbidAmt","sucsfbidRate","opengDt","progrsDivCdNm") if it.get(k) not in (None, "")},
             })
-            seen.add(cid); added += 1
+            seen.add(cid); n += 1
+        return n
+
+    added = 0
+    for kind in OPS:
+        items = fetch(OPS[kind], ranges[0][0] + "0000", ranges[0][1] + "2359")
+        print(f"  {kind} {ranges[0][0]}~{ranges[0][1]}: {len(items)}건")
+        added += ingest(items, kind)
+    back_added = 0
+    for lo, hi in back_ranges:
+        ok = True; got = 0
+        for kind in OPS:
+            items = fetch(OPS[kind], lo.strftime("%Y%m%d") + "0000", hi.strftime("%Y%m%d") + "2359")
+            if not FETCH["ok"]: ok = False; break
+            got += len(items); back_added += ingest(items, kind)
+        if not ok:
+            print(f"  ! 소급 {lo}~{hi} 수집 불완전 — 다음 실행이 이 구간부터 다시 받는다", file=sys.stderr); break
+        covered = lo
+        print(f"  소급 {lo}~{hi}: {got}건")
+    added += back_added
+    if not manual:
+        left = max(0, -(-(covered - start).days // 7))
+        bf.update({"coveredFrom": covered.isoformat(), "target": start.isoformat(), "keepDays": KEEP_DAYS,
+                   "complete": covered <= start, "rangesLeft": left, "updatedOn": today.isoformat()})
+        json.dump(bf, open(BACKFILL, "w", encoding="utf-8"), ensure_ascii=False)
+        print(f"[소급] {covered} 까지 수집 · 목표 {start} · " + ("완료" if covered <= start else f"남은 구간 {left}개 (약 {-(-left // BACKFILL_RANGES)}일)") + f" · 이번 실행 API 호출 {FETCH['calls']}회")
     # 보관: 개찰일 기준 최근 KEEP_DAYS일 롤링 (날짜 없는 건은 수집일 기준)
     cutoff = (today - dt.timedelta(days=KEEP_DAYS)).isoformat()
     comps = [c for c in comps if (c.get("date") or c.get("fetchedOn") or "") >= cutoff]
     comps.sort(key=lambda c: (c.get("date") or ""), reverse=True)
     comps = comps[:5000]
     json.dump(comps, open(f"{DATA}/competitors.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0, separators=(",", ":"))
-    print(f"[개찰결과] 신규 {added}건 · 최근 {KEEP_DAYS}일 보관 {len(comps)}건 (유찰 {sum(1 for c in comps if c['result']=='유찰')})")
+    print(f"[개찰결과] 신규 {added}건 (소급분 {back_added}) · 최근 {KEEP_DAYS}일 보관 {len(comps)}건 (유찰 {sum(1 for c in comps if c['result']=='유찰')})")
 
 if __name__ == "__main__":
     main()
