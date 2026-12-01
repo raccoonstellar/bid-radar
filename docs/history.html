@@ -33,23 +33,34 @@ a:hover{text-decoration:underline}
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
-/* top nav */
+/* top nav (index.html 과 동일) */
 header.top{position:sticky;top:0;z-index:30;background:var(--page);border-bottom:1px solid var(--border)}
-.navin{max-width:1100px;margin:0 auto;padding:10px 16px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+.navin{max-width:1180px;margin:0 auto;padding:10px 16px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
 .brand{display:flex;align-items:baseline;gap:10px;min-width:0;white-space:nowrap}
-h1{font-size:15px;font-weight:800;margin:0;letter-spacing:-.02em}
-.brand a{font-size:12.5px;color:var(--muted)}
-nav.tabs{display:flex;gap:4px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:4px}
-nav.tabs a{padding:7px 15px;border-radius:999px;color:var(--muted);font-weight:600;white-space:nowrap;font-size:13.5px}
+h1,.brand .home{font-size:15px;font-weight:800;margin:0;letter-spacing:-.02em;color:var(--text)}
+.brand .home:hover{text-decoration:none;color:var(--accent)}
+nav.tabs{display:flex;gap:2px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:4px}
+nav.tabs a{padding:7px 13px;border-radius:999px;color:var(--muted);font-weight:600;white-space:nowrap;font-size:13.5px;display:inline-flex;align-items:center;gap:5px}
 nav.tabs a:hover{text-decoration:none;color:var(--text)}
 nav.tabs a[aria-current="page"]{background:var(--ink);color:var(--on-ink)}
+nav.tabs a b{font-size:11px;font-weight:700;background:var(--tile2);color:var(--muted);border-radius:999px;padding:0 6px;line-height:17px}
+nav.tabs a b:empty{display:none}
+nav.tabs a[aria-current="page"] b{background:rgba(127,127,127,.35);color:var(--on-ink)}
 .cta{justify-self:end;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:700;padding:8px 16px;cursor:pointer;white-space:nowrap;font-size:13.5px}
 .cta:hover{filter:brightness(1.08)}
-@media (max-width:860px){
+@media (max-width:1080px){
   .navin{display:flex;overflow-x:auto;scrollbar-width:none;gap:10px;padding:8px 12px}
   .navin::-webkit-scrollbar{display:none}
   .navin>*{flex:0 0 auto}
 }
+.subin{max-width:1180px;margin:0 auto;padding:0 16px 8px;display:flex;align-items:center;justify-content:center;gap:14px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.subin::-webkit-scrollbar{display:none}
+.subin h1{font-size:13px;color:var(--muted);font-weight:700}
+nav.sub{display:flex;gap:2px}
+nav.sub a{padding:5px 12px;border-radius:999px;color:var(--muted);font-weight:600;font-size:13px;white-space:nowrap}
+nav.sub a:hover{text-decoration:none;color:var(--text)}
+nav.sub a[aria-current="page"]{background:var(--accent-soft);color:var(--accent)}
+@media (max-width:600px){.subin{justify-content:flex-start;padding:0 12px 8px}}
 #strip{background:var(--accent-soft);color:var(--text);font-size:12.5px;text-align:center;padding:6px 16px;border-bottom:1px solid var(--border)}
 #strip[hidden]{display:none}
 .meta{max-width:1100px;margin:0 auto;padding:12px 16px 0;color:var(--muted);font-size:12.5px;text-align:center}
@@ -215,14 +226,26 @@ footer.note{max-width:960px;margin:0 auto;color:var(--faint);font-size:11.5px;pa
 <body>
 <header class="top">
   <div class="navin">
-    <div class="brand"><h1>투찰 이력 레이더</h1><a href="index.html">입찰 레이더</a></div>
-    <nav class="tabs" aria-label="화면">
+    <div class="brand"><a class="home" href="index.html">입찰 레이더</a></div>
+    <nav class="tabs" aria-label="입찰 레이더">
+      <a href="index.html#today">오늘</a>
+      <a href="index.html#review">검토</a>
+      <a href="index.html#prespec">사전규격</a>
+      <a href="index.html#signal">사전영업</a>
+      <a href="index.html#watch">지켜볼 것</a>
+      <a href="index.html#comp">낙찰</a>
+      <a href="history.html" aria-current="page">투찰 이력</a>
+    </nav>
+    <button class="cta" id="cta" type="button">포지큐브 보기</button>
+  </div>
+  <div class="subin">
+    <h1>투찰 이력 레이더</h1>
+    <nav class="sub" aria-label="투찰 이력 화면">
       <a href="#company" data-v="company">업체 분석</a>
       <a href="#market" data-v="market">시장 전체</a>
       <a href="#notices" data-v="notices">공고 목록</a>
       <a href="#sim" data-v="sim">투찰가 시뮬레이터</a>
     </nav>
-    <button class="cta" id="cta" type="button">포지큐브 보기</button>
   </div>
 </header>
 <div id="strip" role="status" hidden></div>
@@ -967,7 +990,7 @@ function go(key){
 }
 function render(){
   var r=route();
-  Array.prototype.forEach.call(document.querySelectorAll('nav.tabs a'),function(a){
+  Array.prototype.forEach.call(document.querySelectorAll('nav.sub a'),function(a){
     if(a.getAttribute('data-v')===r.view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   clear(main);chartRedraw=null;
   document.body.setAttribute('data-v',r.view);
