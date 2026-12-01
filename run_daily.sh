@@ -12,4 +12,5 @@ command -v pdftotext >/dev/null 2>&1 || (apt-get install -y -qq poppler-utils >/
 python3 prespec.py || { echo "  ! 사전규격 단계 실패 — 아래 probe 결과를 보고에 그대로 포함할 것"; python3 prespec.py --probe 2>&1 | tail -5; }
 python3 read_notice.py || echo "  ! 공고서 확인 단계 실패 — 수집·병합은 완료됨"
 python3 opening.py || echo "  ! 개찰결과 단계 실패 — 낙찰정보서비스 활용신청 확인"
+python3 bidhist.py || echo "  ! 투찰 이력 단계 실패 — 수집·병합은 완료됨 (docs/history.html 데이터만 갱신 안 됨)"
 exit 0
