@@ -118,6 +118,7 @@ input:disabled{opacity:.55}
 .btn:hover{background:var(--hover)}
 .btn[disabled]{opacity:.45;cursor:default}
 .seg{display:inline-flex;flex-wrap:wrap;gap:6px}
+select.fsel{border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:8px 12px;max-width:100%}
 .seg button{border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;color:var(--muted);white-space:nowrap}
 .seg button:hover{color:var(--text)}
 .seg button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
@@ -229,6 +230,7 @@ footer.note{max-width:960px;margin:0 auto;color:var(--faint);font-size:11.5px;pa
     <div class="brand"><a class="home" href="index.html">입찰 레이더</a></div>
     <nav class="tabs" aria-label="입찰 레이더">
       <a href="index.html#today">오늘</a>
+      <a href="index.html#week">주간</a>
       <a href="index.html#review">검토</a>
       <a href="index.html#prespec">사전규격</a>
       <a href="index.html#signal">사전영업</a>
@@ -260,7 +262,7 @@ var HOME='6638700651', HOME_NAME='포지큐브', PAGE=100, LS_KEY='bidhist.lastC
 var SVGNS='http://www.w3.org/2000/svg';
 var main=document.getElementById('main'), metaEl=document.getElementById('meta');
 var D=null;            // built dataset
-var ui={mSort:'bids',mDir:-1,mMin:3,mQ:'',mKind:'S',nQ:'',nMonths:0,nSort:'dt',nDir:-1,detPts:10,
+var ui={mSort:'bids',mDir:-1,mMin:3,mQ:'',mKind:'S',mSec:{},nSc:'',nIg:'',gapPts:10,nQ:'',nMonths:0,nSort:'dt',nDir:-1,detPts:10,
   sim:{budget:null,pts:10,my:95,low:85,cos:[],ag:''}};
 var loadState='loading';
 
@@ -299,6 +301,8 @@ function fmtDev(x){return x==null?'–':(x>0?'+':'')+(x*100).toFixed(2)+'%';}
 function devEl(x){if(x==null)return h('span',{class:'muted',text:'–'});return h('span',{class:x>0?'pos':x<0?'neg':'',text:fmtDev(x)});}
 function fmtBiz(b){return /^\d{10}$/.test(b)?b.slice(0,3)+'-'+b.slice(3,5)+'-'+b.slice(5):b;}
 function norm(v){return str(v).toLowerCase().replace(/\s+/g,'');}
+// 업체명 비교용: 법인 표기((주)·주식회사 등)와 공백 제거
+function nkey(v){return str(v).replace(/\(주\)|㈜|주식회사|\(유\)|유한회사|\(사\)|\(재\)|사단법인|재단법인/g,'').replace(/\s+/g,'').toLowerCase();}
 function coHref(key){return '#company/'+encodeURIComponent(key);}
 function g2bHref(n){return 'https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo='+encodeURIComponent(n.no)+'&bidPbancOrd='+encodeURIComponent(n.ord);}
 function median(a){if(!a.length)return null;var b=a.slice().sort(function(x,y){return x-y;}),m=b.length>>1;return b.length%2?b[m]:(b[m-1]+b[m])/2;}
@@ -324,7 +328,7 @@ function build(raw){
     var n={id:str(r.id),no:str(r.no),ord:str(r.ord),k:r.k==='S'?'용역':r.k==='T'?'물품':str(r.k),
       nm:str(r.nm).trim(),dt:str(r.dt).slice(0,10),st:str(r.st).trim(),dm:str(r.dm).trim(),org:str(r.nt).trim(),
       n:null,first:null,bids:null};
-    n.kc=r.k==='S'||r.k==='T'?r.k:'';
+    n.kc=r.k==='S'||r.k==='T'?r.k:'';n.ig=str(r.ig).trim()||'미분류';n.sc=str(r.sc).trim()||'미분류';
     if(Array.isArray(r.w)&&(r.w[0]!=null||r.w[1]!=null)){
       n.first={name:str(r.w[0]).trim(),biz:str(r.w[1]).trim(),amt:num(r.w[2])};
       n.first.key=bizKey(n.first.biz,n.first.name);
@@ -389,6 +393,10 @@ function build(raw){
     coList.push(c);
   });
   coList.sort(function(a,b){return b.bids-a.bids||a.name.localeCompare(b.name,'ko');});
+  var byName=new Map();
+  coList.forEach(function(c){c.names.forEach(function(cnt,nm){var k=nkey(nm);if(k&&!byName.has(k))byName.set(k,c.key);});});
+  function tally(f){var m=new Map();notices.forEach(function(n){m.set(f(n),(m.get(f(n))||0)+1);});return Array.from(m.entries()).sort(function(a,b){return b[1]-a[1]||a[0].localeCompare(b[0],'ko');});}
+  var secList=tally(function(n){return n.sc;}),igList=tally(function(n){return n.ig;});
   var ags=new Map(),agList=[];
   notices.forEach(function(n){
     var nm=n.dm||'(기관 미상)',a=ags.get(nm);
@@ -397,7 +405,7 @@ function build(raw){
   });
   agList.sort(function(a,b){return b.notices.length-a.notices.length||a.name.localeCompare(b.name,'ko');});
   return {gen:str(raw&&raw.generatedAt),range:raw&&Array.isArray(raw.range)?raw.range.map(str):[],scope:str(raw&&raw.scope),
-    notices:notices,cos:cos,coList:coList,withB:withB,ags:ags,agList:agList};
+    notices:notices,cos:cos,coList:coList,withB:withB,ags:ags,agList:agList,byName:byName,secList:secList,igList:igList};
 }
 
 /* ---------- generic table with "더 보기" ---------- */
@@ -521,17 +529,20 @@ function companyStats(c){
       if(b.amt&&me.amt){o.cmp++;o.rs+=b.amt/me.amt;if(b.amt<me.amt)o.lower++;}
     });
   });
+  var scm=new Map();
+  c.entries.forEach(function(e){var s=scm.get(e.n.sc);if(!s){s={name:e.n.sc,bids:0,wins:0,disq:0};scm.set(e.n.sc,s);}s.bids++;if(e.b.isFirst)s.wins++;if(e.b.disq)s.disq++;});
+  var scs=Array.from(scm.values()).sort(function(a,b){return b.bids-a.bids||b.wins-a.wins||a.name.localeCompare(b.name,'ko');});
   var opps=Array.from(opp.values());
   opps.forEach(function(o){var cc=D.cos.get(o.key);o.name=cc?cc.name:o.key;o.avg=o.cmp?o.rs/o.cmp*100:null;});
   opps.sort(function(a,b){return b.met-a.met||b.wins-a.wins||a.name.localeCompare(b.name,'ko');});
   var ags=Array.from(ag.values()).sort(function(a,b){return b.bids-a.bids||b.wins-a.wins||a.name.localeCompare(b.name,'ko');});
-  return {devs:devs,opps:opps,ags:ags};
+  return {devs:devs,opps:opps,ags:ags,scs:scs};
 }
 var acSeq=0;
 // o: {placeholder,label,find(q,qDigits)->[{main,sub,val}],pick(val)}
 function searchBox(o){
   var id='ac'+(++acSeq);
-  var input=h('input',{type:'search',placeholder:o.placeholder,autocomplete:'off',role:'combobox','aria-expanded':'false','aria-controls':id,'aria-label':o.label});
+  var input=h('input',{type:'search',placeholder:o.placeholder,value:o.value||null,autocomplete:'off',role:'combobox','aria-expanded':'false','aria-controls':id,'aria-label':o.label});
   var list=h('ul',{class:'ac',id:id,role:'listbox',hidden:true}),items=[],sel=-1;
   function close(){list.hidden=true;input.setAttribute('aria-expanded','false');sel=-1;}
   function mark(){Array.prototype.forEach.call(list.children,function(li,i){li.setAttribute('aria-selected',i===sel?'true':'false');if(i===sel&&li.scrollIntoView)li.scrollIntoView({block:'nearest'});});}
@@ -568,11 +579,17 @@ function findCos(q,qd,skip){
   }
   return out;
 }
-function renderCompany(key){
+function renderCompany(key,hint){
   var c=D.cos.get(key);
-  var bar=h('div',{class:'bar center'},searchBox({placeholder:'업체명 또는 사업자번호 검색',label:'업체 검색',find:findCos,pick:go}),
+  var bar=h('div',{class:'bar center'},searchBox({placeholder:'업체명 또는 사업자번호 검색',label:'업체 검색',find:findCos,pick:go,value:hint||''}),
     h('button',{class:'btn',type:'button',disabled:key===HOME,onclick:function(){go(HOME);}},HOME_NAME+'로 돌아가기'));
   if(!c){
+    if(hint){
+      main.appendChild(hero('업체 분석','투찰 이력에서 아직 찾지 못했습니다(수집 범위 밖이거나 수집 대기)',
+        '「'+hint+'」 — 이름이 조금 다르게 등록됐을 수 있습니다. 아래 검색창에서 일부만 입력해 찾아보세요.'));
+      main.appendChild(bar);
+      return;
+    }
     main.appendChild(hero('업체 분석',key===HOME?HOME_NAME+' 투찰 이력이 아직 없습니다':'투찰 이력이 없는 업체입니다',
       '수집된 투찰자 목록에 이 업체가 없습니다. 아래 검색창에서 다른 업체를 찾아보세요.'));
     main.appendChild(bar);
@@ -619,6 +636,10 @@ function renderCompany(key){
         h('td',{class:'r',text:fmtInt(o.lower)+(o.cmp?' / '+fmtInt(o.cmp):'')}),
         h('td',{class:'r',title:'상대 투찰가 ÷ 내 투찰가의 평균',text:fmtPct(o.avg)}));
     }}),null,'secOpp'));
+  main.appendChild(card('산업별 투찰 분포',fmtInt(st.scs.length)+'개 산업 · 수요기관명 기준 자동 분류',pagedTable({
+    cols:[{t:'산업'},{t:'투찰',r:1},{t:'1위',r:1},{t:'부적격',r:1}],rows:st.scs,page:30,
+    rowFn:function(a){return h('tr',null,h('td',{text:a.name}),h('td',{class:'r em',text:fmtInt(a.bids)}),h('td',{class:'r',text:fmtInt(a.wins)}),h('td',{class:'r',text:fmtInt(a.disq)}));}
+  }),null,'secSc'));
   main.appendChild(card('수요기관별 요약',fmtInt(st.ags.length)+'개 기관',pagedTable({
     cols:[{t:'수요기관'},{t:'투찰',r:1},{t:'1위',r:1},{t:'부적격',r:1}],rows:st.ags,page:30,
     rowFn:function(a){return h('tr',null,h('td',{text:a.name}),h('td',{class:'r em',text:fmtInt(a.bids)}),h('td',{class:'r',text:fmtInt(a.wins)}),h('td',{class:'r',text:fmtInt(a.disq)}));}
@@ -693,11 +714,27 @@ function renderMarket(){
     return h('button',{type:'button','data-k':p[0],'aria-pressed':ui.mKind===p[0]?'true':'false',onclick:function(){
       ui.mKind=p[0];Array.prototype.forEach.call(seg.children,function(b){b.setAttribute('aria-pressed',b.getAttribute('data-k')===p[0]?'true':'false');});draw();}},p[1]);}));
   main.appendChild(h('div',{class:'bar'},seg,h('div',{class:'grow'},q),h('label',{class:'inl'},'최소 투찰',min,'건 이상'),cnt));
+  var secSeg=h('div',{class:'seg',role:'group','aria-label':'산업',id:'mSec'});
+  function secOn(){return Object.keys(ui.mSec).filter(function(k){return ui.mSec[k];});}
+  function drawSec(){
+    clear(secSeg);
+    secSeg.appendChild(h('button',{type:'button','data-s':'','aria-pressed':secOn().length?'false':'true',onclick:function(){ui.mSec={};drawSec();draw();}},'전체 산업'));
+    D.secList.forEach(function(p){secSeg.appendChild(h('button',{type:'button','data-s':p[0],'aria-pressed':ui.mSec[p[0]]?'true':'false',title:'공고 '+fmtInt(p[1])+'건',
+      onclick:function(){ui.mSec[p[0]]=!ui.mSec[p[0]];drawSec();draw();}},p[0]+' '+fmtInt(p[1])));});
+  }
+  // 산업을 고르면 그 산업 공고만으로 업체별 실적을 다시 센다
+  function coStat(c,kind){
+    var on=secOn();if(!on.length)return c.st[kind];
+    var s={bids:0,wins:0,disq:0,rs:0,rc:0};
+    c.entries.forEach(function(e){if(kind!=='all'&&e.n.kc!==kind)return;if(on.indexOf(e.n.sc)<0)return;s.bids++;if(e.b.isFirst)s.wins++;if(e.b.disq)s.disq++;if(e.b.ratio!=null){s.rs+=e.b.ratio;s.rc++;}});
+    s.winRate=s.bids?s.wins/s.bids*100:null;s.avgRatio=s.rc?s.rs/s.rc*100:null;return s;
+  }
+  main.appendChild(h('div',{class:'bar'},secSeg));
   main.appendChild(body);
   var cols=[{t:'#',r:1},{t:'업체명',sort:'name'},{t:'투찰',r:1,sort:'bids'},{t:'1위',r:1,sort:'wins'},{t:'1위율',r:1,sort:'winRate'},{t:'부적격',r:1,sort:'disq'},{t:'1위 대비 평균 투찰가',r:1,sort:'avgRatio'}];
   function draw(){
     var nq=norm(ui.mQ),k=ui.mSort,d=ui.mDir,kind=ui.mKind,rows=[];
-    D.coList.forEach(function(c){var s=c.st[kind];if(s.bids>=ui.mMin&&s.bids>0&&(!nq||c.q.indexOf(nq)>=0))rows.push({c:c,s:s});});
+    D.coList.forEach(function(c){var s=coStat(c,kind);if(s.bids>=ui.mMin&&s.bids>0&&(!nq||c.q.indexOf(nq)>=0))rows.push({c:c,s:s});});
     rows.sort(function(a,b){
       if(k==='name')return d*a.c.name.localeCompare(b.c.name,'ko');
       var va=a.s[k],vb=b.s[k];
@@ -718,6 +755,7 @@ function renderMarket(){
       }}));
   }
   q.addEventListener('input',function(){ui.mQ=q.value;draw();});
+  drawSec();
   min.addEventListener('input',function(){var v=parseInt(min.value,10);ui.mMin=isFinite(v)&&v>0?v:1;draw();});
   draw();
 }
@@ -739,12 +777,17 @@ function renderNotices(){
   });
   main.appendChild(hero('공고 목록','AI 관련 공고 '+fmtInt(D.notices.length)+'건 · 투찰자 수집 '+fmtInt(D.withB)+'건',
     (D.scope?D.scope+'. ':'')+'행을 누르면 그 공고의 전체 투찰자 목록이 펼쳐집니다.'));
-  main.appendChild(h('div',{class:'bar'},seg,h('div',{class:'grow'},q),cnt));
+  function sel(id,label,list,cur,set){
+    var s=h('select',{id:id,'aria-label':label,class:'fsel'},h('option',{value:''},label+' 전체'));
+    list.forEach(function(p){var o=h('option',{value:p[0]},p[0]+' ('+fmtInt(p[1])+')');if(p[0]===cur)o.selected=true;s.appendChild(o);});
+    s.addEventListener('change',function(){set(s.value);draw();});return s;
+  }
+  main.appendChild(h('div',{class:'bar'},seg,h('div',{class:'grow'},q),sel('nSc','산업',D.secList,ui.nSc,function(v){ui.nSc=v;}),sel('nIg','기관 대분류',D.igList,ui.nIg,function(v){ui.nIg=v;}),cnt));
   main.appendChild(body);
   var cols=[{t:'개찰일',sort:'dt'},{t:'공고명'},{t:'수요기관'},{t:'구분'},{t:'참여',r:1,sort:'n'},{t:'개찰 1위'},{t:'상태'}];
   function draw(){
     var nq=norm(ui.nQ),co=cutoff(ui.nMonths),d=ui.nDir;
-    var rows=D.notices.filter(function(n){return (!co||n.dt>=co)&&(!nq||n.q.indexOf(nq)>=0);});
+    var rows=D.notices.filter(function(n){return (!co||n.dt>=co)&&(!nq||n.q.indexOf(nq)>=0)&&(!ui.nSc||n.sc===ui.nSc)&&(!ui.nIg||n.ig===ui.nIg);});
     if(ui.nSort==='n')rows.sort(function(a,b){
       if(a.n==null&&b.n==null)return 0;if(a.n==null)return 1;if(b.n==null)return -1;
       return d*(a.n-b.n)||(a.dt<b.dt?1:a.dt>b.dt?-1:0);});
@@ -943,6 +986,32 @@ function renderSim(){
   }
   drawCos();
 
+  // 가격점수 격차 통계: 개찰 1위의 추정 가격점수 − 최저가 업체(만점)
+  var gapBody=h('div',{id:'gapBody'});
+  function drawGap(){
+    clear(gapBody);
+    var rs=[],lowest=0;
+    D.notices.forEach(function(n){
+      if(!n.bids||!n.low||!n.first||!n.first.amt)return;
+      var k=0;n.bids.forEach(function(b){if(b.amt)k++;});if(k<2)return;
+      var r=n.low/n.first.amt;if(!(r>0))return;if(r>1)r=1;
+      rs.push(r);if(n.first.amt<=n.low)lowest++;
+    });
+    rs.sort(function(a,b){return a-b;});
+    var pts=ui.gapPts,seg=h('div',{class:'seg',role:'group','aria-label':'가격 배점',id:'gapPts'},[10,20].map(function(p){
+      return h('button',{type:'button','aria-pressed':pts===p?'true':'false',onclick:function(){ui.gapPts=p;drawGap();}},p+'점');}));
+    gapBody.appendChild(h('div',{class:'bar'},h('span',{class:'muted f12',text:'가격 배점'}),seg,h('span',{class:'count',id:'gapN',text:'표본 '+fmtInt(rs.length)+'건 (투찰자 2곳 이상·1위 금액 확인된 공고)'})));
+    if(rs.length<10){gapBody.appendChild(h('div',{class:'empty',id:'gapFew',text:'표본 부족 — 투찰자 목록이 10건 이상 쌓이면 표시됩니다 (현재 '+fmtInt(rs.length)+'건).'}));return;}
+    function g(q){return (quantile(rs,q)-1)*pts;}      // 격차(점) = 배점 × (최저가 ÷ 1위 금액) − 배점
+    function f(v){return (v>=0?'0.0000':v.toFixed(4));}
+    gapBody.appendChild(h('div',{class:'tiles3'},
+      tile('1위가 최저가였던 비율',(lowest/rs.length*100).toFixed(1),'%',fmtInt(lowest)+' / '+fmtInt(rs.length)+'건','acc','gapLow'),
+      tile('1위의 가격점수 격차 (중앙값)',f(g(0.5)),'점','만점 대비 · 배점 '+pts+'점','', 'gapMed'),
+      tile('격차 사분위',f(g(0.25))+' ~ '+f(g(0.75)),'점','가장 큰 격차 '+f((rs[0]-1)*pts)+'점','', 'gapIqr')));
+    gapBody.appendChild(h('p',{class:'tnote',text:'격차 = 배점 × (그 공고 최저 투찰가 ÷ 개찰 1위 금액) − 배점. 사업예산을 알 수 없어 80% 미만 규정은 반영하지 못한 추정치입니다. 0에 가까울수록 1위가 가격에서도 손해를 보지 않았다는 뜻입니다.'}));
+  }
+  main.appendChild(card('가격점수 격차 통계','개찰 1위는 가격점수에서 얼마나 뒤졌나',gapBody,null,'simGap'));
+  drawGap();
   var agBody=h('div');
   main.appendChild(card('발주기관 이력','수요기관 기준',
     h('div',null,h('div',{class:'bar'},searchBox({placeholder:'수요기관명 검색',label:'수요기관 검색',
@@ -1004,7 +1073,10 @@ function render(){
   else{
     var key=r.key;
     if(!key){var last=lsGet();key=last&&D.cos.has(last)?last:HOME;}
-    renderCompany(key);
+    if(key.slice(0,2)==='n:'&&!D.cos.has(key)){      // 입찰 레이더에서 업체명으로 넘어온 경우
+      var nm=key.slice(2).trim(),hit=D.byName.get(nkey(nm));
+      if(hit)renderCompany(hit);else renderCompany(key,nm||' ');
+    }else renderCompany(key);
   }
   window.scrollTo(0,0);
 }

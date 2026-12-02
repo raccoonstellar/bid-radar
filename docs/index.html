@@ -441,12 +441,83 @@ tr.pick{cursor:pointer} tr.pick:hover>td{background:var(--hover)} tr.pick[aria-p
 .lk.on{background:var(--accent-soft);border-color:var(--accent-soft);color:var(--accent)}
 .xbody .tl2{color:var(--muted)}
 @media (max-width:600px){.rows.pre .row{grid-template-columns:74px minmax(0,1fr)}.rows .row.sg{grid-template-columns:70px minmax(0,1fr)}.sty{font-size:11.5px}.rows.pre .dday span{font-size:10px}.bidlink{white-space:normal;line-height:18px;padding:3px 11px;border-radius:14px}.lk{white-space:normal;text-align:left;border-radius:12px}}
+
+/* 사업 흐름·메모·경쟁 정보 */
+.flow{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.flow li{position:relative;border-radius:12px;background:var(--tile);font-size:12px;line-height:1.35;min-width:0}
+.flow li>a,.flow li:not(:has(a)){display:block;padding:7px 10px;color:inherit}
+.flow li b{display:block;font-size:11.5px;color:var(--muted)}
+.flow li span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted)}
+.flow li.on{background:var(--accent-soft)}
+.flow li.on b{color:var(--accent)} .flow li.on span{color:var(--text);font-weight:600}
+.flow li.on a:hover{text-decoration:none;filter:brightness(.97)} .flow li.on a:hover span{text-decoration:underline}
+.flow li.off{background:none;border:1px dashed var(--border)} .flow li.off span{opacity:.75}
+.flow li+li::before{content:"›";position:absolute;left:-7px;top:50%;transform:translateY(-50%);color:var(--faint);font-weight:800;font-size:13px;pointer-events:none}
+@media (max-width:600px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.flow li:nth-child(3)::before{content:none}}
+.row .cl{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+.row .cl b{color:var(--text);font-weight:600}
+.row .memoline{margin:4px 0 0;font-size:12.5px;color:var(--text);background:var(--gold-bg);color:var(--gold-tx);border-radius:8px;padding:2px 9px;display:inline-block;max-width:100%;overflow-wrap:anywhere}
+.row .memoline[hidden]{display:none}
+.dwslot:empty{display:none}
+.dwslot{margin-top:7px;display:flex;flex-wrap:wrap;gap:5px;align-items:center;font-size:12.5px;color:var(--bad);font-weight:700}
+.dwslot button{border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:1px 10px;font-size:12px;line-height:20px;font-weight:600;color:var(--text);cursor:pointer}
+.dwslot button:hover{border-color:var(--bad);color:var(--bad)} .dwslot button.skip{color:var(--muted);border-style:dashed}
+.memobox{margin-top:10px}
+.memobox label{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);font-weight:700}
+.memobox input{flex:1 1 auto;min-width:0;border-radius:10px;padding:6px 10px;font-weight:400}
+table.mini{font-size:12.5px} table.mini th,table.mini td{padding:5px 9px} table.mini td:nth-child(2){min-width:180px}
+.xbody .tw{margin-bottom:10px}
+a.pk:hover{text-decoration:none;filter:brightness(.97)} a.pk b{margin-left:4px}
+.vl{font-size:11px;margin-left:4px;font-weight:700}
+#ioMsg{font-size:12.5px;color:var(--muted)}
+
+/* 오늘 변화 띠·다음 주 마감·지켜볼 것·경쟁사별 */
+.delta{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:10px 0 0}
+.delta:empty{display:none}
+.delta button{border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:3px 12px;font-size:12.5px;font-weight:600;color:var(--muted);cursor:pointer}
+.delta button b{color:var(--accent);margin-left:4px}
+.delta button:hover{border-color:var(--accent);color:var(--text)}
+.sech select{margin-left:auto;border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:5px 10px;font-size:12.5px}
+.mlist{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:14px;overflow:hidden;background:var(--surface)}
+.mrow{display:grid;grid-template-columns:54px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--border);color:var(--text);font-size:13px}
+.mrow:last-child{border-bottom:0}
+a.mrow:hover{text-decoration:none;background:var(--hover)}
+.mrow .md{font-weight:800;font-size:12.5px;text-align:center;border-radius:8px;padding:2px 0;background:var(--tile)}
+.mrow .md[data-urg="late"]{background:var(--bad);color:var(--on-bad)} .mrow .md[data-urg="hot"]{background:var(--bad-soft);color:var(--bad)} .mrow .md[data-urg="soon"]{background:var(--gold-bg);color:var(--gold-tx)}
+.mrow .mt{min-width:0}
+.mrow .mt b{display:block;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mrow .mt span{display:block;color:var(--muted);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mrow .ms{font-size:12px;color:var(--muted);white-space:nowrap;text-align:right}
+.st-chip{display:inline-block;border-radius:999px;padding:0 9px;font-size:11.5px;line-height:19px;font-weight:700;background:var(--tile2);color:var(--muted);white-space:nowrap}
+.st-chip[data-s="검토중"]{background:var(--accent-soft);color:var(--accent)} .st-chip[data-s="제안준비"]{background:var(--ok-bg);color:var(--ok-tx)} .st-chip[data-s="드롭"]{background:var(--bad-soft);color:var(--bad)}
+.cpage[hidden],.ctop[hidden],.tablewrap[hidden],.csum[hidden]{display:none}
+th.vsort{cursor:pointer} th.vsort:hover{color:var(--text)}
+th.vsort[data-on]{color:var(--accent)} th.vsort[data-on="desc"]::after{content:" ▼"} th.vsort[data-on="asc"]::after{content:" ▲"}
+tr.crow{cursor:pointer} tr.crow:hover>td{background:var(--hover)}
+tr.cdet>td,tr.vdet>td{background:var(--tile);padding:12px 14px}
+tr.vrow[aria-expanded="true"]>td,tr.crow[aria-expanded="true"]>td{background:var(--accent-soft)}
+tr.vdet .tw{background:var(--surface)}
+#vendTbl td:first-child{min-width:170px;font-weight:700}
+#vendTbl td{vertical-align:middle}
+.failre{background:var(--warn-bg);border-radius:18px;padding:14px 18px;margin-bottom:16px}
+.failre h3{margin:0 0 8px;font-size:15px;color:var(--warn-tx)}
+.failre ul{margin:0;padding-left:18px;font-size:13px} .failre li{margin:4px 0}
+@media (max-width:600px){.mrow{grid-template-columns:48px minmax(0,1fr)}.mrow .ms{grid-column:2;text-align:left}}
+
+/* 주간 */
+.wkbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:0 0 18px}
+.wkbar .sp{flex:0 0 12px}
+#wkMsg{display:block;text-align:center;font-size:12.5px;color:var(--muted);min-height:18px;margin:-8px 0 8px}
+#wkText{width:100%;min-height:220px;border:1px solid var(--border);border-radius:12px;padding:10px 12px;background:var(--surface);color:var(--text);font:inherit;font-size:12.5px;margin-bottom:14px}
+#wkText[hidden]{display:none}
+.mrow .mwhy{color:var(--bad);font-weight:600;margin-left:6px}
 </style></head><body>
 <header class="top">
   <div class="navin">
     <div class="brand"><h1>입찰 레이더</h1></div>
     <nav class="tabs" aria-label="입찰 레이더">
       <a href="#today" data-v="today">오늘<b id="fnHot"></b></a>
+      <a href="#week" data-v="week">주간</a>
       <a href="#review" data-v="review">검토<b id="fnOpen"></b></a>
       <a href="#prespec" data-v="prespec">사전규격<b id="fnPre"></b></a>
       <a href="#signal" data-v="signal">사전영업<b id="fnSig"></b></a>
@@ -464,8 +535,10 @@ tr.pick{cursor:pointer} tr.pick:hover>td{background:var(--hover)} tr.pick[aria-p
     <div class="hero tight"><div class="eb" id="todayEb">불러오는 중</div><h2 id="todayH">오늘 볼 것</h2><p id="todayP"></p></div>
     <div id="todayBody">
       <div class="tiles5" id="todayTiles"></div>
-      <section class="sec"><div class="sech"><h3>지금 정해야 할 것</h3><span id="nHot"></span></div><div class="rows" id="hotRows"></div></section>
-      <section class="sec"><div class="sech"><h3>오늘 새로 들어온 것</h3><span id="nNew"></span></div><div class="rows" id="newRows"></div></section>
+      <div class="delta" id="todayDelta" aria-label="어제 대비 변화"></div>
+      <section class="sec" id="hotSec"><div class="sech"><h3>지금 정해야 할 것</h3><span id="nHot"></span><select id="hotSort" aria-label="정렬"><option value="dday">마감순</option><option value="score">점수순</option><option value="amt">금액순</option></select></div><div class="rows" id="hotRows"></div></section>
+      <section class="sec" id="nextwSec"><div class="sech"><h3>다음 주 마감</h3><span id="nNextw"></span></div><div class="mlist" id="nextwRows"></div></section>
+      <section class="sec" id="newSec"><div class="sech"><h3>오늘 새로 들어온 것</h3><span id="nNew"></span></div><div class="rows" id="newRows"></div></section>
     </div>
     <details class="fold" id="statsFold"><summary>수집 현황<small><b id="runDate">—</b> 기준 · 오늘 수집·통과·제외 사유</small></summary>
       <div class="in"><div id="runNote">불러오는 중</div><div class="strip" id="strip"></div><div class="dropnote" id="dropNote"></div></div></details>
@@ -474,6 +547,19 @@ tr.pick{cursor:pointer} tr.pick:hover>td{background:var(--hover)} tr.pick[aria-p
     <b>판정 기준</b> — OPEN은 노이즈 필터(N1~N9·품명분류) 통과 + 키워드 적합 + 10점 이상 + 추정가격 1억 이상. SIGNAL은 AI 동반 감리·영향평가·ISP·연구용역. WATCH는 취소공고 재공고 대기·AI 키워드 없는 ICT 구축/개발(1억↑). 마감 지남·투찰마감까지 영업일 5일 이내(주말·공휴일 제외)는 제외. 포지큐브 Core(챗봇·콜봇·AICC·AI 어시스턴트·에이전트·생성형/RAG·OCR·문서지능)가 기준. AI 없는 콜센터·상담·민원·IPCC 시스템(구축·유지관리 포함)과 상담 인력 위탁은 Partner 영역이라 제외, 기록물 정리·이송·스캔과 AI 비도메인(비전·예측·관제·제조 등)도 제외(v0.8). 금액은 컷이 아니라 단독/컨소 포지션 추천 — 13억 초과도 OPEN에 올리고 "구성사"로 표시.<br>
     본 스크리닝은 공고 요약정보만 본 트리아지다. <b>RFP 원문 정독을 대체하지 않는다.</b>
   </p></div></details>
+  </section>
+
+  <section id="sec-week" hidden>
+    <div class="hero tight"><div class="eb" id="wkEb">주간</div><h2 id="wkH">이번 주</h2><p id="wkP"></p></div>
+    <div class="wkbar"><button class="btn" id="wkPrev" type="button">‹ 이전 주</button><button class="btn" id="wkNow" type="button">이번 주</button><button class="btn" id="wkNext" type="button">다음 주 ›</button><span class="sp"></span><button class="btn" id="wkCopy" type="button">주간 요약 복사</button><button class="btn" id="wkCsv" type="button">주간 CSV</button></div>
+    <span id="wkMsg" role="status"></span>
+    <textarea id="wkText" hidden readonly aria-label="주간 요약 텍스트"></textarea>
+    <div class="csum" id="wkTiles"></div>
+    <p class="tnote" id="wkLogNote" hidden>이 브라우저에서 상태를 바꾼 기록부터 집계됩니다.</p>
+    <section class="sec"><div class="sech"><h3>이번 주 마감</h3><span id="wkDueN"></span></div><div class="mlist" id="wkDue"></div></section>
+    <section class="sec"><div class="sech"><h3>다음 주 마감</h3><span id="wkNextN"></span></div><div class="mlist" id="wkNextDue"></div></section>
+    <section class="sec"><div class="sech"><h3>이번 주 드롭 · 제안준비</h3><span id="wkMoveN"></span></div><div class="mlist" id="wkMoves"></div></section>
+    <section class="sec"><div class="sech"><h3>이번 주 우리 영역 낙찰 상위 5건</h3><span id="wkWinN"></span></div><div class="mlist" id="wkWins"></div></section>
   </section>
 
   <section id="sec-open" hidden>
@@ -486,6 +572,9 @@ tr.pick{cursor:pointer} tr.pick:hover>td{background:var(--hover)} tr.pick[aria-p
     </div>
     <div class="ctl"><div class="seg" id="stf" role="group" aria-label="상태 필터"><button type="button" data-st="" aria-pressed="true">전체<span></span></button><button type="button" data-st="신규" aria-pressed="false">신규<span></span></button><button type="button" data-st="검토중" aria-pressed="false">검토중<span></span></button><button type="button" data-st="제안준비" aria-pressed="false">제안준비<span></span></button><button type="button" data-st="드롭" aria-pressed="false">드롭<span></span></button></div></div>
     <div class="rows" id="openRows"></div>
+    <details class="fold" id="ioFold"><summary>내 상태·메모 내보내기 / 가져오기<small>팀원끼리 수동 공유용</small></summary>
+      <div class="in"><p>상태·메모·드롭 사유는 이 브라우저에만 저장됩니다. 파일로 내보내 팀원에게 보내고, 받은 파일을 가져오면 합쳐집니다. 같은 공고는 더 최근에 바꾼 쪽이 남습니다.</p>
+      <div class="ctl"><button class="btn" id="ioExp" type="button">내 상태·메모 내보내기</button><button class="btn" id="ioImpBtn" type="button">가져오기</button><input type="file" id="ioImp" accept=".json,application/json" hidden><span id="ioMsg" role="status"></span></div></div></details>
   </section>
 
   <section id="sec-pre" hidden>
@@ -535,7 +624,12 @@ tr.pick{cursor:pointer} tr.pick:hover>td{background:var(--hover)} tr.pick[aria-p
 
   <section id="sec-watch" hidden>
     <div class="hero"><div class="eb">지켜볼 것</div><h2>재공고·컨소 구성 대기 <span id="nWatch"></span></h2><p>취소공고 재공고 대기, AI 키워드 없는 ICT 구축·개발(1억↑) 등 당장은 아니지만 지켜볼 공고.</p></div>
-    <div class="ctl"><div class="grow"><input type="search" id="qWatch" placeholder="사업명·기관 검색" aria-label="지켜볼 것 검색"></div></div>
+    <div class="failre" id="failRe" hidden></div>
+    <div class="ctl"><div class="grow"><input type="search" id="qWatch" placeholder="사업명·기관 검색" aria-label="지켜볼 것 검색"></div>
+      <select id="wfSort" aria-label="지켜볼 것 정렬"><option value="dday">마감순</option><option value="amt">금액순</option><option value="new">최근순</option></select></div>
+    <div class="ctl"><span class="lbl">사유</span><div class="seg" id="wfGrp" role="group" aria-label="사유"></div></div>
+    <div class="ctl"><span class="lbl">산업</span><div class="seg" id="wfSec" role="group" aria-label="산업"></div></div>
+    <div class="ctl"><span class="lbl">금액</span><div class="seg" id="wfAmt" role="group" aria-label="금액 구간"></div></div>
     <div class="rows" id="watchRows"></div>
   </section>
 
@@ -555,15 +649,21 @@ tr.pick{cursor:pointer} tr.pick:hover>td{background:var(--hover)} tr.pick[aria-p
       <div class="frow"><input id="cQ" type="search" placeholder="사업명·기관·낙찰사 검색" aria-label="낙찰 검색"><select id="cKind" aria-label="구분"><option value="">용역+물품</option><option>용역</option><option>물품</option></select><button class="rst" id="cReset" type="button">필터 초기화</button><button class="xls" id="cXls" type="button" title="지금 필터된 결과 전체를 엑셀 파일로 받습니다">엑셀 다운로드</button></div>
     </div>
     <p class="ccov" id="cCov" hidden></p>
+    <div class="ctl"><div class="seg" id="cView" role="group" aria-label="보기"><button type="button" data-view="biz" aria-pressed="true">사업별</button><button type="button" data-view="vendor" aria-pressed="false">경쟁사별</button></div></div>
     <div class="csum" id="cSum"></div>
     <div class="ctop" id="cTop"></div>
-    <div class="tablewrap">
+    <div class="tablewrap" id="bizWrap">
       <table>
         <thead><tr><th>사업</th><th class="sort" data-k="score">적합도</th><th>낙찰사</th><th class="num sort" data-k="amount">낙찰금액</th><th class="sort" data-k="rate">투찰률</th><th class="num sort" data-k="bidders">참가사</th><th class="num sort" data-k="date" data-on="desc">개찰</th></tr></thead>
         <tbody id="compRows"></tbody>
       </table>
     </div>
     <div class="cpage" id="cPage"></div>
+    <div id="vendWrap" hidden>
+      <div class="ctl"><div class="grow"><input type="search" id="vQ" placeholder="낙찰사 검색" aria-label="낙찰사 검색"></div><span class="count" id="vCount"></span><button class="btn" id="vCsv" type="button" title="지금 필터 기준 경쟁사별 집계를 CSV로 받습니다">경쟁사별 CSV 다운로드</button></div>
+      <div class="tablewrap"><table id="vendTbl"><thead><tr><th class="vsort" data-vk="name">낙찰사</th><th class="num vsort" data-vk="n">낙찰</th><th class="num vsort" data-vk="amt">금액 합계</th><th class="num vsort" data-vk="rate">평균 투찰률</th><th class="num vsort" data-vk="bid">평균 참여</th><th class="num vsort" data-vk="solo">단독 응찰</th><th>주력 산업</th><th>주력 기관</th><th class="num vsort" data-vk="last">최근 낙찰</th></tr></thead><tbody id="vendRows"></tbody></table></div>
+      <div id="vendMore"></div>
+    </div>
   </section>
 </main>
 <footer class="note">본 스크리닝은 공고 요약정보만 본 트리아지다. RFP 원문 정독을 대체하지 않는다. · <a href="index_v1.html">이전 화면(v1) 열기</a></footer>
@@ -611,6 +711,22 @@ const loadStatus = () => { try { return JSON.parse(localStorage.getItem(STORE_KE
 const saveStatus = m => { try { localStorage.setItem(STORE_KEY, JSON.stringify(m)); } catch {} };
 let STATUS = loadStatus();
 let ROWS = [], RUNS = [], COMPS = [], GATE = {};
+let ALLB = [];   // bids.json 전체(마감 임박으로 화면에서 뺀 건 포함) — 흐름 연결·주간 집계용
+// 메모·드롭 사유(g2b_note_v1), 상태 변경 이력(g2b_stlog_v1). g2b_status_v1 형식은 그대로 둔다
+const NOTE_KEY = "g2b_note_v1", LOG_KEY = "g2b_stlog_v1", DROP_WHY = ["실적 미달","공동수급 불가","일정 촉박","수익성","영역 불일치","기타"];
+const loadJ = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k) || "null"); return v && typeof v === "object" ? v : d; } catch { return d; } };
+let NOTES = loadJ(NOTE_KEY, {}), STLOG = loadJ(LOG_KEY, []);
+if(Array.isArray(NOTES)) NOTES = {}; if(!Array.isArray(STLOG)) STLOG = [];
+const saveNotes = () => { try { localStorage.setItem(NOTE_KEY, JSON.stringify(NOTES)); } catch {} };
+const saveLog = () => { if(STLOG.length > 2000) STLOG = STLOG.slice(-2000); try { localStorage.setItem(LOG_KEY, JSON.stringify(STLOG)); } catch {} };
+function setNote(id, patch){
+  const n = Object.assign({memo: "", dropWhy: ""}, NOTES[id] || {}, patch, {ts: new Date().toISOString()});
+  NOTES[id] = n; saveNotes();
+}
+function setStatus(id, from, to){
+  STATUS[id] = to; saveStatus(STATUS);
+  STLOG.push({id, from, to, ts: new Date().toISOString()}); saveLog();
+}
 let NEAR = 0, PRE = null, BRIEFS = {};
 let SORT = "dday", HIDE_DROP = true, QUERY = "";
 
@@ -638,13 +754,88 @@ function gateChips(r){
 }
 
 /* ── 화면 상태: 탭별 검색어·더 보기·상태 필터 (localStorage 는 g2b_status_v1 하나만 쓴다) ── */
-const STEP = {hot: 8, neu: 8, open: 20, pre: 20, sig: 20, watch: 20};
+const STEP = {hot: 8, neu: 8, open: 20, pre: 20, sig: 20, watch: 20, nextw: 5};
 const SHOW = {...STEP};
 let STF = "", QP = "", QS = "", QW = "";
 const stOf = r => STATUS[r.id] || r.status || "신규";
 const ddaySort = (a, b) => { const da = liveDday(a), db_ = liveDday(b); return (da===null?999:da)-(db_===null?999:db_) || (b.score||0)-(a.score||0); };
 const moreBtn = (key, shown, total) => total > shown ? `<div class="more"><button type="button" class="btn" data-more="${key}">더 보기 (${shown} / ${total})</button></div>` : "";
 const has = (q, ...xs) => !q || xs.some(x => String(x || "").toLowerCase().includes(q));
+
+/* ── 공통 조인 유틸: 기관명(공백 제거)·공고명(괄호·재공고·긴급 제거)·공고번호(차수 제외)·업체명(법인 표기 제거) ── */
+const instKey = s => String(s || "").replace(/\s+/g, "");
+const nameKey = s => String(s || "").replace(/\([^)]*\)|\[[^\]]*\]|（[^）]*）|【[^】]*】/g, "").replace(/재공고|재입찰|긴급|정정공고|수정공고/g, "").replace(/[\s·ㆍ\-_.,:;'"“”‘’「」『』<>~!?\/]/g, "").toLowerCase();
+const noKey = id => String(id || "").split("-")[0];
+const vendKey = s => String(s || "").replace(/\(주\)|㈜|주식회사|\(유\)|유한회사|\(사\)|\(재\)|사단법인|재단법인/g, "").replace(/\s+/g, "").toLowerCase();
+const d10 = s => String(s || "").slice(0, 10);
+const histLink = name => "history.html#company/n:" + encodeURIComponent(name);
+const vendOf = c => c.vendor || c.winner || "";
+let JX = null;
+function jx(){
+  if(JX) return JX;
+  const add = (m, k, v) => { if(!k) return; if(!m.has(k)) m.set(k, []); m.get(k).push(v); };
+  const X = {bidByNo: new Map(), compByNo: new Map(), preByBidNo: new Map(), sigByInst: new Map(), compByInst: new Map(), rowsByKey: new Map(), sec: {}};
+  ALLB.forEach(r => {
+    const k = noKey(r.id), cur = X.bidByNo.get(k);
+    if(!cur || String(r.id) > String(cur.id)) X.bidByNo.set(k, r);      // 차수가 여러 개면 최신 차수
+    if(r.bucket === "SIGNAL") add(X.sigByInst, instKey(r.inst), r);
+    add(X.rowsByKey, instKey(r.inst) + "|" + nameKey(r.name), r);
+  });
+  COMPS.forEach(c => {          // COMPS 는 개찰일 최신순
+    add(X.compByNo, noKey(c.id), c); add(X.compByInst, instKey(c.inst), c);
+    if(cFailed(c)) return;
+    const s = (X.sec[cSec(c)] ||= {n: 0, sum: 0, solo: 0, vend: new Map()});
+    if(c.bidders > 0){ s.n++; s.sum += c.bidders; if(c.bidders === 1) s.solo++; }
+    const v = vendOf(c); if(v){ const k = vendKey(v); if(!s.vend.has(k)) s.vend.set(k, {name: v, n: 0, amt: 0}); const x = s.vend.get(k); x.n++; x.amt += c.amount || 0; }
+  });
+  (PRE || []).forEach(p => { if(p.bid) X.preByBidNo.set(noKey(p.bid.id || p.bid.no), p); });
+  return JX = X;
+}
+// 한 사업의 흐름: 선행 사업 → 사전규격 → 본공고 → 낙찰
+function flowSteps(o){
+  const X = jx(), S = [];
+  const sig = (X.sigByInst.get(instKey(o.inst)) || []).filter(x => x !== o.self);
+  S.push(sig.length ? {l: "선행 사업", on: 1, info: `${sig.length}건 · 최근 ${d10(sig.map(x => x.firstSeen || "").sort().pop())}`, go: "signal", id: o.inst || ""} : {l: "선행 사업", info: "기록 없음"});
+  S.push(o.pre ? {l: "사전규격", on: 1, info: `공개 ${d10(o.pre.rgst)}`, go: "prespec", id: o.pre.id} : {l: "사전규격", info: "연결 없음"});
+  const row = o.row, bo = o.bidObj, close = row ? row.closeDt : bo ? bo.closeDt : "";
+  if(row || bo || o.bidId){
+    const shown = row && row.bucket === "OPEN" && ROWS.includes(row), wshown = row && row.bucket === "WATCH" && ROWS.includes(row);
+    const url = row ? g2bUrl(row) : bo ? bidUrl(bo) : g2bUrl({id: o.bidId});
+    const dd = dLeft(close);
+    S.push(Object.assign({l: "본공고", on: 1, info: close ? `투찰 마감 ${d10(close)}${dd !== null && dd >= 0 ? ` (D-${dd})` : ""}` : "공고 등록"},
+      shown ? {go: "review", id: row.id} : wshown ? {go: "watch", id: row.id} : {href: url}));
+  } else S.push({l: "본공고", info: "미등록"});
+  const c = o.comp;
+  S.push(c ? {l: "낙찰", on: 1, info: cFailed(c) ? `유찰 · ${c.date || ""}` : `${vendOf(c) || "낙찰사 미상"} · ${won(c.amount)}`, go: "comp", id: c.name || ""} : {l: "낙찰", info: row || bo || o.bidId ? "개찰 기록 없음" : "—"});
+  return S;
+}
+const flowHtml = S => `<ol class="flow" aria-label="사업 흐름: 선행 사업, 사전규격, 본공고, 낙찰">${S.map(s => { const inner = `<b>${s.l}</b><span title="${esc(s.info)}">${esc(s.info)}</span>`;
+  return `<li class="${s.on ? "on" : "off"}">${s.on && s.go ? `<a href="#${s.go}" data-go="${s.go}" data-gid="${esc(s.id)}">${inner}</a>` : s.on && s.href ? `<a href="${esc(s.href)}" target="_blank" rel="noopener">${inner}</a>` : inner}</li>`; }).join("")}</ol>`;
+const flowOfBid = r => { const X = jx(), k = noKey(r.id); return flowSteps({inst: r.inst, self: r, pre: X.preByBidNo.get(k), row: r, comp: (X.compByNo.get(k) || [])[0]}); };
+const flowOfPre = p => { const X = jx(), k = p.bid ? noKey(p.bid.id || p.bid.no) : ""; return flowSteps({inst: p.inst, pre: p, row: k ? X.bidByNo.get(k) : null, bidObj: p.bid || null, comp: k ? (X.compByNo.get(k) || [])[0] : null}); };
+const flowOfComp = c => { const X = jx(), k = noKey(c.id); return flowSteps({inst: c.inst, pre: X.preByBidNo.get(k), row: X.bidByNo.get(k), bidId: c.id, comp: c}); };
+// 경쟁 한 줄: 이 기관 최근 낙찰사, 없으면 같은 산업 평균 참여·단독 응찰 비율
+function compInfo(r){
+  const X = jx(), cs = (X.compByInst.get(instKey(r.inst)) || []).filter(c => !cFailed(c) && vendOf(c));
+  if(cs.length){ const c = cs[0], ym = String(c.date || "").slice(2, 7).replace("-", ".");
+    return {txt: `이 기관 최근 낙찰: ${vendOf(c)} (${ym}${c.bidders ? `, 참여 ${c.bidders}곳` : ""})`, short: `이 기관 최근 낙찰 ${vendOf(c)}`, title: `이 기관 낙찰 기록 ${cs.length}건 중 최근 건`}; }
+  const s = X.sec[cSec(r)];
+  if(s && s.n){ const avg = (s.sum / s.n).toFixed(1);
+    return {txt: `같은 산업 평균 참여 ${avg}곳 · 단독 응찰 ${Math.round(s.solo / s.n * 100)}%`, short: `같은 산업 평균 참여 ${avg}곳`, title: `${cSec(r)} 산업 낙찰 ${s.n}건 기준(참여 수가 있는 건)`}; }
+  return null;
+}
+function instHistory(inst){
+  const all = jx().compByInst.get(instKey(inst)) || [], cs = all.slice(0, 5);
+  if(!cs.length) return "";
+  return `<div class="blk"><h4>이 기관 낙찰 이력 <small>최근 ${cs.length}건${all.length > cs.length ? ` / 전체 ${all.length}건` : ""}</small></h4><div class="tw"><table class="mini"><thead><tr><th>개찰일</th><th>사업명</th><th>낙찰사</th><th class="num">금액</th><th class="num">투찰률</th><th class="num">참여</th></tr></thead><tbody>${cs.map(c => { const rt = cRate(c), u = g2bUrl({id: c.id}), v = vendOf(c);
+    return `<tr><td class="nw">${esc(c.date || "")}</td><td>${u ? `<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${esc(c.name)}</a>` : esc(c.name)}</td><td>${cFailed(c) ? "유찰" : v ? `<a href="${esc(histLink(v))}" title="투찰 이력 보기">${esc(v)}</a>` : "—"}</td><td class="num">${cFailed(c) ? "—" : won(c.amount)}</td><td class="num">${rt != null ? Number(rt).toFixed(1) + "%" : "—"}</td><td class="num">${c.bidders || "—"}</td></tr>`; }).join("")}</tbody></table></div></div>`;
+}
+function sectorTop(sec){
+  const s = jx().sec[sec]; if(!s || !s.vend.size) return "";
+  const top = [...s.vend.values()].sort((a,b) => b.n - a.n || b.amt - a.amt).slice(0, 5);
+  return `<div class="blk"><h4>같은 산업 상위 낙찰사 <small>${esc(sec)} · 최근 1년 낙찰 건수순</small></h4><div class="posi">${top.map(v => `<a class="pk" href="${esc(histLink(v.name))}" title="투찰 이력 보기">${esc(v.name)}<b>${v.n}건 · ${won(v.amt).replace("원", "")}</b></a>`).join("")}</div></div>`;
+}
+const dwPicker = id => `드롭 사유${DROP_WHY.map(w => `<button type="button" data-why="${esc(w)}" data-id="${esc(id)}">${esc(w)}</button>`).join("")}<button type="button" class="skip" data-why="" data-id="${esc(id)}">건너뛰기</button>`;
 
 // 접힌 카드에 보일 핵심 칩 — 공동수급·하도급·배점·제출방식 중 주의/유리만 (최대 4개)
 function keyChips(r){
@@ -659,12 +850,17 @@ function keyChips(r){
   if(g.submit === "방문") c("방문제출", "warn"); else if(g.submit === "전자") c("전자제출", "ok");
   return out.slice(0, 4).join("");
 }
-function bidRow(r, showBucket){
+function bidRow(r, opt){
+  const o = opt === true ? {bk: true} : (opt || {});
   const d = liveDday(r), u = urg(d);
-  const st = stOf(r);
+  const st = stOf(r), nt = NOTES[r.id] || {};
   const dtxt = d === null ? "—" : (d < 0 ? "마감" : "D-" + d);
   const md = (r.closeDt||"").replace(/\D/g,"").slice(4,8).replace(/(\d\d)(\d\d)/,"$1.$2");
-  const bk = showBucket === true && r.bucket !== "OPEN" ? `<span class="bk">${r.bucket === "SIGNAL" ? "사전영업" : r.bucket === "WATCH" ? "지켜볼 것" : esc(r.bucket)}</span>` : "";
+  const bk = o.bk && r.bucket !== "OPEN" ? `<span class="bk">${r.bucket === "SIGNAL" ? "사전영업" : r.bucket === "WATCH" ? "지켜볼 것" : esc(r.bucket)}</span>` : "";
+  const X = jx(), fromPre = X.preByBidNo.has(noKey(r.id)), re = isRe(r);
+  const ci = r.bucket === "SIGNAL" ? null : compInfo(r);
+  const line = o.prio ? `<p class="cl prio" title="${esc(ci ? ci.title : "")}"><b>${esc([`점수 ${r.score ?? "—"}`, won(r.amount).replace("원", ""), d === null ? "마감 미정" : d < 0 ? "마감" : "D-" + d, ci ? ci.short : ""].filter(Boolean).join(" · "))}</b></p>`
+    : ci ? `<p class="cl" title="${esc(ci.title)}">${esc(ci.txt)}</p>` : "";
   return `<article class="row${st === "드롭" ? " dropped" : ""}" data-urg="${u}" data-id="${esc(r.id)}">
     <div class="dday" data-urg="${u}"><b>${dtxt}</b><span>${esc(md) || "일정미정"}</span></div>
     <div class="body">
@@ -674,13 +870,19 @@ function bidRow(r, showBucket){
         <span>${won(r.amount)}</span>
         ${md ? `<span>마감 ${esc(md)}</span>` : ""}${bk}
       </div>
-      <div class="keys">${keyChips(r)}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
+      ${line}
+      <p class="memoline" data-id="${esc(r.id)}"${nt.memo ? "" : " hidden"}>메모: ${esc(nt.memo || "")}</p>
+      <div class="dwslot" data-id="${esc(r.id)}"></div>
+      <div class="keys">${fromPre ? `<span class="g ok" title="사전규격 단계부터 잡혀 있던 사업">사전규격부터 추적</span>` : ""}${re ? `<span class="g" title="재공고">재공고</span>` : ""}${r.bucket === "WATCH" && typeof watchChips === "function" ? watchChips(r) : ""}${keyChips(r)}${st === "드롭" && nt.dropWhy ? `<span class="g warn dw">드롭 사유: ${esc(nt.dropWhy)}</span>` : ""}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
       <div class="xbody" hidden>
+        ${r.bucket === "SIGNAL" ? "" : flowHtml(flowOfBid(r))}
         ${r.reason ? `<p class="why">${esc(r.reason)}</p>` : ""}
         ${r.position ? `<p class="pos">→ ${esc(r.position)}${(r.flags||[]).length ? " · ⚑ " + esc((r.flags||[]).join(" / ")) : ""}</p>` : ""}
         ${r.bidNo ? `<p class="bno">공고번호 ${esc(r.bidNo)}</p>` : ""}
         ${gateChips(r)}
         ${(r.keywords||[]).length ? `<div class="tags">${r.keywords.slice(0,6).map(k=>`<span class="tag">${esc(k)}</span>`).join("")}</div>` : ""}
+        ${r.bucket === "SIGNAL" ? "" : instHistory(r.inst) + sectorTop(cSec(r))}
+        <div class="memobox"><label>메모<input type="text" class="memo" data-id="${esc(r.id)}" maxlength="200" value="${esc(nt.memo || "")}" placeholder="한 줄 메모 — 입력하면 자동 저장"></label>${st === "드롭" ? `<div class="dwslot open">${dwPicker(r.id)}</div>` : ""}</div>
       </div>
     </div>
     <div class="side">
@@ -803,6 +1005,7 @@ function renderPre(){
         <div class="meta"><span class="inst">${esc(p.inst) || "기관 미표기"}</span><span>${won(p.amount)}</span><span>공개 ${esc((p.rgst||"").slice(0,10))}</span><span>${od === null ? "의견 마감일 미상" : `의견 마감 ${esc(ofull)}${od < 0 ? " (종료)" : ""}`}</span>${p.order && p.order !== p.inst ? `<span>발주 ${esc(p.order)}</span>` : ""}</div>
         <div class="keys">${bidChip(p)}${warn}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
         <div class="xbody" hidden>
+          ${flowHtml(flowOfPre(p))}
           ${b ? `<p class="bidinfo"><b>본공고</b>${bidUrl(b) ? `<a class="lnk" href="${esc(bidUrl(b))}" target="_blank" rel="noopener">${esc(b.name || p.name)}</a>` : esc(b.name || p.name)} · 공고번호 ${esc(b.no || "")}${b.ord ? "-" + esc(b.ord) : ""} · 투찰 마감 ${esc(String(b.closeDt || "미상").slice(0,16))}${b.how === "name" ? ` · <span title="${EST_TITLE}">추정(기관·사업명 일치)</span>` : ""}${b.foundOn ? ` · ${esc(b.foundOn)} 확인` : ""}</p>` : `<p class="cos">본공고 미등록 — 아직 나라장터에 본공고가 올라오지 않았습니다.</p>`}
           ${kv.length ? `<dl class="kv">${kv.map(([k,v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""}
           ${(B.purpose||[]).length ? `<div class="blk"><h4>사업 목적</h4><ul>${list_(B.purpose, 2)}</ul></div>` : ""}
@@ -997,21 +1200,64 @@ function sigCsv(){
   a.download = `사전영업_${new Date(Date.now() + 9*3600e3).toISOString().slice(0,10).replace(/-/g,"")}_${rows.length}건.csv`;
   document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
 }
-function renderWatch(){
+/* ── 지켜볼 것: 사유 묶음·산업·금액 필터, 재공고 연결 ── */
+const WF = {grp: new Set(), sec: new Set(), amt: new Set(), sort: "dday"};
+const wGrp = r => String(r.reason || "").split(/\s*[—–]\s*/)[0].trim() || "사유 없음";
+// 같은 기관·같은 사업명(정규화)의 더 최신 공고
+const isRe = r => r.reNotice === "Y" || /재공고/.test(r.name || "");
+const newerSame = (inst, name, id, since, self) => (jx().rowsByKey.get(instKey(inst) + "|" + nameKey(name)) || [])
+  .filter(x => x.id !== id && (String(x.firstSeen || "") > String(since || "") || (noKey(x.id) === noKey(id) && String(x.id) > String(id)) || (self && !isRe(self) && isRe(x) && String(x.firstSeen || "") >= String(since || ""))))
+  .sort((a,b) => String(b.firstSeen || "").localeCompare(String(a.firstSeen || "")) || String(b.id).localeCompare(String(a.id)));
+function watchChips(r){
+  const nw = newerSame(r.inst, r.name, r.id, r.firstSeen, r)[0];
+  return `<span class="bk" title="${esc(r.reason || "")}">${esc(wGrp(r))}</span>` +
+    (nw ? `<a class="g ok" href="${esc(g2bUrl(nw))}" target="_blank" rel="noopener" title="${esc(nw.name)}">재공고 등록 ↗${mdOf(nw.closeDt) ? ` (마감 ${mdOf(nw.closeDt)})` : ""}</a>` : "");
+}
+function watchFiltered(skip){
   const q = QW.trim().toLowerCase();
-  const watch = ROWS.filter(r => r.bucket === "WATCH" && has(q, r.name, r.inst));
+  return ROWS.filter(r => r.bucket === "WATCH" && has(q, r.name, r.inst, r.reason)
+    && (skip === "grp" || !WF.grp.size || WF.grp.has(wGrp(r)))
+    && (skip === "sec" || !WF.sec.size || WF.sec.has(cSec(r)))
+    && (skip === "amt" || !WF.amt.size || [...WF.amt].some(s => rng((r.amount || 0) / 1e8, s))));
+}
+const WATCH_SORT = {dday: (a,b) => ddaySort(a, b), amt: (a,b) => (b.amount||0)-(a.amount||0) || ddaySort(a, b),
+  new: (a,b) => String(b.firstSeen||"").localeCompare(String(a.firstSeen||"")) || ddaySort(a, b)};
+function renderWatch(){
+  const total = ROWS.filter(r => r.bucket === "WATCH").length;
+  const chipSet = (id, key, base, f, order) => { const n = {}; base.forEach(r => { n[f(r)] = (n[f(r)] || 0) + 1; });
+    const ks = (order || Object.keys(n).sort((a,b) => n[b]-n[a] || a.localeCompare(b, "ko"))).filter(k => n[k] || WF[key].has(k));
+    document.getElementById(id).innerHTML = `<button type="button" data-w="${key}" data-v="" aria-pressed="${!WF[key].size}">전체</button>` +
+      ks.map(k => `<button type="button" data-w="${key}" data-v="${esc(k)}" aria-pressed="${WF[key].has(k)}">${esc(k)}<span>${n[k] || 0}</span></button>`).join(""); };
+  chipSet("wfGrp", "grp", watchFiltered("grp"), wGrp);
+  chipSet("wfSec", "sec", watchFiltered("sec"), cSec, ISECTORS);
+  const ab = watchFiltered("amt");
+  document.getElementById("wfAmt").innerHTML = `<button type="button" data-w="amt" data-v="" aria-pressed="${!WF.amt.size}">전체</button>` +
+    SAMT.map(([v, l]) => `<button type="button" data-w="amt" data-v="${v}" aria-pressed="${WF.amt.has(v)}">${l}<span>${ab.filter(r => rng((r.amount || 0) / 1e8, v)).length}</span></button>`).join("");
+  const watch = watchFiltered().sort(WATCH_SORT[WF.sort] || WATCH_SORT.dday);
+  document.getElementById("nWatch").textContent = total ? (watch.length !== total ? `${watch.length} / ${total}건` : total + "건") : "";
   const el = document.getElementById("watchRows"); el.dataset.total = watch.length;
   const vis = watch.slice(0, SHOW.watch);
   el.innerHTML = watch.length ? vis.map(r => bidRow(r)).join("") + moreBtn("watch", vis.length, watch.length)
-    : `<div class="empty">${q ? "검색 결과가 없습니다." : "대기 중인 건이 없습니다."}</div>`;
+    : `<div class="empty">${total ? "조건에 맞는 공고가 없습니다." : "대기 중인 건이 없습니다."}</div>`;
+  // 유찰 → 재공고 떴음
+  const fr = COMPS.filter(cFailed).map(c => [c, newerSame(c.inst, c.name, c.id, c.date).filter(x => ROWS.includes(x))[0]]).filter(x => x[1]);
+  const box = document.getElementById("failRe"); box.hidden = !fr.length; box.dataset.n = fr.length;
+  box.innerHTML = fr.length ? `<h3>유찰 → 재공고 떴음 ${fr.length}건</h3><ul>${fr.map(([c, x]) => `<li>${esc(c.date || "")} 유찰 · ${esc(c.inst || "")} — <a class="lnk" href="${esc(g2bUrl(x))}" target="_blank" rel="noopener">${esc(x.name)}</a> <span class="tl2">(${x.bucket === "OPEN" ? "검토" : x.bucket === "WATCH" ? "지켜볼 것" : "사전영업"} · 마감 ${esc(d10(x.closeDt) || "미상")} · ${won(x.amount)})</span></li>`).join("")}</ul>` : "";
 }
 // 오늘 화면: 이번 주 결정(D-14 이내) + 오늘 새로 들어온 것
 const dkey = s => String(s || "").replace(/\D/g, "").slice(0, 8);
+let HOTSORT = "dday";
+// 월요일 시작 주 [시작, 끝) — off: 0 이번 주, 1 다음 주
+const weekRange = off => { const s = today0(); s.setDate(s.getDate() - (s.getDay() + 6) % 7 + 7 * off); const e = new Date(s); e.setDate(e.getDate() + 7); return [s, e]; };
+const inRange = (s, rg) => { const d = parseDt(s); return !!d && d >= rg[0] && d < rg[1]; };
+const miniRow = (r, tail) => { const d = dLeft(r.closeDt), vis = ROWS.includes(r), tag = r.bucket === "OPEN" ? "review" : r.bucket === "WATCH" ? "watch" : "";
+  const inner = `<span class="md" data-urg="${urg(d)}">${d === null ? "—" : d < 0 ? "마감" : "D-" + d}</span><span class="mt"><b>${esc(r.name)}</b><span>${esc(r.inst || "기관 미표기")} · ${won(r.amount)} · 마감 ${esc(d10(r.closeDt) || "미상")}${vis ? "" : " · 영업일 5일 이내(검토 목록 제외)"}</span></span><span class="ms">${tail ?? `<span class="st-chip" data-s="${esc(stOf(r))}">${esc(stOf(r))}</span>`}</span>`;
+  return vis && tag ? `<a class="mrow" href="#${tag}" data-go="${tag}" data-gid="${esc(r.id)}">${inner}</a>` : g2bUrl(r) ? `<a class="mrow" href="${esc(g2bUrl(r))}" target="_blank" rel="noopener">${inner}</a>` : `<div class="mrow">${inner}</div>`; };
 function renderToday(){
   const last = RUNS[0] || {};
   const open = ROWS.filter(r => r.bucket === "OPEN");
   const hotAll = open.filter(r => { const d = liveDday(r); return d !== null && d <= 14; });
-  const hot = hotAll.filter(r => stOf(r) !== "드롭").sort(ddaySort);
+  const hot = hotAll.filter(r => stOf(r) !== "드롭").sort(HOTSORT === "score" ? ((a,b) => (b.score||0)-(a.score||0) || ddaySort(a, b)) : HOTSORT === "amt" ? ((a,b) => (b.amount||0)-(a.amount||0) || ddaySort(a, b)) : ddaySort);
   const td = dkey(last.date), ord = {OPEN: 0, WATCH: 1, SIGNAL: 2};
   const neu = ROWS.filter(r => td && dkey(r.firstSeen) === td && stOf(r) !== "드롭").sort((a,b) => (ord[a.bucket] ?? 3) - (ord[b.bucket] ?? 3) || (b.score||0)-(a.score||0));
   const union = new Set([...hot, ...neu].map(r => r.id)).size;
@@ -1031,12 +1277,112 @@ function renderToday(){
   const hv = hot.slice(0, SHOW.hot), nv = neu.slice(0, SHOW.neu);
   const hEl = document.getElementById("hotRows"), nEl = document.getElementById("newRows");
   hEl.dataset.total = hot.length; nEl.dataset.total = neu.length;
-  document.getElementById("nHot").textContent = hot.length ? hot.length + "건 · 마감 임박순" : "";
+  document.getElementById("nHot").textContent = hot.length ? hot.length + "건 · " + ({dday: "마감 임박순", score: "점수 높은 순", amt: "금액 큰 순"})[HOTSORT] : "";
+  // 어제 대비 변화 띠 (0인 항목은 숨김)
+  const near = open.filter(r => stOf(r) !== "드롭" && liveDday(r) === 14).length;
+  const preIn = (PRE || []).filter(p => p.bid && td && dkey(p.bid.foundOn) === td).length;
+  const canc = ROWS.filter(r => r.bucket === "WATCH" && /취소/.test(r.reason || "")).length;
+  document.getElementById("todayDelta").innerHTML = [["new", "신규", neu.length], ["near", "오늘 D-14 진입", near], ["pre", "본공고로 넘어온 사전규격", preIn], ["canc", "취소공고", canc]]
+    .filter(x => x[2]).map(([k, l, n]) => `<button type="button" data-d="${k}">${l}<b>${n}</b></button>`).join("");
+  // 다음 주 마감 (월~일)
+  const nw = ALLB.filter(r => r.bucket === "OPEN" && stOf(r) !== "드롭" && inRange(r.closeDt, weekRange(1))).sort(ddaySort);
+  const nwEl = document.getElementById("nextwRows"); nwEl.dataset.total = nw.length;
+  document.getElementById("nextwSec").hidden = !nw.length;
+  document.getElementById("nNextw").textContent = nw.length ? nw.length + "건" : "";
+  nwEl.innerHTML = nw.slice(0, SHOW.nextw).map(r => miniRow(r)).join("");
+  const oldMore = document.getElementById("nextwMore"); if(oldMore) oldMore.remove();
+  if(nw.length > SHOW.nextw) nwEl.insertAdjacentHTML("afterend", `<div class="more" id="nextwMore"><button type="button" class="btn" data-more="nextw">더 보기 (${Math.min(SHOW.nextw, nw.length)} / ${nw.length})</button></div>`);
   document.getElementById("nNew").textContent = neu.length ? neu.length + "건" : "";
-  hEl.innerHTML = hot.length ? hv.map(r => bidRow(r)).join("") + moreBtn("hot", hv.length, hot.length) : `<div class="empty">이번 주 안에 정해야 할 공고가 없습니다.</div>`;
+  hEl.innerHTML = hot.length ? hv.map(r => bidRow(r, {prio: true})).join("") + moreBtn("hot", hv.length, hot.length) : `<div class="empty">이번 주 안에 정해야 할 공고가 없습니다.</div>`;
   nEl.innerHTML = neu.length ? nv.map(r => bidRow(r, true)).join("") + moreBtn("neu", nv.length, neu.length) : `<div class="empty">오늘 새로 들어온 공고가 없습니다.</div>`;
   const fh = document.getElementById("fnHot"); if(fh) fh.textContent = hot.length || "";
 }
+
+/* ── 주간 (월~일) ── */
+const WK = {off: 0};
+const ymdK = d => d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+function weekData(off){
+  const rg = weekRange(off), rg2 = weekRange(off + 1), byClose = (a,b) => String(a.closeDt||"").localeCompare(String(b.closeDt||""));
+  const fresh = ALLB.filter(r => inRange(r.firstSeen, rg));
+  const due = ALLB.filter(r => r.bucket === "OPEN" && inRange(r.closeDt, rg)).sort(byClose);
+  const nextDue = ALLB.filter(r => r.bucket === "OPEN" && inRange(r.closeDt, rg2)).sort(byClose);
+  // 상태 변경: 그 주 안의 마지막 변경을 공고별로 1건
+  const last = new Map();
+  [...STLOG].sort((a,b) => String(a.ts).localeCompare(String(b.ts))).forEach(x => { const d = new Date(x.ts); if(!isNaN(d) && d >= rg[0] && d < rg[1]) last.set(x.id, x); });
+  const moves = {"검토중": [], "제안준비": [], "드롭": []};
+  last.forEach((x, id) => { if(moves[x.to]) moves[x.to].push({id, ts: x.ts, row: ALLB.find(r => r.id === id) || null, why: (NOTES[id] || {}).dropWhy || ""}); });
+  const wins = COMPS.filter(c => !cFailed(c) && inRange(c.date, rg)).sort((a,b) => (b.amount||0)-(a.amount||0));
+  const end = new Date(rg[1]); end.setDate(end.getDate() - 1);
+  return {rg, from: ymdK(rg[0]), to: ymdK(end), fresh, due, nextDue, moves, wins, winAmt: wins.reduce((s, c) => s + (c.amount || 0), 0), logged: STLOG.length};
+}
+function renderWeek(){
+  const W = weekData(WK.off), nm = n => n.toLocaleString();
+  const label = WK.off === 0 ? "이번 주" : WK.off === -1 ? "지난주" : WK.off === 1 ? "다음 주" : `${W.from} 주`;
+  document.getElementById("wkEb").textContent = `주간 · ${W.from} (월) ~ ${W.to} (일)`;
+  document.getElementById("wkH").textContent = `${label} 마감 ${W.due.length}건 · 신규 ${W.fresh.length}건`;
+  const fb = b => W.fresh.filter(r => r.bucket === b).length;
+  document.getElementById("wkP").textContent = `새로 통과한 공고 ${W.fresh.length}건(검토 ${fb("OPEN")} · 지켜볼 것 ${fb("WATCH")} · 사전영업 ${fb("SIGNAL")}), 낙찰 ${W.wins.length}건.`;
+  const mv = W.moves, mvN = mv["검토중"].length + mv["제안준비"].length + mv["드롭"].length, tl = document.getElementById("wkTiles");
+  Object.assign(tl.dataset, {fresh: W.fresh.length, due: W.due.length, next: W.nextDue.length, rev: mv["검토중"].length, prep: mv["제안준비"].length, drop: mv["드롭"].length, wins: W.wins.length, winamt: W.winAmt});
+  tl.innerHTML = [["신규 통과", nm(W.fresh.length) + "건", `검토 ${fb("OPEN")} · 지켜볼 것 ${fb("WATCH")} · 사전영업 ${fb("SIGNAL")}`],
+    ["투찰 마감", nm(W.due.length) + "건", `다음 주 ${W.nextDue.length}건`],
+    ["상태 변경", nm(mvN) + "건", `검토중 ${mv["검토중"].length} · 제안준비 ${mv["제안준비"].length} · 드롭 ${mv["드롭"].length}`],
+    ["낙찰", nm(W.wins.length) + "건", "우리 영역 개찰 결과"],
+    ["낙찰 금액", W.winAmt ? won(W.winAmt).replace("원", "") : "—", W.wins.length ? "건당 평균 " + won(W.winAmt / W.wins.length) : ""]]
+    .map(([l,v,s]) => `<div><span>${l}</span><b>${v}</b><small>${s}</small></div>`).join("");
+  document.getElementById("wkLogNote").hidden = W.logged > 0;
+  const fill = (id, nid, arr, f, empty) => { document.getElementById(nid).textContent = arr.length ? arr.length + "건" : ""; const el = document.getElementById(id); el.dataset.total = arr.length;
+    el.innerHTML = arr.length ? arr.map(f).join("") : `<div class="mrow"><span></span><span class="mt"><span>${empty}</span></span></div>`; };
+  fill("wkDue", "wkDueN", W.due, r => miniRow(r), "이 주에 마감되는 검토 공고가 없습니다.");
+  fill("wkNextDue", "wkNextN", W.nextDue, r => miniRow(r), "다음 주에 마감되는 검토 공고가 없습니다.");
+  const mvList = [...mv["드롭"].map(x => ["드롭", x]), ...mv["제안준비"].map(x => ["제안준비", x])];
+  fill("wkMoves", "wkMoveN", mvList, ([s, x]) => { const tail = `<span class="st-chip" data-s="${s}">${s}</span>${s === "드롭" && x.why ? `<span class="mwhy">${esc(x.why)}</span>` : ""}`;
+    return x.row ? miniRow(x.row, tail) : `<div class="mrow"><span class="md">—</span><span class="mt"><b>${esc(x.id)}</b><span>목록에서 빠진 공고</span></span><span class="ms">${tail}</span></div>`; },
+    W.logged ? "이 주에 드롭·제안준비로 바꾼 공고가 없습니다." : "이 브라우저에서 상태를 바꾼 기록부터 집계됩니다.");
+  fill("wkWins", "wkWinN", W.wins.slice(0, 5), c => { const u = g2bUrl({id: c.id});
+    const inner = `<span class="md">${esc(String(c.date || "").slice(5).replace("-", "."))}</span><span class="mt"><b>${esc(c.name)}</b><span>${esc(c.inst || "")}${c.bidders ? ` · 참여 ${c.bidders}곳` : ""}</span></span><span class="ms"><b>${esc(vendOf(c) || "낙찰사 미상")}</b> · ${won(c.amount)}</span>`;
+    return u ? `<a class="mrow" href="${esc(u)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="mrow">${inner}</div>`; }, "이 주 낙찰 기록이 없습니다.");
+  if(W.wins.length > 5) document.getElementById("wkWinN").textContent = `${W.wins.length}건 중 금액 상위 5건`;
+}
+function weekText(){
+  const W = weekData(WK.off), mv = W.moves, L = [];
+  const one = r => `${r.name} (${r.inst || "기관 미표기"}, ${won(r.amount)}, 마감 ${d10(r.closeDt)}) — ${stOf(r)}`;
+  L.push(`[입찰 레이더 주간 요약] ${W.from}(월) ~ ${W.to}(일)`);
+  L.push(`- 신규 통과 ${W.fresh.length}건 (검토 ${W.fresh.filter(r => r.bucket === "OPEN").length} · 지켜볼 것 ${W.fresh.filter(r => r.bucket === "WATCH").length} · 사전영업 ${W.fresh.filter(r => r.bucket === "SIGNAL").length})`);
+  L.push(`- 이번 주 투찰 마감 ${W.due.length}건`); W.due.forEach(r => L.push(`  · ${one(r)}`));
+  L.push(`- 다음 주 투찰 마감 ${W.nextDue.length}건`); W.nextDue.forEach(r => L.push(`  · ${one(r)}`));
+  L.push(`- 상태 변경: 검토중 ${mv["검토중"].length} · 제안준비 ${mv["제안준비"].length} · 드롭 ${mv["드롭"].length}${W.logged ? "" : " (이 브라우저에서 상태를 바꾼 기록부터 집계)"}`);
+  mv["제안준비"].forEach(x => L.push(`  · 제안준비: ${x.row ? x.row.name : x.id}`));
+  mv["드롭"].forEach(x => L.push(`  · 드롭: ${x.row ? x.row.name : x.id}${x.why ? ` — ${x.why}` : ""}`));
+  L.push(`- 이번 주 우리 영역 낙찰 ${W.wins.length}건${W.winAmt ? ` · 합계 ${won(W.winAmt)}` : ""}`);
+  W.wins.slice(0, 5).forEach(c => L.push(`  · ${c.name} (${c.inst || ""}) — ${vendOf(c) || "낙찰사 미상"} ${won(c.amount)}`));
+  return L.join("\n");
+}
+function weekCsv(){
+  const W = weekData(WK.off), q = v => '"' + String(v ?? "").replace(/"/g, '""') + '"', rows = [];
+  const bid = (k, r, st, why) => rows.push([k, r.name || "", r.inst || "", r.amount || "", d10(r.closeDt), st, why || "", r.bidNo || r.id || ""]);
+  W.fresh.forEach(r => bid("신규 통과", r, r.bucket === "OPEN" ? stOf(r) : r.bucket === "WATCH" ? "지켜볼 것" : "사전영업"));
+  W.due.forEach(r => bid("이번 주 마감", r, stOf(r))); W.nextDue.forEach(r => bid("다음 주 마감", r, stOf(r)));
+  ["검토중","제안준비","드롭"].forEach(s => W.moves[s].forEach(x => x.row ? bid("상태 변경", x.row, s, x.why) : rows.push(["상태 변경", "", "", "", "", s, x.why, x.id])));
+  W.wins.forEach(c => rows.push(["이번 주 낙찰", c.name || "", c.inst || "", c.amount || "", c.date || "", vendOf(c), "", c.id || ""]));
+  const lines = [["구분","공고명","수요기관","금액","일자","상태/낙찰사","사유","공고번호"].join(",")].concat(rows.map(r => r.map(q).join(",")));
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["﻿" + lines.join("\r\n")], {type: "text/csv;charset=utf-8"}));
+  a.download = `입찰레이더_주간_${W.from.replace(/-/g,"")}.csv`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+(() => {
+  const mv = d => { WK.off = d === 0 ? 0 : WK.off + d; document.getElementById("wkText").hidden = true; document.getElementById("wkMsg").textContent = ""; renderWeek(); };
+  document.getElementById("wkPrev").addEventListener("click", () => mv(-1));
+  document.getElementById("wkNext").addEventListener("click", () => mv(1));
+  document.getElementById("wkNow").addEventListener("click", () => mv(0));
+  document.getElementById("wkCsv").addEventListener("click", weekCsv);
+  document.getElementById("wkCopy").addEventListener("click", () => {
+    const text = weekText(), msg = document.getElementById("wkMsg"), ta = document.getElementById("wkText");
+    const fallback = () => { ta.value = text; ta.hidden = false; ta.focus(); ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch {}
+      msg.textContent = ok ? "주간 요약을 복사했습니다." : "자동 복사가 막혀 있습니다 — 아래 글을 직접 복사하세요."; };
+    if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => { msg.textContent = "주간 요약을 복사했습니다."; ta.hidden = true; }, fallback);
+    else fallback();
+  });
+})();
 
 function render(rows, runs, comps){
   const by = b => rows.filter(r => r.bucket === b);
@@ -1076,6 +1422,7 @@ function render(rows, runs, comps){
   document.getElementById("nComp").textContent = comps.length ? comps.length + "건" : "";
 
   renderToday();
+  renderWeek();
   renderOpen();
   renderPre();
   renderSig();
@@ -1161,9 +1508,9 @@ function compXlsx(){
 }
 
 /* ── 낙찰 현황: 필터·요약·정렬 ── */
-const CF = {days: 92, amt: "", fit: "", bid: "", tag: "", q: "", kind: "", min: "", max: "", sort: "date", dir: "desc", page: 1, size: 50,
+const CF = {view: "biz", days: 92, amt: "", fit: "", bid: "", tag: "", q: "", kind: "", min: "", max: "", sort: "date", dir: "desc", page: 1, size: 50,
             grp: new Set(), typ: new Set(), sec: new Set()};
-let BF = null, CLIST = [];   // BF: 1년 소급 진행 상태(data/backfill.json) · CLIST: 지금 필터된 전체(엑셀용)
+let BF = null, CLIST = [], CSHOWN = [];   // BF: 1년 소급 진행 상태(data/backfill.json) · CLIST: 지금 필터된 전체(엑셀용)
 // 기관 분류 — inst_class.py 의 GROUPS 와 같은 순서
 const IGROUPS = [["정부",["중앙행정기관"]],["지자체",["광역 지자체","기초 지자체","지자체 출연·지방공기업"]],["공공기관",["공기업·공단","진흥원·재단·기타"]],
   ["교육",["대학·산학협력단","교육청·학교"]],["연구",["연구기관·과학기술원"]],["민간",["민간기업","협회·조합"]],["미분류",["미분류"]]];
@@ -1238,14 +1585,15 @@ function renderComp(){
   if(!cov.hidden) cov.textContent = `1년치 소급 수집 중 — 지금은 ${covFrom} 이후 기록만 있습니다. 매일 실행 때마다 약 3개월분씩 채워집니다${BF.rangesLeft ? ` (남은 구간 ${BF.rangesLeft}개)` : ""}.`;
   const pages = Math.max(1, Math.ceil(list.length / CF.size)); CF.page = Math.min(Math.max(1, CF.page), pages);
   const from = (CF.page - 1) * CF.size, shown = list.slice(from, from + CF.size);
-  document.getElementById("compRows").innerHTML = shown.length ? shown.map(c => {
+  CSHOWN = shown;
+  document.getElementById("compRows").innerHTML = shown.length ? shown.map((c, ci) => {
     const ratio = c.ratio ?? c.rate ?? null, est = c.rateEst ?? null, rt = ratio ?? est, pct = Math.max(0, Math.min(100, rt || 0));
     const vendor = c.vendor || c.winner || "", failed = cFailed(c), sc = c.score;
     const url = g2bUrl({id: c.id});
-    return `<tr>
+    return `<tr class="crow" data-i="${ci}" tabindex="0" aria-expanded="false" title="누르면 사업 흐름이 펼쳐집니다">
       <td>${url ? `<a class="lnk" href="${esc(url)}" target="_blank" rel="noopener">${esc(c.name)}</a>` : esc(c.name)}${c.tag === "partner" ? ' <span class="g" style="font-size:.65rem;padding:1px 6px;border:1px solid var(--line);border-radius:3px">AICC 접점</span>' : ""}<div style="font-size:.7rem;color:var(--muted)">${esc(c.inst || "")}<span class="itag" title="기관 유형">${esc(cTyp(c))}</span><span class="itag" title="산업">${esc(cSec(c))}</span>${c.kind ? " · " + esc(c.kind) : ""}${c.budget ? " · 추정 " + won(c.budget) : ""}</div></td>
       <td>${sc != null ? `<span class="fit ${sc >= 10 ? "hi" : sc >= 6 ? "mid" : ""}">${sc}점</span>${c.fit ? `<span class="fitr" title="${esc(c.fit)}">${esc(c.fit)}</span>` : ""}` : '<span class="fit">—</span>'}</td>
-      <td class="vendor">${failed ? '<span style="color:var(--accent-ink)">유찰 — 재공고 대기</span>' : esc(vendor)}</td>
+      <td class="vendor">${failed ? '<span style="color:var(--accent-ink)">유찰 — 재공고 대기</span>' : esc(vendor) + (vendor ? `<a class="vl" href="${esc(histLink(vendor))}" title="${esc(vendor)} 투찰 이력 보기">↗</a>` : "")}</td>
       <td class="num mono">${failed ? "—" : won(c.amount)}</td>
       <td>${rt ? `<span class="bar"><i><b style="width:${pct}%"></b></i><em class="mono">${ratio ? "" : "≈"}${Number(rt).toFixed(1)}%</em></span>` : "—"}</td>
       <td class="num mono">${c.bidders ? c.bidders + "개사" + (c.bidders === 1 ? '<span class="solo">단독</span>' : "") : "—"}</td>
@@ -1261,7 +1609,76 @@ function renderComp(){
     `<span class="cur mono">${CF.page} / ${pages}</span><button type="button" data-p="${CF.page + 1}"${CF.page >= pages ? " disabled" : ""} aria-label="다음 페이지">다음 ›</button></span>` +
     `<span class="size">${[30, 50, 100].map(n => `<button type="button" data-size="${n}" aria-pressed="${CF.size === n}">${n}개씩</button>`).join("")}</span>`;
   document.getElementById("nComp").textContent = list.length !== COMPS.length ? `${list.length} / ${COMPS.length}건` : (COMPS.length ? COMPS.length + "건" : "");
+  renderVend();
 }
+/* ── 낙찰: 경쟁사별 보기 (현재 필터를 그대로 따른다) ── */
+const VS = {sort: "n", dir: "desc", show: 20, q: "", open: new Set()};
+function vendAgg(){
+  const m = new Map();
+  CLIST.filter(c => !cFailed(c)).forEach(c => { const v = vendOf(c), k = vendKey(v) || "(미상)";
+    if(!m.has(k)) m.set(k, {k, names: {}, rows: [], amt: 0}); const g = m.get(k); g.rows.push(c); g.amt += c.amount || 0; g.names[v || "낙찰사 미상"] = (g.names[v || "낙찰사 미상"] || 0) + 1; });
+  const top = (rows, f, n) => { const c = {}; rows.forEach(r => { c[f(r)] = (c[f(r)] || 0) + 1; }); return Object.entries(c).sort((a,b) => b[1]-a[1]).slice(0, n); };
+  return [...m.values()].map(g => { const rates = g.rows.map(cRate).filter(v => v != null), bids = g.rows.map(c => c.bidders).filter(Boolean);
+    return Object.assign(g, {name: Object.entries(g.names).sort((a,b) => b[1]-a[1])[0][0], n: g.rows.length,
+      rate: rates.length ? rates.reduce((a,b) => a+b, 0) / rates.length : null, bid: bids.length ? bids.reduce((a,b) => a+b, 0) / bids.length : null,
+      solo: bids.length ? bids.filter(b => b === 1).length / bids.length * 100 : null, secs: top(g.rows, cSec, 2), grp: top(g.rows, cGrp, 1)[0],
+      last: g.rows.map(c => c.date || "").sort().pop() || ""}); });
+}
+function vendSorted(){
+  const q = VS.q.trim().toLowerCase(), key = VS.sort, dir = VS.dir === "asc" ? 1 : -1;
+  return vendAgg().filter(g => !q || Object.keys(g.names).some(n => n.toLowerCase().includes(q))).sort((a,b) => {
+    if(key === "name") return dir * a.name.localeCompare(b.name, "ko");
+    const x = a[key], y = b[key]; if(x == null && y == null) return 0; if(x == null) return 1; if(y == null) return -1;
+    return dir * (x < y ? -1 : x > y ? 1 : 0) || b.n - a.n || b.amt - a.amt; });
+}
+function renderVend(){
+  const on = CF.view === "vendor";
+  document.querySelectorAll("#cView button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === CF.view)));
+  ["bizWrap", "cPage", "cTop"].forEach(id => document.getElementById(id).hidden = on);
+  const wrap = document.getElementById("vendWrap"); wrap.hidden = !on;
+  if(!on) return;
+  const all = vendAgg(), list = vendSorted(), vis = list.slice(0, VS.show);
+  wrap.dataset.total = all.length; wrap.dataset.sumN = all.reduce((s, g) => s + g.n, 0); wrap.dataset.sumAmt = all.reduce((s, g) => s + g.amt, 0);
+  document.getElementById("vCount").textContent = `낙찰사 ${list.length.toLocaleString()}곳${list.length !== all.length ? ` / ${all.length.toLocaleString()}` : ""} · 낙찰 ${(+wrap.dataset.sumN).toLocaleString()}건`;
+  document.querySelectorAll("#vendTbl th.vsort").forEach(th => th.dataset.vk === VS.sort ? th.dataset.on = VS.dir : delete th.dataset.on);
+  document.getElementById("vendRows").innerHTML = vis.length ? vis.map(g => {
+    const open = VS.open.has(g.k);
+    return `<tr class="pick vrow" data-k="${esc(g.k)}" tabindex="0" role="button" aria-expanded="${open}"><td>${esc(g.name)}</td><td class="num em">${g.n}</td><td class="num">${g.amt ? won(g.amt).replace("원", "") : "—"}</td><td class="num">${g.rate != null ? g.rate.toFixed(1) + "%" : "—"}</td><td class="num">${g.bid != null ? g.bid.toFixed(1) + "곳" : "—"}</td><td class="num">${g.solo != null ? Math.round(g.solo) + "%" : "—"}</td><td>${g.secs.map(([s, n]) => `${esc(s)} ${n}`).join(" · ")}</td><td>${g.grp ? `${esc(g.grp[0])} ${g.grp[1]}` : "—"}</td><td class="num">${esc(g.last)}</td></tr>` +
+      (open ? `<tr class="vdet"><td colspan="9"><p><a href="${esc(histLink(g.name))}"><b>${esc(g.name)} 투찰 이력 보기 ↗</b></a>${Object.keys(g.names).length > 1 ? ` <span class="tl2">표기: ${Object.keys(g.names).map(esc).join(", ")}</span>` : ""}</p><div class="tw"><table class="mini"><thead><tr><th>개찰일</th><th>사업명</th><th>수요기관</th><th class="num">금액</th><th class="num">투찰률</th><th class="num">참여</th></tr></thead><tbody>${g.rows.map(c => { const u = g2bUrl({id: c.id}), rt = cRate(c);
+        return `<tr><td class="nw">${esc(c.date || "")}</td><td>${u ? `<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${esc(c.name)}</a>` : esc(c.name)}</td><td>${esc(c.inst || "")}</td><td class="num">${won(c.amount)}</td><td class="num">${rt != null ? Number(rt).toFixed(1) + "%" : "—"}</td><td class="num">${c.bidders || "—"}</td></tr>`; }).join("")}</tbody></table></div></td></tr>` : "");
+  }).join("") : `<tr><td colspan="9" class="muted">조건에 맞는 낙찰사가 없습니다.</td></tr>`;
+  document.getElementById("vendMore").innerHTML = list.length > vis.length ? `<div class="more"><button type="button" class="btn" id="vMoreBtn">더 보기 (${vis.length} / ${list.length})</button></div>` : "";
+}
+function vendCsv(){
+  const rows = vendSorted(), btn = document.getElementById("vCsv");
+  if(!rows.length){ btn.textContent = "받을 결과가 없습니다"; setTimeout(() => btn.textContent = "경쟁사별 CSV 다운로드", 1800); return; }
+  const q = v => '"' + String(v ?? "").replace(/"/g, '""') + '"';
+  const head = ["낙찰사","낙찰 건수","금액 합계(원)","평균 투찰률(%)","평균 참여 수","단독 응찰 비율(%)","주력 산업","주력 기관 대분류","최근 낙찰일"];
+  const lines = [head.join(",")].concat(rows.map(g => [g.name, g.n, g.amt, g.rate != null ? g.rate.toFixed(2) : "", g.bid != null ? g.bid.toFixed(1) : "", g.solo != null ? Math.round(g.solo) : "", g.secs.map(x => x[0]).join(" / "), g.grp ? g.grp[0] : "", g.last].map(q).join(",")));
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["﻿" + lines.join("\r\n")], {type: "text/csv;charset=utf-8"}));
+  a.download = `낙찰_경쟁사별_${new Date(Date.now() + 9*3600e3).toISOString().slice(0,10).replace(/-/g,"")}_${rows.length}곳.csv`;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+(() => {
+  document.getElementById("cView").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; CF.view = b.dataset.view; VS.show = 20; renderComp(); });
+  document.getElementById("vQ").addEventListener("input", e => { VS.q = e.target.value; VS.show = 20; renderVend(); });
+  document.querySelectorAll("#vendTbl th.vsort").forEach(th => th.addEventListener("click", () => { const k = th.dataset.vk;
+    VS.dir = VS.sort === k ? (VS.dir === "desc" ? "asc" : "desc") : (k === "name" ? "asc" : "desc"); VS.sort = k; renderVend(); }));
+  const togV = tr => { const k = tr.dataset.k; VS.open.has(k) ? VS.open.delete(k) : VS.open.add(k); renderVend(); };
+  const vr = document.getElementById("vendRows");
+  vr.addEventListener("click", e => { if(e.target.closest("a")) return; const tr = e.target.closest("tr.vrow"); if(tr) togV(tr); });
+  vr.addEventListener("keydown", e => { if((e.key === "Enter" || e.key === " ") && e.target.matches("tr.vrow")){ e.preventDefault(); togV(e.target); } });
+  document.getElementById("vendMore").addEventListener("click", e => { if(e.target.closest("#vMoreBtn")){ VS.show += 20; renderVend(); } });
+  document.getElementById("vCsv").addEventListener("click", vendCsv);
+  // 사업별 표: 행을 누르면 사업 흐름
+  const togC = tr => { const nx = tr.nextElementSibling;
+    if(nx && nx.classList.contains("cdet")){ nx.remove(); tr.setAttribute("aria-expanded", "false"); return; }
+    const c = CSHOWN[+tr.dataset.i]; if(!c) return;
+    tr.insertAdjacentHTML("afterend", `<tr class="cdet"><td colspan="7">${flowHtml(flowOfComp(c))}${c.fit ? `<p class="cos">적합도 사유: ${esc(c.fit)}</p>` : ""}</td></tr>`); tr.setAttribute("aria-expanded", "true"); };
+  const cr = document.getElementById("compRows");
+  cr.addEventListener("click", e => { if(e.target.closest("a,button")) return; const tr = e.target.closest("tr.crow"); if(tr) togC(tr); });
+  cr.addEventListener("keydown", e => { if((e.key === "Enter" || e.key === " ") && e.target.matches("tr.crow")){ e.preventDefault(); togC(e.target); } });
+})();
 (() => {
   const fil = document.getElementById("cFil");
   fil.addEventListener("click", e => {
@@ -1321,16 +1738,49 @@ function renderComp(){
 
 
 // 상태 버튼: 신규 → 검토중 → 제안준비 → 드롭. 같은 공고가 다른 탭에도 그려져 있으면 함께 바꾼다
+const rerenderLists = () => { renderOpen(); renderToday(); if(typeof renderWatch === "function") renderWatch(); if(typeof renderWeek === "function") renderWeek(); };
 document.addEventListener("click", e => {
   const b = e.target.closest(".status");
   if(!b) return;
-  const next = CYCLE[(CYCLE.indexOf(b.dataset.s) + 1) % CYCLE.length], id = b.dataset.id;
-  STATUS[id] = next; saveStatus(STATUS);
+  const prev = b.dataset.s, next = CYCLE[(CYCLE.indexOf(prev) + 1) % CYCLE.length], id = b.dataset.id;
+  setStatus(id, prev, next);
+  if(prev === "드롭" && NOTES[id] && NOTES[id].dropWhy) setNote(id, {dropWhy: ""});
   document.querySelectorAll(".status").forEach(x => { if(x.dataset.id !== id) return;
     x.dataset.s = next; x.textContent = next;
     const art = x.closest(".row"); if(art) art.classList.toggle("dropped", next === "드롭"); });
-  setTimeout(() => { renderOpen(); renderToday(); }, next === "드롭" ? 350 : 0);
+  if(next === "드롭"){          // 사유를 고르면(또는 건너뛰면) 목록을 다시 그린다
+    const slot = b.closest(".row") && b.closest(".row").querySelector(".dwslot"); if(slot){ slot.innerHTML = dwPicker(id); return; }
+  }
+  setTimeout(rerenderLists, 0);
 });
+document.addEventListener("click", e => {
+  const w = e.target.closest(".dwslot button[data-why]"); if(!w) return;
+  if(w.dataset.why || (NOTES[w.dataset.id] && NOTES[w.dataset.id].dropWhy)) setNote(w.dataset.id, {dropWhy: w.dataset.why});
+  setTimeout(rerenderLists, 150);
+});
+// 메모: 입력 즉시 저장, 같은 공고의 다른 카드에도 반영
+document.addEventListener("input", e => {
+  const m = e.target.closest("input.memo"); if(!m) return;
+  const id = m.dataset.id, v = m.value.trim();
+  setNote(id, {memo: v});
+  document.querySelectorAll("input.memo").forEach(x => { if(x !== m && x.dataset.id === id) x.value = m.value; });
+  document.querySelectorAll(".memoline").forEach(x => { if(x.dataset.id === id){ x.textContent = "메모: " + v; x.hidden = !v; } });
+});
+// 흐름 단계·연결 링크 → 해당 탭의 카드로
+function goTo(tab, id){
+  const flash = sel => setTimeout(() => { const card = [...document.querySelectorAll(sel)].find(x => x.dataset.id === id); if(!card) return;
+    card.scrollIntoView({block: "center"}); card.classList.add("flash"); setTimeout(() => card.classList.remove("flash"), 2600); }, 90);
+  if(tab === "review"){ QUERY = ""; document.getElementById("q").value = ""; STF = ""; SHOW.open = 9999; renderOpen(); flash("#openRows article"); }
+  else if(tab === "prespec"){ QP = ""; document.getElementById("qPre").value = ""; PF.st = ""; PF.live = false; document.getElementById("pfLive").checked = false; PF.sec.clear(); SHOW.pre = 9999; renderPre(); flash("#preRows article"); }
+  else if(tab === "watch"){ QW = ""; document.getElementById("qWatch").value = ""; if(typeof WF === "object"){ WF.grp.clear(); WF.sec.clear(); WF.amt.clear(); } SHOW.watch = 9999; renderWatch(); flash("#watchRows article"); }
+  else if(tab === "signal"){ ["typ","grp","ityp","sec","amt"].forEach(k => SF[k].clear()); SF.close = SF.seen = ""; SF.link = false; SF.view = "list"; QS = id; document.getElementById("qSig").value = id; SHOW.sig = STEP.sig; renderSig();
+    setTimeout(() => document.getElementById("sFil").scrollIntoView({block: "start"}), 90); }
+  else if(tab === "comp"){ CF.q = id; document.getElementById("cQ").value = id; CF.days = 365; CF.page = 1; if("view" in CF) CF.view = "biz";
+    document.querySelectorAll('#cFil [data-g="days"] button').forEach(x => x.setAttribute("aria-pressed", String(x.dataset.v === "365"))); renderComp();
+    setTimeout(() => document.getElementById("cSum").scrollIntoView({block: "start"}), 90); }
+  if(location.hash !== "#" + tab) location.hash = "#" + tab;
+}
+document.addEventListener("click", e => { const a = e.target.closest("a[data-go]"); if(!a) return; e.preventDefault(); goTo(a.dataset.go, a.dataset.gid || ""); });
 // 카드 "자세히" 펼침 · 목록 "더 보기"
 document.addEventListener("click", e => {
   const x = e.target.closest(".xt");
@@ -1338,7 +1788,7 @@ document.addEventListener("click", e => {
     body.hidden = open; x.setAttribute("aria-expanded", String(!open)); x.textContent = open ? "자세히" : "접기"; return; }
   const m = e.target.closest("button[data-more]");
   if(m){ const k = m.dataset.more; SHOW[k] += STEP[k];
-    ({hot: renderToday, neu: renderToday, open: renderOpen, pre: renderPre, sig: renderSig, watch: renderWatch})[k](); }
+    ({hot: renderToday, neu: renderToday, nextw: renderToday, open: renderOpen, pre: renderPre, sig: renderSig, watch: renderWatch})[k](); }
 });
 // ── 원문 보기: 항목별로 묶고, 키워드 주변 칸만 보여준다 ──
 const GATE_RX = {
@@ -1482,9 +1932,20 @@ document.addEventListener("click", e => {
   });
 })();
 document.getElementById("qWatch").addEventListener("input", e => { QW = e.target.value; SHOW.watch = STEP.watch; renderWatch(); });
+document.getElementById("wfSort").addEventListener("change", e => { WF.sort = e.target.value; SHOW.watch = STEP.watch; renderWatch(); });
+document.getElementById("sec-watch").addEventListener("click", e => { const b = e.target.closest("button[data-w]"); if(!b) return;
+  const s = WF[b.dataset.w]; b.dataset.v ? (s.has(b.dataset.v) ? s.delete(b.dataset.v) : s.add(b.dataset.v)) : s.clear(); SHOW.watch = STEP.watch; renderWatch(); });
+document.getElementById("hotSort").addEventListener("change", e => { HOTSORT = e.target.value; SHOW.hot = STEP.hot; renderToday(); });
+document.getElementById("todayDelta").addEventListener("click", e => { const b = e.target.closest("button[data-d]"); if(!b) return;
+  const d = b.dataset.d;
+  if(d === "new") document.getElementById("newSec").scrollIntoView({block: "start"});
+  else if(d === "near") document.getElementById("hotSec").scrollIntoView({block: "start"});
+  else if(d === "pre"){ PF.st = "bid"; SHOW.pre = STEP.pre; renderPre(); location.hash = "#prespec"; }
+  else if(d === "canc"){ WF.grp.clear(); WF.sec.clear(); WF.amt.clear(); QW = "취소"; document.getElementById("qWatch").value = "취소"; SHOW.watch = STEP.watch; renderWatch(); location.hash = "#watch"; }
+});
 
 /* ── 탭 전환 (해시 라우팅, 기본 #today). 예전 #sec-* 주소도 받는다 ── */
-const VIEWS = {today: "sec-today", review: "sec-open", prespec: "sec-pre", signal: "sec-signal", watch: "sec-watch", comp: "sec-comp"};
+const VIEWS = {today: "sec-today", week: "sec-week", review: "sec-open", prespec: "sec-pre", signal: "sec-signal", watch: "sec-watch", comp: "sec-comp"};
 const ALIAS = {"sec-open": "review", "sec-pre": "prespec", "sec-signal": "signal", "sec-watch": "watch", "sec-comp": "comp", "top": "today"};
 function route(){
   let v = decodeURIComponent(location.hash.slice(1)); v = ALIAS[v] || v; if(!VIEWS[v]) v = "today";
@@ -1495,10 +1956,47 @@ function route(){
 }
 window.addEventListener("hashchange", route); route();
 
+/* ── 내 상태·메모 내보내기 / 가져오기 (팀원끼리 수동 공유) ── */
+const lastLogTs = (log, id) => { let t = ""; for(const x of log) if(x && x.id === id && String(x.ts || "") > t) t = String(x.ts); return t; };
+function mergeState(inc){
+  const st = inc.status && typeof inc.status === "object" ? inc.status : {}, notes = inc.notes && typeof inc.notes === "object" ? inc.notes : {}, log = Array.isArray(inc.stlog) ? inc.stlog.filter(x => x && x.id && x.ts) : [];
+  let nS = 0, nN = 0;
+  for(const id in st){ if(!CYCLE.includes(st[id])) continue;
+    if(!(id in STATUS) || lastLogTs(log, id) > lastLogTs(STLOG, id)){ if(STATUS[id] !== st[id]){ STATUS[id] = st[id]; nS++; } } }
+  for(const id in notes){ const n = notes[id]; if(!n || typeof n !== "object") continue;
+    if(!NOTES[id] || String(n.ts || "") > String(NOTES[id].ts || "")){ NOTES[id] = {memo: String(n.memo || "").slice(0, 200), dropWhy: String(n.dropWhy || "").slice(0, 40), ts: String(n.ts || "")}; nN++; } }
+  const seen = new Set(STLOG.map(x => x.id + "|" + x.ts + "|" + x.to));
+  log.forEach(x => { const k = x.id + "|" + x.ts + "|" + x.to; if(!seen.has(k)){ seen.add(k); STLOG.push({id: String(x.id), from: String(x.from || ""), to: String(x.to || ""), ts: String(x.ts)}); } });
+  STLOG.sort((a,b) => String(a.ts).localeCompare(String(b.ts)));
+  saveStatus(STATUS); saveNotes(); saveLog();
+  return {nS, nN};
+}
+document.getElementById("ioExp").addEventListener("click", () => {
+  const data = {app: "bid-radar", v: 1, exportedAt: new Date().toISOString(), status: STATUS, notes: NOTES, stlog: STLOG};
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], {type: "application/json"}));
+  a.download = `입찰레이더_상태메모_${new Date(Date.now() + 9*3600e3).toISOString().slice(0,10).replace(/-/g,"")}.json`;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  document.getElementById("ioMsg").textContent = `상태 ${Object.keys(STATUS).length}건 · 메모 ${Object.keys(NOTES).length}건 내보냄`;
+});
+document.getElementById("ioImpBtn").addEventListener("click", () => document.getElementById("ioImp").click());
+document.getElementById("ioImp").addEventListener("change", e => {
+  const f = e.target.files && e.target.files[0], msg = document.getElementById("ioMsg"); if(!f) return;
+  const rd = new FileReader();
+  rd.onerror = () => { msg.textContent = "파일을 읽지 못했습니다."; };
+  rd.onload = () => {
+    try { const inc = JSON.parse(String(rd.result).replace(/^﻿/, ""));
+      if(!inc || typeof inc !== "object" || (!inc.status && !inc.notes)) throw new Error("format");
+      const r = mergeState(inc); msg.textContent = `가져옴 — 상태 ${r.nS}건 · 메모 ${r.nN}건 반영`; rerenderLists();
+    } catch { msg.textContent = "형식이 맞지 않는 파일입니다(입찰 레이더에서 내보낸 JSON만 가능)."; }
+    e.target.value = "";
+  };
+  rd.readAsText(f);
+});
+
 document.getElementById("csvBtn").addEventListener("click", () => {
   const cols = ["bucket","status","score","dday","closeDt","amount","name","inst","position","reason","keywords","flags","method","joint","arslt","kind","firstSeen","lastSeen","url"];
   const q = v => '"' + String(Array.isArray(v) ? v.join(" / ") : (v ?? "")).replace(/"/g,'""') + '"';
-  const lines = [cols.join(",")].concat(ROWS.map(r => cols.map(c => q(c === "status" ? (STATUS[r.id] || r.status || "신규") : c === "dday" ? liveDday(r) : r[c])).join(",")));
+  const lines = [cols.join(",") + ",메모,드롭사유"].concat(ROWS.map(r => cols.map(c => q(c === "status" ? (STATUS[r.id] || r.status || "신규") : c === "dday" ? liveDday(r) : r[c])).concat([q((NOTES[r.id] || {}).memo), q((NOTES[r.id] || {}).dropWhy)]).join(",")));
   const blob = new Blob(["\ufeff" + lines.join("\r\n")], {type: "text/csv;charset=utf-8"});
   const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
   a.download = "입찰레이더_" + new Date().toISOString().slice(0,10) + ".csv"; a.click();
@@ -1515,7 +2013,7 @@ document.getElementById("csvBtn").addEventListener("click", () => {
     try { BF = await get("data/backfill.json"); } catch { BF = null; }
     RUNS.sort((a,b) => String(b.date||"").localeCompare(String(a.date||"")));
     COMPS.sort((a,b) => String(b.date||"").localeCompare(String(a.date||"")));
-    NEAR = ROWS.filter(tooLate).length; ROWS = ROWS.filter(r => !tooLate(r));
+    ALLB = ROWS; NEAR = ROWS.filter(tooLate).length; ROWS = ROWS.filter(r => !tooLate(r));
     render(ROWS, RUNS, COMPS);
   } catch(err){
     document.getElementById("runNote").textContent = "데이터 없음 — 첫 수집 전";
