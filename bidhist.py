@@ -217,6 +217,11 @@ def write(notices, state, today):
     head = {"generatedAt": today.isoformat(), "builtAt": kst_now(), "range": [lim, today.isoformat()],
             "scope": "공고명 키워드: AI·생성형·인공지능·챗봇·상담·LLM·콜센터 (용역·물품), 개찰일 기준 최근 2년",
             "stats": summary({x["id"]: x for x in rows})}
+    try:                                   # 수요기관 분류(대분류·산업) — 화면의 기관·산업별 통계용
+        from inst_class import classify_inst
+        for x in rows:
+            g, _t, sec = classify_inst(x.get("dm", "")); x["ig"] = g; x["sc"] = sec
+    except Exception: pass
     os.makedirs(DATA, exist_ok=True)
     # 공고 1건 = 1줄 (커밋 diff 가 바뀐 건만 잡히게)
     with open(OUT, "w", encoding="utf-8") as f:
