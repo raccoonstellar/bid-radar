@@ -19,7 +19,7 @@ opening.py(낙찰 현황)는 "누가 낙찰받았나"만 쌓는다. 이 스크�
       python3 bidhist.py --status   # 수집 현황만 출력
 필요: G2B_KEY (data.go.kr 일반 인증키 Decoding) + 「조달청_나라장터 낙찰정보서비스」 활용신청
 """
-import os, sys, json, re, time, datetime as dt, urllib.parse, urllib.request, urllib.error
+import os, sys, json, re, time, threading, datetime as dt, urllib.parse, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 
 KEY   = os.environ.get("G2B_KEY", "")
@@ -31,8 +31,11 @@ STATE = f"{DATA}/bidhist_state.json"
 YEARS_BACK = 2          # 수집 범위(개찰일 기준)
 DAY_CAP    = 950        # 오퍼레이션별 일일 호출 상한 (한도 1,000 — 여유 50)
 RECENT_DAYS = 14        # 최근 2주는 매번 다시 조회 (늦게 올라오는 개찰결과)
-WORKERS    = 3          # 동시 호출 (초당 제한 회피)
-TIME_BUDGET = 25 * 60   # 한 번 실행에 쓰는 최대 시간(초)
+WORKERS    = 5          # 동시 호출 (초당 제한에 걸리면 call() 이 쉬었다 재시도)
+LIST_BUDGET   = 3.5 * 60   # 목록 단계에 쓰는 최대 시간(초)
+TIME_BUDGET   = 7 * 60     # 한 번 실행 전체 최대 시간(초) — 루틴의 명령 제한(10분) 안에 끝나야 한다
+CHECKPOINT    = 150        # 이만큼 받을 때마다 파일에 저장 (중간에 끊겨도 받은 만큼 남는다)
+LOCK = threading.Lock()
 
 # 포지큐브 사업자번호 — 우리가 투찰한 건의 상세를 먼저 받는다
 SELF_BIZNO = "6638700651"
@@ -130,7 +133,7 @@ def money(v):
     except Exception: return 0
 
 # ── 수집 ─────────────────────────────────────────────────────────────────
-def collect_list(notices, state, quota, today, deadline):
+def collect_list(notices, state, quota, today, deadline, save):
     done = state.setdefault("weeks", {})
     jobs = [(k, op, kw, w) for k, op, kws in LIST_OPS for kw in kws for w in weeks(today)]
     jobs = [j for j in jobs if f"{j[0]}|{j[2]}|{j[3][0]}" not in done]
@@ -146,6 +149,7 @@ def collect_list(notices, state, quota, today, deadline):
                 if err != "quota": stat["errs"].append(f"{k}|{kw}|{w[0]} {err}")
                 return
             got += len(items)
+            LOCK.acquire()
             for x in items:
                 stat["found"] += 1
                 nid = f"{x.get('bidNtceNo', '')}-{x.get('bidNtceOrd', '')}"
@@ -162,15 +166,18 @@ def collect_list(notices, state, quota, today, deadline):
                     # 진행상태·참여 수가 바뀌었으면(재입찰→개찰완료 등) 상세를 다시 받는다
                     if (cur.get("st"), cur.get("n")) != (rec["st"], rec["n"]): cur.pop("b", None)
                     cur.update(rec)
+            LOCK.release()
             if not items or got >= total or page >= 10: break
             page += 1
-        if w[2]: done[f"{k}|{kw}|{w[0]}"] = 1
-        stat["ok"] += 1
+        with LOCK:
+            if w[2]: done[f"{k}|{kw}|{w[0]}"] = 1
+            stat["ok"] += 1
+            if stat["ok"] % CHECKPOINT == 0: save()
 
     with ThreadPoolExecutor(WORKERS) as ex: list(ex.map(one, jobs))
     return stat
 
-def collect_detail(notices, quota, deadline):
+def collect_detail(notices, quota, deadline, save):
     todo = [x for x in notices.values() if "b" not in x and x.get("n", 0) > 0]
     # 우리 투찰 건 → 용역 → 최신 순
     todo.sort(key=lambda x: (0 if PRIORITY.search(x["nm"]) else 1, 0 if x["k"] == "S" else 1, tuple(-ord(c) for c in x.get("dt", ""))))
@@ -184,10 +191,13 @@ def collect_detail(notices, quota, deadline):
             return
         items = [i for i in items if i.get("bidNtceOrd") == x["ord"]]
         last = max((i.get("rbidNo") or "000" for i in items), default="000")     # 재입찰이 있으면 마지막 회차만
-        x["b"] = [[i.get("opengRank") or "", i.get("prcbdrNm") or "", i.get("prcbdrBizno") or "", money(i.get("bidprcAmt")),
-                   i.get("rmrk") or "", i.get("techEvlVal") or "", i.get("bidPrceEvlVal") or "", i.get("totalEvlAmtVal") or "", i.get("bidprcrt") or ""]
-                  for i in items if (i.get("rbidNo") or "000") == last]
-        stat["ok"] += 1
+        rows = [[i.get("opengRank") or "", i.get("prcbdrNm") or "", i.get("prcbdrBizno") or "", money(i.get("bidprcAmt")),
+                 i.get("rmrk") or "", i.get("techEvlVal") or "", i.get("bidPrceEvlVal") or "", i.get("totalEvlAmtVal") or "", i.get("bidprcrt") or ""]
+                for i in items if (i.get("rbidNo") or "000") == last]
+        with LOCK:
+            x["b"] = rows
+            stat["ok"] += 1
+            if stat["ok"] % CHECKPOINT == 0: save()
 
     with ThreadPoolExecutor(WORKERS) as ex: list(ex.map(one, todo))
     return stat
@@ -236,14 +246,20 @@ def main():
             print(f"== 상세 {len(d)}건 {err or ''}"); print(json.dumps(d[:1], ensure_ascii=False, indent=1)[:1500])
         return
 
-    deadline = time.time() + TIME_BUDGET
+    t0 = time.time()
+    state["used"] = quota.used                     # 같은 dict — 중간 저장에도 호출 수가 남는다
+    save = lambda: write(notices, state, today)    # LOCK 을 잡은 채로 호출
     print(f"[투찰 이력] 누적 {len(notices)}건 · 오늘 사용 {{{', '.join(f'{k}:{v}' for k, v in quota.used.items() if k != 'date')}}}")
-    ls = collect_list(notices, state, quota, today, deadline)
-    ds = collect_detail(notices, quota, deadline)
-    state["used"] = quota.used
-    st = write(notices, state, today)
+    ls = {"jobs": 0, "ok": 0, "new": 0, "errs": []}; ds = {"todo": 0, "ok": 0, "errs": []}
+    try:
+        ls = collect_list(notices, state, quota, today, t0 + LIST_BUDGET, save)
+        with LOCK: save()
+        ds = collect_detail(notices, quota, t0 + TIME_BUDGET, save)
+    finally:
+        with LOCK: st = write(notices, state, today)   # 오류·중단에도 받은 만큼 저장
     errs = ls["errs"] + ds["errs"]
     if errs: print(f"  ! 오류 {len(errs)}건 — 예: {errs[0]}", file=sys.stderr)
+    if time.time() - t0 >= TIME_BUDGET - 5: print("  · 시간 한도 도달 — 남은 건은 다음 실행이 이어받음 (같은 날 다시 돌려도 됨)", file=sys.stderr)
     if quota.dead: print(f"  · 일일 한도 도달: {', '.join(sorted(quota.dead))} — 내일 이어받음", file=sys.stderr)
     print(f"[투찰 이력] 목록 조회 {ls['ok']}/{ls['jobs']}회 · 신규 공고 {ls['new']}건 · 투찰자 목록 {ds['ok']}건 수집 · "
           f"누적 공고 {st['notices']}건(투찰자 확보 {st['withBidders']} · 대기 {st['pending']}) · 포지큐브 투찰 {st['selfBids']}건")

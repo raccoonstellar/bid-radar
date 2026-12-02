@@ -20,7 +20,7 @@ GitHub Pages 대시보드도 이 브랜치의 `/docs`를 본다. `main`은 코�
    - `build_data.py`: `docs/data/{bids,runs,latest}.json` 병합
    - `opening.py`: 낙찰정보서비스로 개찰결과 수집 → `docs/data/competitors.json` (Core 키워드 건만, 유찰·AICC 접점 태그, 적합도 점수·참가사 수, 수요기관 분류[대분류·세부·산업, `inst_class.py`], 개찰일 기준 1년 보관). 활용신청 미승인이면 실패해도 무방
      - 1년 소급: 한 번 실행에 7일 구간 13개(약 300회 호출)씩 과거로 받아 나간다. 진행 위치는 `docs/data/backfill.json`(coveredFrom). 구간을 빠짐없이 받았을 때만 위치를 당기므로 중단·재실행해도 이어받고 중복이 없다. 출력의 `[소급]` 줄(어디까지·남은 구간·API 호출 수)을 보고에 그대로 적는다
-   - `bidhist.py`: 낙찰정보서비스로 공고별 **전체 투찰자**(업체·사업자번호·투찰금액·순위·부적격 사유) 수집 → `docs/data/bidhist.json` (투찰 이력 페이지 `docs/history.html` 이 읽음. 공고명 AI·컨택센터 키워드 건, 개찰일 기준 2년). 진행 상태·당일 호출 수는 `docs/data/bidhist_state.json`. 오퍼레이션별 하루 950회에서 스스로 멈추고 다음 실행이 이어받는다(첫 소급은 2~3일 걸림). 출력의 `[투찰 이력]` 마지막 줄을 보고에 그대로 적는다. 실패해도 무방
+   - `bidhist.py`: 낙찰정보서비스로 공고별 **전체 투찰자**(업체·사업자번호·투찰금액·순위·부적격 사유) 수집 → `docs/data/bidhist.json` (투찰 이력 페이지 `docs/history.html` 이 읽음. 공고명 AI·컨택센터 키워드 건, 개찰일 기준 2년). 진행 상태·당일 호출 수는 `docs/data/bidhist_state.json`. 한 번 실행은 7분 안에 끝나고(150건마다 중간 저장) 오퍼레이션별 하루 950회에서 스스로 멈춘다. 남은 건은 다음 실행이 이어받는다(첫 소급은 며칠 걸림, 같은 날 다시 돌리면 더 빨리 채워짐). 출력의 `[투찰 이력]` 마지막 줄을 보고에 그대로 적는다. 실패해도 무방
    - `prespec.py`: 사전규격정보서비스로 본공고 전 사전규격 수집 → `docs/data/prespec.json` (입찰공고 필터 OPEN 건만, 45일 보관). 실패하면 run_daily.sh 가 `--probe` 결과를 출력하니 그 오류 문구를 보고에 그대로 적는다 (403·NOT_REGISTERED = 활용신청 필요, 404·NO_OPENAPI = 오퍼레이션명 확인 필요)
    - `read_notice.py`: OPEN 건·사전규격의 공고서 첨부 + 제안요청서(e-발주 첨부, getBidPblancListInfoEorderAtchFileInfo)를 내려받아 5분 게이트 항목(공동수급·하도급·실적·배점[기술:가격·정성/정량·협상적격·차등점수제]·제출방식·대기업제한·과업내용·사업기간) 추출 → `docs/data/notices/` (Stage 1.5, 실패해도 무방)
 3. `git add docs/data && git commit -m "radar YYYY-MM-DD: 수집 N건 통과 M건" && git push origin claude/radar`
