@@ -910,38 +910,6 @@
 "fetchedOn":"2026-11-27"
 },
 {
-"id":"R26BD00286373",
-"name":"AI기반 경륜경주 부정징후 탐지시스템 구축",
-"inst":"서울올림픽기념국민체육진흥공단 경륜경정총괄본부",
-"order":"서울올림픽기념국민체육진흥공단 경륜경정총괄본부",
-"amount":199940000,
-"rgst":"2026-10-17 11:15",
-"opnClse":"2026-10-22 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"김남호",
-"tel":"02-2067-5413",
-"dlvr":"",
-"dlvrDays":150,
-"div":"일반용역",
-"chg":"2026-10-17 11:15",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00286373",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00286373&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-18"
-},
-{
 "id":"R26BD00286460",
 "name":"피지컬AI 실증단지 구축사업 공공건축 기획용역",
 "inst":"재단법인 전북테크노파크",
@@ -1782,5 +1750,37 @@
 ],
 "position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
 "fetchedOn":"2026-12-01"
+},
+{
+"id":"R26BD00309954",
+"name":"Physical AI기반 인실리코 플랫폼 개발 운영환경",
+"inst":"건양대학교 산학협력단",
+"order":"건양대학교 산학협력단",
+"amount":250000000,
+"rgst":"2026-12-01 22:17",
+"opnClse":"2026-12-06 23:59",
+"bidNos":[],
+"sw":"Y",
+"ofcl":"김봉환",
+"tel":"041-730-5622",
+"dlvr":"",
+"dlvrDays":180,
+"div":"일반용역",
+"chg":"2026-12-01 22:17",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00309954",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309954&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-02"
 }
 ]
