@@ -333,6 +333,7 @@ def main():
                 "amount": amt, "closeDt": it.get("bidClseDt") or it.get("opengDt") or "",
                 "dday": d, "bucket": bucket, "reason": reason, "score": score,
                 "keywords": hit, "position": pos, "flags": flags, "url": it.get("bidNtceDtlUrl",""),
+                "bfSpec": it.get("bfSpecRgstNo", "") or "",      # 사전규격등록번호 — prespec.py 가 본공고 연결에 쓴다 (판정과 무관)
                 "collectedOn": today.isoformat(),
                 "tech": it.get("techAbltEvlRt",""), "method": it.get("sucsfbidMthdNm",""),
                 "compete": it.get("cntrctCnclsMthdNm",""), "joint": it.get("cmmnSpldmdMethdNm",""),

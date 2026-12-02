@@ -117,7 +117,72 @@ def fetch(bgn, end, rows=200, max_pages=25):
     if failed: print(f"  ! 실패 페이지 {failed} — {len(got)}/{total or '?'}건 부분 수집", file=sys.stderr)
     return got
 
+BID_URL = "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo={}&bidPbancOrd={}"
+_NOISE = re.compile(r"\(.*?\)|\[.*?\]|재공고|긴급|입찰공고|용역|사업|\s+|[^0-9A-Za-z가-힣]")
+def _norm(s): return _NOISE.sub("", str(s or ""))
+
+def _bid_pool():
+    """본공고 후보 — 누적 bids.json(통과 건) + 오늘 수집 원본(out/screen_*.json, 제외 건 포함)"""
+    pool = {}
+    def add(r):
+        if not r.get("id"): return
+        cur = pool.setdefault(r["id"], {})
+        for k in ("id", "bidNo", "name", "inst", "closeDt", "bfSpec", "bucket", "firstSeen", "collectedOn"):
+            if r.get(k) not in (None, ""): cur[k] = r[k]
+    try:
+        for r in json.load(open(f"{DATA}/bids.json", encoding="utf-8")): add(r)
+    except Exception: pass
+    try:
+        import glob
+        for path in sorted(glob.glob("out/screen_*.json"))[-3:]:
+            for r in json.load(open(path, encoding="utf-8")).get("rows", []): add(r)
+    except Exception: pass
+    return list(pool.values())
+
+def link_bids(pre, today):
+    """사전규격 → 본공고 연결. c["bid"] = {id,no,ord,name,closeDt,url,how,foundOn} (한 번 찾으면 유지)
+    how: api = 사전규격 API의 입찰공고번호 / bfspec = 입찰공고의 사전규격등록번호 / name = 같은 기관·같은 사업명(추정)"""
+    pool = _bid_pool()
+    by_no, by_spec, by_name = {}, {}, {}
+    for r in pool:
+        no = r.get("bidNo") or str(r["id"]).rsplit("-", 1)[0]
+        if no not in by_no or r["id"] > by_no[no]["id"]: by_no[no] = r          # 최신 차수
+        if r.get("bfSpec"): by_spec.setdefault(r["bfSpec"], []).append(r)
+        by_name.setdefault((_norm(r.get("inst")), _norm(r.get("name"))), []).append(r)
+    n = 0
+    for c in pre:
+        hit = how = None
+        nos = [str(x).split("-")[0] for x in (c.get("bidNos") or []) if x]
+        if nos:
+            how = "api"; hit = by_no.get(nos[-1]) or {"id": f"{nos[-1]}-000", "bidNo": nos[-1]}
+        elif by_spec.get(c["id"]):
+            how = "bfspec"; hit = max(by_spec[c["id"]], key=lambda r: r["id"])
+        else:
+            cand = [r for r in by_name.get((_norm(c.get("inst")), _norm(c.get("name"))), [])
+                    if _norm(c.get("name")) and str(r.get("firstSeen") or r.get("collectedOn") or "9") >= str(c.get("rgst") or "")[:10]]
+            if cand: how = "name"; hit = max(cand, key=lambda r: r["id"])
+        if hit:
+            bid_no = hit.get("bidNo") or str(hit["id"]).rsplit("-", 1)[0]; ordv = str(hit["id"]).rsplit("-", 1)[-1] if "-" in str(hit["id"]) else "000"
+            old = c.get("bid") or {}
+            c["bid"] = {"id": hit["id"], "no": bid_no, "ord": ordv, "name": hit.get("name") or old.get("name") or "",
+                        "closeDt": hit.get("closeDt") or old.get("closeDt") or "", "url": BID_URL.format(urllib.parse.quote(bid_no), urllib.parse.quote(ordv)),
+                        "how": how, "inPipeline": hit.get("bucket") in ("OPEN", "WATCH"), "foundOn": old.get("foundOn") or today.isoformat()}
+        if c.get("bid"): n += 1
+        else: c["bid"] = None
+    return n
+
+def relink():
+    """API 호출 없이 본공고 연결만 다시 계산 (python3 prespec.py --relink)"""
+    today = (dt.datetime.utcnow() + dt.timedelta(hours=9)).date()
+    out = json.load(open(f"{DATA}/prespec.json", encoding="utf-8"))
+    n = link_bids(out, today)
+    from inst_class import classify_inst
+    for c in out: c["instGroup"], c["instType"], c["sector"] = classify_inst(c.get("inst", ""))
+    json.dump(out, open(f"{DATA}/prespec.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0, separators=(",", ":"))
+    print(f"[사전규격] 본공고 연결 재계산 — {n}/{len(out)}건")
+
 def main():
+    if "--relink" in sys.argv: return relink()
     today = (dt.datetime.utcnow() + dt.timedelta(hours=9)).date()   # KST
     if "--probe" in sys.argv:
         b = (today - dt.timedelta(days=3)).strftime("%Y%m%d") + "0000"; e = today.strftime("%Y%m%d") + "2359"
@@ -132,11 +197,7 @@ def main():
     except Exception: cur = []
     if len(sys.argv) >= 3 and not sys.argv[1].startswith("--"): b, e = sys.argv[1], sys.argv[2]
     else:
-        back = 30
-        try:
-            last = dt.date.fromisoformat(max(c["fetchedOn"] for c in cur if c.get("fetchedOn")))
-            back = max(3, min(30, (today - last).days + 1))
-        except Exception: pass
+        back = 30      # 항상 30일 — 예전 사전규격에 본공고 번호(bidNtceNoList)가 나중에 붙는 것을 잡는다
         b = (today - dt.timedelta(days=back)).strftime("%Y%m%d"); e = today.strftime("%Y%m%d")
     print(f"[사전규격] {b} ~ {e}")
     items = fetch(b + "0000", e + "2359")
@@ -166,10 +227,8 @@ def main():
             "bucket": bucket, "reason": reason, "score": score, "keywords": hit, "position": pos,
             "fetchedOn": today.isoformat(),
         }
-        if bucket != "OPEN" or bid_nos:
-            # 재판정으로 빠진 건, 본공고가 나온 건(검토 대상 목록에 이미 있거나 끝난 건)은 제거
-            if bid_nos and no in by: linked += 1
-            by.pop(no, None); continue
+        if bucket != "OPEN":
+            by.pop(no, None); continue          # 재판정으로 빠진 건은 제거. 본공고가 나온 건은 남기고 연결 정보를 붙인다(v0.9)
         if no in by:
             by[no].update({k: v for k, v in rec.items() if k not in ("fetchedOn",)})
         else:
@@ -183,10 +242,13 @@ def main():
         c["url"] = DETAIL.format(urllib.parse.quote(c["id"]))
         d = str(c.get("dlvr") or "")
         if re.fullmatch(r"\d{1,4}", d): c["dlvrDays"] = int(d); c["dlvr"] = ""
-    out = [c for c in by.values() if not c.get("bidNos") and (c.get("rgst") or c.get("fetchedOn") or "")[:10] >= cutoff]
-    out.sort(key=lambda c: (bool(c.get("bidNos")), -(c.get("score") or 0), c.get("rgst") or ""), reverse=False)
+    out = [c for c in by.values() if (c.get("rgst") or c.get("fetchedOn") or "")[:10] >= cutoff]
+    linked = link_bids(out, today)
+    from inst_class import classify_inst
+    for c in out: c["instGroup"], c["instType"], c["sector"] = classify_inst(c.get("inst", ""))
+    out.sort(key=lambda c: (bool(c.get("bid")), -(c.get("score") or 0), c.get("rgst") or ""), reverse=False)
     json.dump(out, open(f"{DATA}/prespec.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0, separators=(",", ":"))
-    print(f"[사전규격] 조회 {seen_n}건 → 신규 {added} · 본공고 나와 제거 {linked} · 보관 {len(out)}건 (최근 {KEEP_DAYS}일)")
+    print(f"[사전규격] 조회 {seen_n}건 → 신규 {added} · 본공고 연결 {linked}건(확정 {sum(1 for c in out if (c.get("bid") or {}).get("how") != "name")} · 이름 추정 {sum(1 for c in out if (c.get("bid") or {}).get("how") == "name")}) · 보관 {len(out)}건 (최근 {KEEP_DAYS}일)")
 
 if __name__ == "__main__":
     main()

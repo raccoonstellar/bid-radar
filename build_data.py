@@ -9,6 +9,7 @@ out/screen_YYYYMMDD.json (오늘 수집분) → docs/data/{bids,runs,latest}.jso
 사용: python3 build_data.py            # out/ 에서 가장 최근 파일
       python3 build_data.py out/screen_20260916.json
 """
+import re
 import json, sys, glob, os, datetime as dt
 
 DATA = "docs/data"
@@ -28,6 +29,21 @@ def ymd(s):
     d = "".join(ch for ch in str(s or "") if ch.isdigit())[:8]
     try: return dt.date(int(d[:4]), int(d[4:6]), int(d[6:8]))
     except Exception: return None
+
+_SIG = [  # (유형, 본사업까지의 단계, 공고명 패턴) — 위에서부터 첫 매치
+    ("ISP·정보화전략", "본사업 발주 전 — 계획 수립 단계", re.compile(r"ISP|ISMP|정보화 ?전략|마스터 ?플랜|BPR|중장기 ?계획|기본 ?계획")),
+    ("감리",           "본사업 진행 중 — 수행사·후속 차수 확인", re.compile(r"감리")),
+    ("영향평가",       "본사업 진행 중 — 수행사·후속 차수 확인", re.compile(r"영향 ?평가")),
+    ("PMO·사업관리",   "본사업 진행 중 — 수행사·후속 차수 확인", re.compile(r"PMO|PMC|사업 ?관리|사전 ?협의")),
+    ("실증·시범",      "본사업 직전 — 확산 사업 예상", re.compile(r"실증|시범|PoC|파일럿")),
+    ("연구·조사",      "기획 단계 — 본사업 여부 미정", re.compile(r"연구|조사|분석|방안|타당성|전략|컨설팅")),
+]
+def sig_type(name, reason):
+    """사전영업(SIGNAL) 건의 선행 사업 유형과 본사업까지의 단계"""
+    for t, stage, pat in _SIG:
+        if pat.search(name): return t, stage
+    if reason.startswith("N5"): return "감리", "본사업 진행 중 — 수행사·후속 차수 확인"
+    return "연구·조사", "기획 단계 — 본사업 여부 미정"
 
 def main():
     src = sys.argv[1] if len(sys.argv) > 1 else (sorted(glob.glob("out/screen_*.json")) or [None])[-1]
@@ -87,6 +103,12 @@ def main():
         stale_seen  = seen  is not None and (today - seen).days  > KEEP_DAYS
         if stale_close and stale_seen: continue
         kept.append(b)
+    # 기관 분류(대분류·세부·산업)와 사전영업 신호 유형 — 화면 필터·분석용. 매번 전체 재계산(규칙 변경 반영)
+    from inst_class import classify_inst
+    for b in kept:
+        b["instGroup"], b["instType"], b["sector"] = classify_inst(b.get("inst", ""))
+        if b.get("bucket") == "SIGNAL": b["sigType"], b["sigStage"] = sig_type(b.get("name", ""), b.get("reason", ""))
+        else: b.pop("sigType", None); b.pop("sigStage", None)
     order = {"OPEN": 0, "SIGNAL": 1, "WATCH": 2}
     kept.sort(key=lambda b: (order.get(b.get("bucket"), 9), -(b.get("score") or 0), b.get("dday") if isinstance(b.get("dday"), int) else 999))
     save(f"{DATA}/bids.json", kept)

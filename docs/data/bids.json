@@ -47,7 +47,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-26",
-"lastSeen":"2026-11-28"
+"lastSeen":"2026-11-28",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01836048-000",
@@ -90,7 +93,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-19",
-"lastSeen":"2026-11-21"
+"lastSeen":"2026-11-21",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01859198-000",
@@ -135,7 +141,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"금융·보험"
 },
 {
 "id":"R26BK01839783-000",
@@ -184,7 +193,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-21",
-"lastSeen":"2026-11-23"
+"lastSeen":"2026-11-23",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"기타"
 },
 {
 "id":"R26BK01848574-000",
@@ -231,7 +243,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육"
 },
 {
 "id":"R26BK01862342-000",
@@ -279,7 +294,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01868486-000",
@@ -324,7 +342,10 @@
 "arslt":"",
 "infoBiz":"N",
 "firstSeen":"2026-12-02",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01843717-001",
@@ -361,7 +382,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01855842-000",
@@ -404,7 +428,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-26",
-"lastSeen":"2026-11-28"
+"lastSeen":"2026-11-28",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01841656-000",
@@ -452,7 +479,10 @@
 "arslt":"",
 "infoBiz":"",
 "firstSeen":"2026-11-20",
-"lastSeen":"2026-11-22"
+"lastSeen":"2026-11-22",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01849452-000",
@@ -497,7 +527,10 @@
 "arslt":"Y",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01864639-000",
@@ -538,7 +571,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01866360-000",
@@ -579,7 +615,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01845527-000",
@@ -620,7 +659,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-21",
-"lastSeen":"2026-11-23"
+"lastSeen":"2026-11-23",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01826851-001",
@@ -665,7 +707,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-13",
-"lastSeen":"2026-11-15"
+"lastSeen":"2026-11-15",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01868936-000",
@@ -706,7 +751,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-02",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"국방·치안·안전"
 },
 {
 "id":"R26BK01870161-000",
@@ -755,7 +803,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-02",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BK01864440-000",
@@ -802,7 +853,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육"
 },
 {
 "id":"R26BK01817766-000",
@@ -851,7 +905,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-12",
-"lastSeen":"2026-11-14"
+"lastSeen":"2026-11-14",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01737195-001",
@@ -888,7 +945,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-12",
-"lastSeen":"2026-11-14"
+"lastSeen":"2026-11-14",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"기타",
+"sigType":"PMO·사업관리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01822546-000",
@@ -929,7 +991,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-12",
-"lastSeen":"2026-11-14"
+"lastSeen":"2026-11-14",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"농림·해양수산",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01838070-000",
@@ -970,7 +1037,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-19",
-"lastSeen":"2026-11-21"
+"lastSeen":"2026-11-21",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"기타",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01848751-000",
@@ -1011,7 +1083,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"농림·해양수산",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01806973-000",
@@ -1053,7 +1130,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-04",
-"lastSeen":"2026-11-06"
+"lastSeen":"2026-11-06",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT",
+"sigType":"영향평가",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01813343-000",
@@ -1094,7 +1176,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-06",
-"lastSeen":"2026-11-08"
+"lastSeen":"2026-11-08",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT",
+"sigType":"영향평가",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01821324-000",
@@ -1135,7 +1222,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-11",
-"lastSeen":"2026-11-13"
+"lastSeen":"2026-11-13",
+"instGroup":"민간",
+"instType":"협회·조합",
+"sector":"농림·해양수산",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01866084-000",
@@ -1178,7 +1270,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01856914-000",
@@ -1215,7 +1312,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-26",
-"lastSeen":"2026-11-28"
+"lastSeen":"2026-11-28",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"산업·기업지원",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01847452-000",
@@ -1252,7 +1354,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01762068-001",
@@ -1297,7 +1404,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-28",
-"lastSeen":"2026-10-30"
+"lastSeen":"2026-10-30",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01790248-000",
@@ -1340,7 +1452,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-27",
-"lastSeen":"2026-10-29"
+"lastSeen":"2026-10-29",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"실증·시범",
+"sigStage":"본사업 직전 — 확산 사업 예상"
 },
 {
 "id":"R26BK01799451-001",
@@ -1377,7 +1494,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-03",
-"lastSeen":"2026-11-05"
+"lastSeen":"2026-11-05",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01812547-001",
@@ -1425,7 +1547,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-10",
-"lastSeen":"2026-11-12"
+"lastSeen":"2026-11-12",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01745687-001",
@@ -1474,7 +1601,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-10",
-"lastSeen":"2026-11-12"
+"lastSeen":"2026-11-12",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"기타",
+"sigType":"PMO·사업관리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01796628-000",
@@ -1519,7 +1651,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-29",
-"lastSeen":"2026-10-30"
+"lastSeen":"2026-10-30",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원",
+"sigType":"실증·시범",
+"sigStage":"본사업 직전 — 확산 사업 예상"
 },
 {
 "id":"R26BK01799692-000",
@@ -1562,7 +1699,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-30",
-"lastSeen":"2026-11-02"
+"lastSeen":"2026-11-02",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01799972-000",
@@ -1609,7 +1751,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-30",
-"lastSeen":"2026-11-02"
+"lastSeen":"2026-11-02",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원",
+"sigType":"실증·시범",
+"sigStage":"본사업 직전 — 확산 사업 예상"
 },
 {
 "id":"R26BK01788782-000",
@@ -1652,7 +1799,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-24",
-"lastSeen":"2026-10-26"
+"lastSeen":"2026-10-26",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)",
+"sigType":"PMO·사업관리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01789988-001",
@@ -1695,7 +1847,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-27",
-"lastSeen":"2026-10-29"
+"lastSeen":"2026-10-29",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"산업·기업지원",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01796890-000",
@@ -1738,7 +1895,12 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-10-30",
-"lastSeen":"2026-11-02"
+"lastSeen":"2026-11-02",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01800429-000",
@@ -1785,7 +1947,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-02",
-"lastSeen":"2026-11-02"
+"lastSeen":"2026-11-02",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01803946-000",
@@ -1832,7 +1999,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-03",
-"lastSeen":"2026-11-05"
+"lastSeen":"2026-11-05",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01804108-000",
@@ -1875,7 +2047,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-03",
-"lastSeen":"2026-11-05"
+"lastSeen":"2026-11-05",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01804764-000",
@@ -1924,7 +2101,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-03",
-"lastSeen":"2026-11-05"
+"lastSeen":"2026-11-05",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01804914-000",
@@ -1971,7 +2153,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-03",
-"lastSeen":"2026-11-05"
+"lastSeen":"2026-11-05",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01808969-000",
@@ -2016,7 +2203,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-06",
-"lastSeen":"2026-11-08"
+"lastSeen":"2026-11-08",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"교통·국토·건설",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01816525-000",
@@ -2063,7 +2255,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-10",
-"lastSeen":"2026-11-12"
+"lastSeen":"2026-11-12",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"산업·기업지원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01816580-000",
@@ -2108,7 +2305,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-10",
-"lastSeen":"2026-11-12"
+"lastSeen":"2026-11-12",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01817390-000",
@@ -2157,7 +2359,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-10",
-"lastSeen":"2026-11-12"
+"lastSeen":"2026-11-12",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01817452-000",
@@ -2202,7 +2409,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-10",
-"lastSeen":"2026-11-12"
+"lastSeen":"2026-11-12",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"산업·기업지원",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01817921-000",
@@ -2245,7 +2457,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-10",
-"lastSeen":"2026-11-12"
+"lastSeen":"2026-11-12",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01818209-000",
@@ -2300,7 +2517,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-10",
-"lastSeen":"2026-11-12"
+"lastSeen":"2026-11-12",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01819331-000",
@@ -2345,7 +2567,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-10",
-"lastSeen":"2026-11-12"
+"lastSeen":"2026-11-12",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"국방·치안·안전",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01827120-000",
@@ -2392,7 +2619,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-14",
-"lastSeen":"2026-11-16"
+"lastSeen":"2026-11-16",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01829329-000",
@@ -2437,7 +2669,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-17",
-"lastSeen":"2026-11-19"
+"lastSeen":"2026-11-19",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"의료·보건·복지",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01831755-000",
@@ -2482,7 +2719,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-17",
-"lastSeen":"2026-11-19"
+"lastSeen":"2026-11-19",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"에너지·환경",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01832101-000",
@@ -2535,7 +2777,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-17",
-"lastSeen":"2026-11-19"
+"lastSeen":"2026-11-19",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01832798-000",
@@ -2584,7 +2831,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-17",
-"lastSeen":"2026-11-19"
+"lastSeen":"2026-11-19",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01833178-000",
@@ -2631,7 +2883,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-17",
-"lastSeen":"2026-11-19"
+"lastSeen":"2026-11-19",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01833968-000",
@@ -2676,7 +2933,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-17",
-"lastSeen":"2026-11-19"
+"lastSeen":"2026-11-19",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"산업·기업지원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01834140-000",
@@ -2721,7 +2983,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-17",
-"lastSeen":"2026-11-19"
+"lastSeen":"2026-11-19",
+"instGroup":"민간",
+"instType":"협회·조합",
+"sector":"교통·국토·건설",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01841377-000",
@@ -2766,7 +3033,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-20",
-"lastSeen":"2026-11-22"
+"lastSeen":"2026-11-22",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01842259-000",
@@ -2809,7 +3081,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-20",
-"lastSeen":"2026-11-22"
+"lastSeen":"2026-11-22",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"농림·해양수산",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01844424-000",
@@ -2854,7 +3131,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-21",
-"lastSeen":"2026-11-23"
+"lastSeen":"2026-11-23",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01847703-000",
@@ -2907,7 +3189,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01848403-000",
@@ -2952,7 +3239,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"교통·국토·건설",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01848407-000",
@@ -3003,7 +3295,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01858677-000",
@@ -3048,7 +3345,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-27",
-"lastSeen":"2026-11-29"
+"lastSeen":"2026-11-29",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01857691-000",
@@ -3095,7 +3397,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-27",
-"lastSeen":"2026-11-29"
+"lastSeen":"2026-11-29",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"의료·보건·복지",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01861246-000",
@@ -3136,7 +3443,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-28",
-"lastSeen":"2026-11-30"
+"lastSeen":"2026-11-30",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01862360-000",
@@ -3185,7 +3497,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01784712-000",
@@ -3228,7 +3545,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-22",
-"lastSeen":"2026-10-24"
+"lastSeen":"2026-10-24",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01787984-000",
@@ -3277,7 +3599,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-24",
-"lastSeen":"2026-10-26"
+"lastSeen":"2026-10-26",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01805735-000",
@@ -3324,7 +3651,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-05",
-"lastSeen":"2026-11-07"
+"lastSeen":"2026-11-07",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01809404-000",
@@ -3369,7 +3701,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-05",
-"lastSeen":"2026-11-07"
+"lastSeen":"2026-11-07",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"의료·보건·복지",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01809534-000",
@@ -3420,7 +3757,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-05",
-"lastSeen":"2026-11-07"
+"lastSeen":"2026-11-07",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원",
+"sigType":"실증·시범",
+"sigStage":"본사업 직전 — 확산 사업 예상"
 },
 {
 "id":"R26BK01811014-000",
@@ -3465,7 +3807,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-05",
-"lastSeen":"2026-11-07"
+"lastSeen":"2026-11-07",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01812809-000",
@@ -3510,7 +3857,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-06",
-"lastSeen":"2026-11-08"
+"lastSeen":"2026-11-08",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01813749-000",
@@ -3569,7 +3921,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-06",
-"lastSeen":"2026-11-08"
+"lastSeen":"2026-11-08",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"에너지·환경",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01821163-000",
@@ -3616,7 +3973,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-12",
-"lastSeen":"2026-11-14"
+"lastSeen":"2026-11-14",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01823988-000",
@@ -3659,7 +4021,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-12",
-"lastSeen":"2026-11-14"
+"lastSeen":"2026-11-14",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01838974-000",
@@ -3704,7 +4071,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-19",
-"lastSeen":"2026-11-21"
+"lastSeen":"2026-11-21",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01855911-000",
@@ -3759,7 +4131,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-26",
-"lastSeen":"2026-11-28"
+"lastSeen":"2026-11-28",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01855713-000",
@@ -3806,7 +4183,12 @@
 "arslt":"Y",
 "infoBiz":"",
 "firstSeen":"2026-11-27",
-"lastSeen":"2026-11-29"
+"lastSeen":"2026-11-29",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01865372-000",
@@ -3851,7 +4233,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01865854-000",
@@ -3896,7 +4283,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01866170-000",
@@ -3941,7 +4333,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01862525-000",
@@ -3984,7 +4381,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"농림·해양수산",
+"sigType":"ISP·정보화전략",
+"sigStage":"본사업 발주 전 — 계획 수립 단계"
 },
 {
 "id":"R26BK01866712-000",
@@ -4025,7 +4427,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"국방·치안·안전",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01867266-000",
@@ -4080,7 +4487,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"교통·국토·건설",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01779452-000",
@@ -4125,7 +4537,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-21",
-"lastSeen":"2026-10-23"
+"lastSeen":"2026-10-23",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01772191-000",
@@ -4172,7 +4589,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-22",
-"lastSeen":"2026-10-24"
+"lastSeen":"2026-10-24",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01781683-000",
@@ -4219,7 +4641,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-22",
-"lastSeen":"2026-10-24"
+"lastSeen":"2026-10-24",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"교통·국토·건설",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01783814-000",
@@ -4266,7 +4693,12 @@
 "arslt":"N",
 "infoBiz":"N",
 "firstSeen":"2026-10-22",
-"lastSeen":"2026-10-24"
+"lastSeen":"2026-10-24",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"농림·해양수산",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01795212-000",
@@ -4309,7 +4741,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-29",
-"lastSeen":"2026-10-30"
+"lastSeen":"2026-10-30",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01795373-000",
@@ -4354,7 +4791,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-29",
-"lastSeen":"2026-10-30"
+"lastSeen":"2026-10-30",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교육",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01796307-000",
@@ -4409,7 +4851,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-29",
-"lastSeen":"2026-10-30"
+"lastSeen":"2026-10-30",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01795517-000",
@@ -4452,7 +4899,12 @@
 "arslt":"N",
 "infoBiz":"N",
 "firstSeen":"2026-10-30",
-"lastSeen":"2026-11-02"
+"lastSeen":"2026-11-02",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"교통·국토·건설",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01805811-000",
@@ -4495,7 +4947,12 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-05",
-"lastSeen":"2026-11-07"
+"lastSeen":"2026-11-07",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01815005-000",
@@ -4536,7 +4993,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-07",
-"lastSeen":"2026-11-09"
+"lastSeen":"2026-11-09",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"기타",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01822907-000",
@@ -4583,7 +5045,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-12",
-"lastSeen":"2026-11-14"
+"lastSeen":"2026-11-14",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"산업·기업지원",
+"sigType":"ISP·정보화전략",
+"sigStage":"본사업 발주 전 — 계획 수립 단계"
 },
 {
 "id":"R26BK01834774-000",
@@ -4630,7 +5097,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-18",
-"lastSeen":"2026-11-20"
+"lastSeen":"2026-11-20",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"농림·해양수산",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01836582-001",
@@ -4676,7 +5148,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-18",
-"lastSeen":"2026-11-20"
+"lastSeen":"2026-11-20",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01852739-000",
@@ -4729,7 +5206,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-27"
+"lastSeen":"2026-11-27",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01779254-000",
@@ -4781,7 +5263,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-20",
-"lastSeen":"2026-10-22"
+"lastSeen":"2026-10-22",
+"instGroup":"민간",
+"instType":"협회·조합",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01782035-000",
@@ -4826,7 +5313,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-21",
-"lastSeen":"2026-10-23"
+"lastSeen":"2026-10-23",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"농림·해양수산",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01792501-000",
@@ -4873,7 +5365,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-27",
-"lastSeen":"2026-10-30"
+"lastSeen":"2026-10-30",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01793097-000",
@@ -4918,7 +5415,12 @@
 "arslt":"N",
 "infoBiz":"N",
 "firstSeen":"2026-10-29",
-"lastSeen":"2026-10-30"
+"lastSeen":"2026-10-30",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01802545-000",
@@ -4965,7 +5467,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-03",
-"lastSeen":"2026-11-05"
+"lastSeen":"2026-11-05",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01807367-000",
@@ -5010,7 +5517,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-04",
-"lastSeen":"2026-11-06"
+"lastSeen":"2026-11-06",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"실증·시범",
+"sigStage":"본사업 직전 — 확산 사업 예상"
 },
 {
 "id":"R26BK01814902-000",
@@ -5053,7 +5565,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-07",
-"lastSeen":"2026-11-09"
+"lastSeen":"2026-11-09",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01816600-000",
@@ -5100,7 +5617,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-10",
-"lastSeen":"2026-11-12"
+"lastSeen":"2026-11-12",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01822606-000",
@@ -5147,7 +5669,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-12",
-"lastSeen":"2026-11-14"
+"lastSeen":"2026-11-14",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01849387-000",
@@ -5192,7 +5719,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01849816-000",
@@ -5236,7 +5768,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"금융·보험",
+"sigType":"영향평가",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01850957-000",
@@ -5279,7 +5816,12 @@
 "arslt":"N",
 "infoBiz":"N",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-27"
+"lastSeen":"2026-11-27",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"농림·해양수산",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01777752-000",
@@ -5322,7 +5864,12 @@
 "arslt":"N",
 "infoBiz":"N",
 "firstSeen":"2026-10-20",
-"lastSeen":"2026-10-22"
+"lastSeen":"2026-10-22",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"농림·해양수산",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01780120-000",
@@ -5365,7 +5912,12 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-10-22",
-"lastSeen":"2026-10-24"
+"lastSeen":"2026-10-24",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"농림·해양수산",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01819007-000",
@@ -5413,7 +5965,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-11",
-"lastSeen":"2026-11-13"
+"lastSeen":"2026-11-13",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01833276-000",
@@ -5458,7 +6015,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-17",
-"lastSeen":"2026-11-19"
+"lastSeen":"2026-11-19",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01847179-000",
@@ -5503,7 +6065,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"산업·기업지원",
+"sigType":"ISP·정보화전략",
+"sigStage":"본사업 발주 전 — 계획 수립 단계"
 },
 {
 "id":"R26BK01850857-000",
@@ -5548,7 +6115,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-27"
+"lastSeen":"2026-11-27",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01869356-000",
@@ -5591,7 +6163,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-02",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01868431-000",
@@ -5636,7 +6213,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-02",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01869663-000",
@@ -5683,7 +6265,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-02",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류",
+"sigType":"실증·시범",
+"sigStage":"본사업 직전 — 확산 사업 예상"
 },
 {
 "id":"R26BK01869973-000",
@@ -5730,7 +6317,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-02",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01870719-000",
@@ -5783,7 +6375,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-02",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01796039-000",
@@ -5828,7 +6425,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-29",
-"lastSeen":"2026-10-30"
+"lastSeen":"2026-10-30",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"산업·기업지원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01848903-000",
@@ -5870,7 +6472,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"행정·민원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01744018-000",
@@ -5914,7 +6521,12 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-10-16",
-"lastSeen":"2026-10-18"
+"lastSeen":"2026-10-18",
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01825281-000",
@@ -5957,7 +6569,12 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-13",
-"lastSeen":"2026-11-15"
+"lastSeen":"2026-11-15",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT",
+"sigType":"영향평가",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01785308-000",
@@ -6004,7 +6621,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-23",
-"lastSeen":"2026-10-25"
+"lastSeen":"2026-10-25",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01791700-000",
@@ -6051,7 +6673,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-27",
-"lastSeen":"2026-10-29"
+"lastSeen":"2026-10-29",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원",
+"sigType":"ISP·정보화전략",
+"sigStage":"본사업 발주 전 — 계획 수립 단계"
 },
 {
 "id":"R26BK01793637-000",
@@ -6094,7 +6721,12 @@
 "arslt":"N",
 "infoBiz":"N",
 "firstSeen":"2026-10-28",
-"lastSeen":"2026-10-30"
+"lastSeen":"2026-10-30",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01793018-000",
@@ -6137,7 +6769,12 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-10-28",
-"lastSeen":"2026-10-30"
+"lastSeen":"2026-10-30",
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01800626-000",
@@ -6180,7 +6817,12 @@
 "arslt":"N",
 "infoBiz":"N",
 "firstSeen":"2026-11-02",
-"lastSeen":"2026-11-02"
+"lastSeen":"2026-11-02",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"농림·해양수산",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01815091-000",
@@ -6223,7 +6865,12 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-07",
-"lastSeen":"2026-11-09"
+"lastSeen":"2026-11-09",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"ISP·정보화전략",
+"sigStage":"본사업 발주 전 — 계획 수립 단계"
 },
 {
 "id":"R26BK01854315-000",
@@ -6264,7 +6911,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-26",
-"lastSeen":"2026-11-28"
+"lastSeen":"2026-11-28",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"행정·민원",
+"sigType":"감리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01811385-000",
@@ -6310,7 +6962,12 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-06",
-"lastSeen":"2026-11-08"
+"lastSeen":"2026-11-08",
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육",
+"sigType":"ISP·정보화전략",
+"sigStage":"본사업 발주 전 — 계획 수립 단계"
 },
 {
 "id":"R26BK01841519-000",
@@ -6355,7 +7012,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-20",
-"lastSeen":"2026-11-22"
+"lastSeen":"2026-11-22",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01736987-001",
@@ -6402,7 +7064,12 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-10-17",
-"lastSeen":"2026-10-19"
+"lastSeen":"2026-10-19",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"행정·민원",
+"sigType":"ISP·정보화전략",
+"sigStage":"본사업 발주 전 — 계획 수립 단계"
 },
 {
 "id":"R26BK01799525-001",
@@ -6443,7 +7110,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-07",
-"lastSeen":"2026-11-09"
+"lastSeen":"2026-11-09",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"행정·민원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01814306-000",
@@ -6484,7 +7156,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-07",
-"lastSeen":"2026-11-09"
+"lastSeen":"2026-11-09",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"행정·민원",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01780065-001",
@@ -6522,7 +7199,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-23",
-"lastSeen":"2026-10-25"
+"lastSeen":"2026-10-25",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01738961-000",
@@ -6571,7 +7253,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-09-24",
-"lastSeen":"2026-09-26"
+"lastSeen":"2026-09-26",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"기타",
+"sigType":"PMO·사업관리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01786136-000",
@@ -6621,7 +7308,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-23",
-"lastSeen":"2026-10-25"
+"lastSeen":"2026-10-25",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01821717-000",
@@ -6666,7 +7358,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-11",
-"lastSeen":"2026-11-13"
+"lastSeen":"2026-11-13",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육",
+"sigType":"ISP·정보화전략",
+"sigStage":"본사업 발주 전 — 계획 수립 단계"
 },
 {
 "id":"R26BK01861985-000",
@@ -6712,7 +7409,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-28",
-"lastSeen":"2026-11-30"
+"lastSeen":"2026-11-30",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"sigType":"ISP·정보화전략",
+"sigStage":"본사업 발주 전 — 계획 수립 단계"
 },
 {
 "id":"R26BK01736492-000",
@@ -6757,7 +7459,12 @@
 "arslt":"Y",
 "infoBiz":"",
 "firstSeen":"2026-09-28",
-"lastSeen":"2026-10-01"
+"lastSeen":"2026-10-01",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"금융·보험",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01747442-000",
@@ -6804,7 +7511,12 @@
 "arslt":"Y",
 "infoBiz":"",
 "firstSeen":"2026-09-29",
-"lastSeen":"2026-10-02"
+"lastSeen":"2026-10-02",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"금융·보험",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01764812-000",
@@ -6853,7 +7565,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-13",
-"lastSeen":"2026-10-15"
+"lastSeen":"2026-10-15",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01790885-000",
@@ -6903,7 +7620,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-27",
-"lastSeen":"2026-10-29"
+"lastSeen":"2026-10-29",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01819046-001",
@@ -6940,7 +7662,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-10",
-"lastSeen":"2026-11-12"
+"lastSeen":"2026-11-12",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육",
+"sigType":"ISP·정보화전략",
+"sigStage":"본사업 발주 전 — 계획 수립 단계"
 },
 {
 "id":"R26BK01839903-000",
@@ -6983,7 +7710,12 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-27"
+"lastSeen":"2026-11-27",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"국방·치안·안전",
+"sigType":"ISP·정보화전략",
+"sigStage":"본사업 발주 전 — 계획 수립 단계"
 },
 {
 "id":"R26BK01818212-000",
@@ -7042,7 +7774,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-10",
-"lastSeen":"2026-11-12"
+"lastSeen":"2026-11-12",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"에너지·환경",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01845930-000",
@@ -7085,7 +7822,12 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"교육",
+"sigType":"ISP·정보화전략",
+"sigStage":"본사업 발주 전 — 계획 수립 단계"
 },
 {
 "id":"R26BK01856322-000",
@@ -7132,7 +7874,12 @@
 "arslt":"Y",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"금융·보험",
+"sigType":"연구·조사",
+"sigStage":"기획 단계 — 본사업 여부 미정"
 },
 {
 "id":"R26BK01744201-001",
@@ -7181,7 +7928,12 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-10-02",
-"lastSeen":"2026-10-04"
+"lastSeen":"2026-10-04",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"기타",
+"sigType":"PMO·사업관리",
+"sigStage":"본사업 진행 중 — 수행사·후속 차수 확인"
 },
 {
 "id":"R26BK01863762-000",
@@ -7222,7 +7974,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01864374-000",
@@ -7265,7 +8020,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"금융·보험"
 },
 {
 "id":"R26BK01865794-000",
@@ -7312,7 +8070,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01843927-000",
@@ -7353,7 +8114,10 @@
 "arslt":"N",
 "infoBiz":"N",
 "firstSeen":"2026-11-27",
-"lastSeen":"2026-11-29"
+"lastSeen":"2026-11-29",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01868649-000",
@@ -7394,7 +8158,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-02",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01870010-001",
@@ -7429,7 +8196,10 @@
 "arslt":"Y",
 "infoBiz":"",
 "firstSeen":"2026-12-02",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01870789-000",
@@ -7474,7 +8244,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-02",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01848654-001",
@@ -7509,7 +8282,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-26",
-"lastSeen":"2026-11-28"
+"lastSeen":"2026-11-28",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01856336-000",
@@ -7554,7 +8330,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-26",
-"lastSeen":"2026-11-28"
+"lastSeen":"2026-11-28",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01843021-000",
@@ -7595,7 +8374,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-20",
-"lastSeen":"2026-11-22"
+"lastSeen":"2026-11-22",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01838004-000",
@@ -7640,7 +8422,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"금융·보험"
 },
 {
 "id":"R26BK01854015-000",
@@ -7681,7 +8466,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-28",
-"lastSeen":"2026-11-30"
+"lastSeen":"2026-11-30",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교육"
 },
 {
 "id":"R26BK01865153-000",
@@ -7726,7 +8514,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"기타"
 },
 {
 "id":"R26BK01806449-001",
@@ -7765,7 +8556,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-21",
-"lastSeen":"2026-11-23"
+"lastSeen":"2026-11-23",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01844031-000",
@@ -7808,7 +8602,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-21",
-"lastSeen":"2026-11-23"
+"lastSeen":"2026-11-23",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01867746-000",
@@ -7849,7 +8646,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-12-02",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01839539-000",
@@ -7888,7 +8688,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-20",
-"lastSeen":"2026-11-22"
+"lastSeen":"2026-11-22",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01856057-001",
@@ -7923,7 +8726,10 @@
 "arslt":"Y",
 "infoBiz":"",
 "firstSeen":"2026-11-26",
-"lastSeen":"2026-11-28"
+"lastSeen":"2026-11-28",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"기타"
 },
 {
 "id":"R26BK01856489-000",
@@ -7966,7 +8772,10 @@
 "arslt":"Y",
 "infoBiz":"",
 "firstSeen":"2026-11-26",
-"lastSeen":"2026-11-28"
+"lastSeen":"2026-11-28",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"기타"
 },
 {
 "id":"R26BK01843726-000",
@@ -8005,7 +8814,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-23",
-"lastSeen":"2026-11-25"
+"lastSeen":"2026-11-25",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01821422-000",
@@ -8044,7 +8856,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-17",
-"lastSeen":"2026-11-19"
+"lastSeen":"2026-11-19",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원"
 },
 {
 "id":"R26BK01834259-000",
@@ -8085,7 +8900,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-18",
-"lastSeen":"2026-11-20"
+"lastSeen":"2026-11-20",
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"산업·기업지원"
 },
 {
 "id":"R26BK01847386-000",
@@ -8128,7 +8946,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-24",
-"lastSeen":"2026-11-26"
+"lastSeen":"2026-11-26",
+"instGroup":"미분류",
+"instType":"미분류",
+"sector":"미분류"
 },
 {
 "id":"R26BK01865603-000",
@@ -8169,7 +8990,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-12-01",
-"lastSeen":"2026-12-02"
+"lastSeen":"2026-12-02",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01825256-000",
@@ -8208,7 +9032,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-14",
-"lastSeen":"2026-11-16"
+"lastSeen":"2026-11-16",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"금융·보험"
 },
 {
 "id":"R26BK01857415-000",
@@ -8255,7 +9082,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-28",
-"lastSeen":"2026-11-30"
+"lastSeen":"2026-11-30",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01841000-000",
@@ -8296,7 +9126,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-27",
-"lastSeen":"2026-11-29"
+"lastSeen":"2026-11-29",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"기타"
 },
 {
 "id":"R26BK01809284-001",
@@ -8331,7 +9164,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-05",
-"lastSeen":"2026-11-07"
+"lastSeen":"2026-11-07",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01809340-000",
@@ -8374,7 +9210,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-05",
-"lastSeen":"2026-11-07"
+"lastSeen":"2026-11-07",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01822031-000",
@@ -8417,7 +9256,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-11",
-"lastSeen":"2026-11-13"
+"lastSeen":"2026-11-13",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"교통·국토·건설"
 },
 {
 "id":"R26BK01837221-000",
@@ -8460,7 +9302,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-18",
-"lastSeen":"2026-11-20"
+"lastSeen":"2026-11-20",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"금융·보험"
 },
 {
 "id":"R26BK01850549-000",
@@ -8511,7 +9356,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-25",
-"lastSeen":"2026-11-28"
+"lastSeen":"2026-11-28",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교육"
 },
 {
 "id":"R26BK01839998-000",
@@ -8568,7 +9416,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-26",
-"lastSeen":"2026-11-28"
+"lastSeen":"2026-11-28",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"기타"
 },
 {
 "id":"R26BK01805878-000",
@@ -8611,7 +9462,10 @@
 "arslt":"Y",
 "infoBiz":"",
 "firstSeen":"2026-11-04",
-"lastSeen":"2026-11-06"
+"lastSeen":"2026-11-06",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BK01809412-000",
@@ -8654,7 +9508,10 @@
 "arslt":"N",
 "infoBiz":"Y",
 "firstSeen":"2026-11-19",
-"lastSeen":"2026-11-21"
+"lastSeen":"2026-11-21",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01802793-000",
@@ -8699,7 +9556,10 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-03",
-"lastSeen":"2026-11-05"
+"lastSeen":"2026-11-05",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
 },
 {
 "id":"R26BK01810234-000",
@@ -8740,6 +9600,9 @@
 "arslt":"N",
 "infoBiz":"",
 "firstSeen":"2026-11-05",
-"lastSeen":"2026-11-07"
+"lastSeen":"2026-11-07",
+"instGroup":"민간",
+"instType":"협회·조합",
+"sector":"의료·보건·복지"
 }
 ]
