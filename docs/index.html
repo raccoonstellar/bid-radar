@@ -397,6 +397,50 @@ td .bar em{font-style:normal;white-space:nowrap}
 .cpage button:disabled{opacity:.4;cursor:default}
 .cpage .pn[aria-current="page"],.cpage button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--on-ink)}
 .cpage em{font-style:normal;padding:0 2px} .cpage .cur{margin:0 4px}
+
+/* 사전규격·사전영업 개선 */
+:root{--t0:#3b4fd8;--t1:#0f8a7a;--t2:#c2500f;--t3:#8b3fd6;--t4:#a37a00;--t5:#c2337f;--t6:#5f6b7a}
+@media (prefers-color-scheme: dark){:root{--t0:#7b8cf5;--t1:#2fb09d;--t2:#dd7a42;--t3:#a87ae8;--t4:#bf9628;--t5:#e06aa6;--t6:#a3adba}}
+[data-t="0"]{--tc:var(--t0)}[data-t="1"]{--tc:var(--t1)}[data-t="2"]{--tc:var(--t2)}[data-t="3"]{--tc:var(--t3)}[data-t="4"]{--tc:var(--t4)}[data-t="5"]{--tc:var(--t5)}[data-t="6"]{--tc:var(--t6)}
+.ctl select{border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:7px 12px}
+.ctl .lbl{color:var(--muted);font-size:12.5px;font-weight:700}
+.hsum{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:-2px 0 10px}
+.hsum span{background:var(--tile);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600;color:var(--muted)}
+.hsum span b{color:var(--text);margin-left:4px}
+.rows.pre .row{grid-template-columns:88px minmax(0,1fr) auto}
+.rows.pre .dday span{white-space:nowrap}
+.bidlink{display:inline-flex;align-items:center;gap:4px;padding:1px 11px;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:700;font-size:12.5px;line-height:22px;white-space:nowrap}
+.bidlink:hover{text-decoration:none;filter:brightness(1.1)}
+.bidlink.past{background:var(--tile2);color:var(--muted)}
+.bidlink .est{font-size:10.5px;font-weight:700;border-radius:6px;padding:0 5px;margin-left:3px;line-height:16px;background:rgba(127,127,127,.28)}
+a.g.pipe{background:var(--ok-bg);color:var(--ok-tx)} a.g.pipe:hover{text-decoration:none;filter:brightness(.97)}
+.bidinfo{background:var(--tile);border-radius:12px;padding:8px 12px;margin:0 0 10px!important}
+.bidinfo b{margin-right:6px}
+.row.flash{outline:3px solid var(--accent);outline-offset:2px}
+.csum.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:820px){.csum.c4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.snote{font-size:13.5px;margin:0 0 10px;word-break:keep-all}
+.tlegend{display:flex;flex-wrap:wrap;gap:2px 4px;margin:0 0 8px}
+.tl{white-space:nowrap;font-size:12px;color:var(--muted);margin-right:8px}
+.tl::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--tc);margin-right:4px}
+.tl b{color:var(--text);margin-left:2px}
+.tbar{display:flex;height:8px;gap:2px;min-width:150px;margin:3px 0 5px}
+.tbar i{display:block;background:var(--tc);border-radius:2px;min-width:3px}
+#sSecTbl td{vertical-align:middle}
+#sSecTbl td.sn{font-weight:700;white-space:nowrap}
+.pl{white-space:nowrap;margin-right:10px;color:var(--muted);font-size:12.5px} .pl b{color:var(--text);margin-left:3px} .pl.z{opacity:.45}
+tr.pick{cursor:pointer} tr.pick:hover>td{background:var(--hover)} tr.pick[aria-pressed="true"]>td{background:var(--accent-soft)}
+#sFil .lb2{margin-left:14px;flex:0 0 auto}
+#sfGrp{grid-template-columns:repeat(auto-fit,minmax(96px,1fr))}
+.rows .row.sg{grid-template-columns:88px minmax(0,1fr)}
+.sty{border-radius:13px;padding:8px 5px 9px;text-align:center;background:var(--tile);color:var(--text);border-top:4px solid var(--tc);font-weight:800;font-size:12.5px;line-height:1.3;word-break:keep-all}
+.sty small{display:block;font-weight:500;font-size:11px;color:var(--muted)}
+.g.stage{white-space:normal;border-radius:10px}
+.lk{border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:0 10px;font-size:12px;line-height:20px;font-weight:700;color:var(--text);cursor:pointer;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.lk:hover{border-color:var(--accent);color:var(--accent)}
+.lk.on{background:var(--accent-soft);border-color:var(--accent-soft);color:var(--accent)}
+.xbody .tl2{color:var(--muted)}
+@media (max-width:600px){.rows.pre .row{grid-template-columns:74px minmax(0,1fr)}.rows .row.sg{grid-template-columns:70px minmax(0,1fr)}.sty{font-size:11.5px}.rows.pre .dday span{font-size:10px}.bidlink{white-space:normal;line-height:18px;padding:3px 11px;border-radius:14px}.lk{white-space:normal;text-align:left;border-radius:12px}}
 </style></head><body>
 <header class="top">
   <div class="navin">
@@ -445,16 +489,48 @@ td .bar em{font-style:normal;white-space:nowrap}
   </section>
 
   <section id="sec-pre" hidden>
-    <div class="hero"><div class="eb">사전규격</div><h2>본공고 전에 먼저 찾아갈 사업 <span id="nPre"></span></h2><p>본공고 2~4주 전에 공개되는 과업·예산 초안 중 우리 영역에 맞는 것. 점수 높은 순 → 의견 마감 임박 순.</p></div>
-    <details class="help"><summary>안내</summary><ul><li><b>사전영업 대상</b> — 본공고 2~4주 전에 공개되는 과업·예산 초안 중 우리 영역에 맞는 것만 골랐다.</li><li>담당자에게 먼저 연락해 요구사항을 파악하고, 의견 마감 전이면 규격 의견(불리한 조건 완화)을 낸다.</li><li>카드의 목적·주요 과업·요구사항·우리 접점은 첨부된 제안요청서에서 자동으로 뽑은 것이다.</li><li>점수 높은 순 → 의견 마감 임박 순. 본공고가 나오면 목록에서 빠진다.</li></ul></details>
+    <div class="hero"><div class="eb">사전규격</div><h2>본공고 전에 먼저 찾아갈 사업 <span id="nPre"></span></h2><div class="hsum" id="preSum"></div><p>본공고 2~4주 전에 공개되는 과업·예산 초안 중 우리 영역에 맞는 것. 본공고가 등록되면 카드에 바로가기가 붙는다.</p></div>
+    <details class="help"><summary>안내</summary><ul><li><b>사전영업 대상</b> — 본공고 2~4주 전에 공개되는 과업·예산 초안 중 우리 영역에 맞는 것만 골랐다.</li><li>담당자에게 먼저 연락해 요구사항을 파악하고, 의견 마감 전이면 규격 의견(불리한 조건 완화)을 낸다.</li><li>카드의 목적·주요 과업·요구사항·우리 접점은 첨부된 제안요청서에서 자동으로 뽑은 것이다.</li><li>본공고가 나와도 목록에 남는다. <b>본공고 등록</b> 알약을 누르면 나라장터 본공고로 이동한다. "추정"은 사전규격 API에 공고번호가 없어 기관·사업명으로 찾은 결과다.</li><li>왼쪽 배지는 규격 의견 마감까지 남은 날. 끝난 건은 마감된 날짜를 보여준다.</li></ul></details>
+    <div class="ctl">
+      <div class="seg" id="pfSt" role="group" aria-label="본공고 상태"><button type="button" data-v="" aria-pressed="true">전체<span></span></button><button type="button" data-v="none" aria-pressed="false">본공고 미등록<span></span></button><button type="button" data-v="bid" aria-pressed="false">본공고 등록<span></span></button></div>
+      <label><input type="checkbox" id="pfLive"> 의견 진행 중만</label>
+      <select id="pfSort" aria-label="사전규격 정렬"><option value="score">점수순</option><option value="close">의견 마감 임박순</option><option value="new">최근 공개순</option></select>
+    </div>
     <div class="ctl"><div class="grow"><input type="search" id="qPre" placeholder="사업명·기관 검색" aria-label="사전규격 검색"></div></div>
+    <div class="ctl"><span class="lbl">산업</span><div class="seg" id="pfSec" role="group" aria-label="산업"></div></div>
     <div class="rows pre" id="preRows"></div>
   </section>
 
   <section id="sec-signal" hidden>
-    <div class="hero"><div class="eb">사전영업</div><h2>본사업 발주가 예상되는 기관 <span id="nSig"></span></h2><p>지금 입찰할 건 아니지만, 감리·영향평가·ISP·연구용역이 뜬 기관은 곧 본사업을 낸다. 미리 찾아갈 곳.</p></div>
-    <div class="ctl"><div class="grow"><input type="search" id="qSig" placeholder="사업명·기관·사유 검색" aria-label="사전영업 검색"></div></div>
-    <div class="sig" id="sigRows"></div>
+    <div class="hero"><div class="eb">사전영업</div><h2>본사업 발주가 예상되는 기관 <span id="nSig"></span></h2><p>지금 입찰할 건 아니지만, 감리·영향평가·ISP·연구용역이 뜬 기관은 곧 본사업을 낸다. 산업·유형·기관으로 나눠 미리 찾아갈 곳을 고른다.</p></div>
+    <details class="help"><summary>안내</summary><ul>
+      <li><b>ISP·정보화전략</b> — 정보화전략계획·BPR·마스터플랜. 보통 다음 해 본사업(구축) 발주로 이어진다. 가장 이른 단계.</li>
+      <li><b>연구·조사</b> — 정책연구·타당성·기초조사. 본사업 여부가 아직 정해지지 않은 탐색 단계.</li>
+      <li><b>실증·시범</b> — PoC·시범사업. 결과가 좋으면 확산·본사업으로 이어진다.</li>
+      <li><b>영향평가</b> — 개인정보 영향평가 등. 구축 사업이 이미 설계·발주 단계라는 신호.</li>
+      <li><b>감리</b> — 본사업이 이미 발주됐거나 진행 중. 수행사와 후속 차수·유지관리를 확인한다.</li>
+      <li><b>PMO·사업관리</b> — 대형 본사업이 진행 중. 수행사·후속 차수를 확인한다.</li>
+      <li>카드의 단계 문구는 유형에 따른 일반적인 해석이다. 실제 일정은 기관에 확인한다.</li>
+      <li>"이 기관 검토 중·사전규격·낙찰·다른 선행 사업" 칩은 <b>수요기관명이 같은</b> 다른 기록이다(공백만 무시하고 비교). 누르면 목록이 펼쳐진다.</li>
+      <li>기관 분류·산업은 수요기관명 규칙 기반이라 미분류가 있을 수 있다.</li></ul></details>
+    <div class="csum c4" id="sSum"></div>
+    <section class="sec"><div class="sech"><h3>산업별 분석</h3><span>행을 누르면 그 산업만 본다 (여러 개 선택 가능)</span></div>
+      <p class="snote" id="sNote"></p>
+      <div class="tlegend" id="sLegend"></div>
+      <div class="tw"><table id="sSecTbl"><thead><tr><th>산업</th><th class="r">선행 사업</th><th class="r">기관</th><th class="r">금액 합계</th><th>유형 분포</th><th>같은 산업의 우리 파이프라인</th></tr></thead><tbody id="sSecRows"></tbody></table></div>
+    </section>
+    <section class="sec"><div class="sech"><h3>선행 사업 목록</h3><span id="sCount"></span></div>
+      <div class="cfil" id="sFil">
+        <div class="frow"><span class="lb">유형</span><span id="sfTyp"></span></div>
+        <div class="frow atop"><span class="lb">기관</span><div class="cdist" id="sfGrp"></div></div>
+        <div class="frow" id="sfITypRow" hidden><span class="lb">세부</span><span id="sfITyp"></span></div>
+        <div class="frow"><span class="lb">산업</span><span id="sfSec"></span></div>
+        <div class="frow"><span class="lb">금액</span><span id="sfAmt"></span><span class="lb lb2">마감</span><span id="sfClose"></span></div>
+        <div class="frow"><span class="lb">수집</span><span id="sfSeen"></span><span id="sfLink"></span></div>
+        <div class="frow"><input id="qSig" type="search" placeholder="사업명·기관·사유 검색" aria-label="사전영업 검색"><select id="sfSort" aria-label="사전영업 정렬"><option value="new">최근순</option><option value="amt">금액순</option><option value="close">마감순</option></select><span id="sfView"></span><button class="rst" id="sfReset" type="button">필터 초기화</button><button class="xls" id="sfCsv" type="button" title="지금 필터된 결과 전체를 CSV 파일로 받습니다">엑셀(CSV) 다운로드</button></div>
+      </div>
+      <div class="rows" id="sigRows"></div>
+    </section>
   </section>
 
   <section id="sec-watch" hidden>
@@ -641,22 +717,62 @@ function fileLinks(files){
   return (files || []).filter(f => f.url).map(f => `<a class="file" href="${esc(f.url)}" download="${esc(f.name || "")}" rel="noopener" title="${esc(f.name || "")} 다운로드"><span class="ext" data-k="${esc(fext(f))}">${esc(fext(f).toUpperCase())}</span><span class="fn">${f.doc && f.doc !== "공고" ? `<b class="doc-k">${esc(f.doc)}</b> ` : ""}${esc(f.name || "첨부파일")}</span>${f.error ? `<span class="bad">자동 읽기 실패</span>` : ""}<span class="sz mono">${fsize(f.bytes)}</span><span class="dl">↓</span></a>`).join("");
 }
 
-function preList(){
+/* ── 사전규격: 본공고 연결·필터·정렬 ── */
+const PF = {st: "", live: false, sort: "score", sec: new Set()};
+const today0 = () => { const d = new Date(); d.setHours(0,0,0,0); return d; };
+const dLeft = s => { const d = parseDt(s); return d ? Math.round((d - today0())/86400000) : null; };
+const mdOf = s => { const d = String(s || "").replace(/\D/g, ""); return d.length >= 8 ? d.slice(4,6) + "." + d.slice(6,8) : ""; };
+const pSec = p => p.sector || "미분류";
+function preFiltered(skip){
   const q = QP.trim().toLowerCase();
+  return (PRE || []).filter(p => {
+    if(!has(q, p.name, p.inst, p.order)) return false;
+    if(PF.live){ const d = dLeft(p.opnClse); if(d === null || d < 0) return false; }
+    if(skip !== "sec" && PF.sec.size && !PF.sec.has(pSec(p))) return false;
+    if(skip !== "st" && PF.st && (PF.st === "bid") !== !!p.bid) return false;
+    return true;
+  });
+}
+const PRE_SORT = {
   // 사전영업 우선순위: 점수 높은 순 → 의견 마감 임박 순
-  return (PRE || []).filter(p => !(p.bidNos||[]).length).sort((a,b) => (b.score||0)-(a.score||0) || String(a.opnClse||"9").localeCompare(String(b.opnClse||"9")))
-    .filter(p => has(q, p.name, p.inst, p.order));
+  score: (a,b) => (b.score||0)-(a.score||0) || String(a.opnClse||"9").localeCompare(String(b.opnClse||"9")),
+  // 진행 중(임박순) → 종료(최근 마감순) → 마감일 미상
+  close: (a,b) => { const da = dLeft(a.opnClse), db_ = dLeft(b.opnClse), ka = da === null ? 2 : da < 0 ? 1 : 0, kb = db_ === null ? 2 : db_ < 0 ? 1 : 0;
+    return ka - kb || (ka === 0 ? da - db_ : ka === 1 ? db_ - da : 0) || (b.score||0)-(a.score||0); },
+  new: (a,b) => String(b.rgst||"").localeCompare(String(a.rgst||"")) || (b.score||0)-(a.score||0),
+};
+const preList = () => preFiltered().sort(PRE_SORT[PF.sort] || PRE_SORT.score);
+const EST_TITLE = "사전규격 API에 공고번호가 없어 기관·사업명으로 찾은 결과";
+const bidUrl = b => b.url && /^https?:\/\//.test(b.url) ? b.url : g2bUrl({id: b.id || "", bidNo: b.no});
+// 접힌 카드 맨 앞: 본공고가 떴는지, 떴으면 바로가기
+function bidChip(p){
+  const b = p.bid;
+  if(!b) return `<span class="g none">본공고 미등록</span>`;
+  const d = dLeft(b.closeDt), md = mdOf(b.closeDt), est = b.how === "name";
+  const label = d === null ? "본공고 등록" : d >= 0 ? `본공고 등록 · 투찰 마감 ${md} (D-${d})` : `본공고 마감됨 ${md}`;
+  const url = bidUrl(b);
+  const inner = `${esc(label)}${url ? " ↗" : ""}${est ? `<span class="est">추정</span>` : ""}`;
+  return (url ? `<a class="bidlink${d !== null && d < 0 ? " past" : ""}" href="${esc(url)}" target="_blank" rel="noopener"${est ? ` title="${EST_TITLE}"` : ""}>${inner}</a>`
+              : `<span class="bidlink${d !== null && d < 0 ? " past" : ""}"${est ? ` title="${EST_TITLE}"` : ""}>${inner}</span>`) +
+    (b.inPipeline ? `<a class="g pipe" href="#review" data-goto="${esc(b.id || "")}" title="검토 탭의 해당 공고로 이동">검토 목록에 있음</a>` : "");
 }
 function renderPre(){
   const el = document.getElementById("preRows");
   if(PRE === null){ el.innerHTML = `<div class="empty">첫 수집 전 — 다음 아침 자동 수집부터 채워집니다.</div>`; return; }
-  const live = PRE.filter(p => !(p.bidNos||[]).length).length;
-  document.getElementById("nPre").textContent = live ? live + "건" : "";
+  const nBid = PRE.filter(p => p.bid).length, live = PRE.length - nBid;
+  document.getElementById("nPre").textContent = PRE.length ? PRE.length + "건" : "";
+  document.getElementById("preSum").innerHTML = PRE.length ? `<span>미등록<b>${live}</b></span><span>본공고 등록<b>${nBid}</b></span>` : "";
   const fp = document.getElementById("fnPre"); if(fp) fp.textContent = live || "";
+  // 칩 건수: 자기 축을 뺀 나머지 조건 기준
+  const stBase = preFiltered("st"), stN = {"": stBase.length, none: stBase.filter(p => !p.bid).length, bid: stBase.filter(p => p.bid).length};
+  document.querySelectorAll("#pfSt button").forEach(b => { b.querySelector("span").textContent = stN[b.dataset.v]; b.setAttribute("aria-pressed", String(b.dataset.v === PF.st)); });
+  const sc = {}; preFiltered("sec").forEach(p => { sc[pSec(p)] = (sc[pSec(p)] || 0) + 1; });
+  document.getElementById("pfSec").innerHTML = `<button type="button" data-sec="" aria-pressed="${!PF.sec.size}">전체</button>` +
+    ISECTORS.filter(x => sc[x] || PF.sec.has(x)).map(x => `<button type="button" data-sec="${esc(x)}" aria-pressed="${PF.sec.has(x)}">${esc(x)}<span>${sc[x] || 0}</span></button>`).join("");
   const list = preList();
   el.dataset.total = list.length;
-  if(!list.length){ el.innerHTML = `<div class="empty">${QP.trim() ? "검색 결과가 없습니다." : "필터를 통과한 사전규격이 없습니다."}</div>`; return; }
-  const today = new Date(); today.setHours(0,0,0,0);
+  if(!list.length){ el.innerHTML = `<div class="empty">${QP.trim() || PF.st || PF.live || PF.sec.size ? "조건에 맞는 사전규격이 없습니다." : "필터를 통과한 사전규격이 없습니다."}</div>`; return; }
+  const today = today0();
   const vis = list.slice(0, SHOW.pre);
   el.innerHTML = vis.map(p => {
     const oc = parseDt(p.opnClse), od = oc ? Math.round((oc - today)/86400000) : null;
@@ -679,13 +795,15 @@ function renderPre(){
                   B.closedInfo && `<span class="g">현행 시스템 비공개 — 방문 열람</span>`,
                   p.sw === "Y" && `<span class="g ok">SW사업</span>`].filter(Boolean).join("");
     const u = od === null || od < 0 ? "none" : od <= 2 ? "late" : od <= 5 ? "hot" : "ok";
+    const omd = mdOf(p.opnClse), ofull = String(p.opnClse || "").slice(0, 10), b = p.bid;
     return `<article class="row" data-id="${esc(p.id)}">
-      <div class="dday" data-urg="${u}"><b>${od === null ? "—" : od >= 0 ? "D-" + od : "종료"}</b><span>의견 마감</span></div>
+      <div class="dday" data-urg="${u}"><b>${od === null ? "—" : od >= 0 ? "D-" + od : "종료"}</b><span>${od === null ? "마감일 미상" : od >= 0 ? `의견 ${omd}까지` : `${omd} 마감`}</span></div>
       <div class="body">
         <p class="name"><a class="lnk" href="${esc(url)}" target="_blank" rel="noopener">${esc(p.name)}</a></p>
-        <div class="meta"><span class="inst">${esc(p.inst) || "기관 미표기"}</span><span>${won(p.amount)}</span><span>공개 ${esc((p.rgst||"").slice(0,10))}</span>${p.order && p.order !== p.inst ? `<span>발주 ${esc(p.order)}</span>` : ""}</div>
-        <div class="keys">${warn}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
+        <div class="meta"><span class="inst">${esc(p.inst) || "기관 미표기"}</span><span>${won(p.amount)}</span><span>공개 ${esc((p.rgst||"").slice(0,10))}</span><span>${od === null ? "의견 마감일 미상" : `의견 마감 ${esc(ofull)}${od < 0 ? " (종료)" : ""}`}</span>${p.order && p.order !== p.inst ? `<span>발주 ${esc(p.order)}</span>` : ""}</div>
+        <div class="keys">${bidChip(p)}${warn}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
         <div class="xbody" hidden>
+          ${b ? `<p class="bidinfo"><b>본공고</b>${bidUrl(b) ? `<a class="lnk" href="${esc(bidUrl(b))}" target="_blank" rel="noopener">${esc(b.name || p.name)}</a>` : esc(b.name || p.name)} · 공고번호 ${esc(b.no || "")}${b.ord ? "-" + esc(b.ord) : ""} · 투찰 마감 ${esc(String(b.closeDt || "미상").slice(0,16))}${b.how === "name" ? ` · <span title="${EST_TITLE}">추정(기관·사업명 일치)</span>` : ""}${b.foundOn ? ` · ${esc(b.foundOn)} 확인` : ""}</p>` : `<p class="cos">본공고 미등록 — 아직 나라장터에 본공고가 올라오지 않았습니다.</p>`}
           ${kv.length ? `<dl class="kv">${kv.map(([k,v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""}
           ${(B.purpose||[]).length ? `<div class="blk"><h4>사업 목적</h4><ul>${list_(B.purpose, 2)}</ul></div>` : ""}
           ${(B.scope||[]).length ? `<div class="blk"><h4>주요 과업</h4><ul>${list_(B.scope, 5)}</ul></div>` : ""}
@@ -699,14 +817,185 @@ function renderPre(){
     </article>`;
   }).join("") + moreBtn("pre", vis.length, list.length);
 }
+/* ── 사전영업: 산업별 분석·필터·기관 연결 ── */
+const SIG_TYPES = ["ISP·정보화전략","감리","영향평가","PMO·사업관리","실증·시범","연구·조사"];
+const SIG_SHORT = ["ISP","감리","영향평가","PMO","실증","연구","기타"];
+const SAMT = [["0-1","1억 미만"],["1-3","1~3억"],["3-10","3~10억"],["10-","10억+"]];
+const SF = {typ: new Set(), grp: new Set(), ityp: new Set(), sec: new Set(), amt: new Set(), close: "", seen: "", link: false, sort: "new", view: "list"};
+const ikey = s => String(s || "").replace(/\s+/g, "");
+const sTyp = r => r.sigType || "미분류";
+const tIdx = t => { const i = SIG_TYPES.indexOf(t); return i < 0 ? 6 : i; };
+let SIGX = null;
+// 같은 수요기관(공백 무시)의 검토·사전규격·낙찰·선행 사업 + 산업별 파이프라인 건수
+function sigIndex(){
+  if(SIGX) return SIGX;
+  const add = (m, k, v) => { if(!k) return; if(!m.has(k)) m.set(k, []); m.get(k).push(v); };
+  const X = {open: new Map(), pre: new Map(), comp: new Map(), sig: new Map(), pipe: {}};
+  const pp = s => (X.pipe[s] ||= {open: 0, watch: 0, pre: 0, comp: 0});
+  ROWS.forEach(r => {
+    if(r.bucket === "OPEN"){ add(X.open, ikey(r.inst), r); pp(cSec(r)).open++; }
+    else if(r.bucket === "WATCH") pp(cSec(r)).watch++;
+    else if(r.bucket === "SIGNAL") add(X.sig, ikey(r.inst), r);
+  });
+  (PRE || []).forEach(p => { add(X.pre, ikey(p.inst), p); pp(pSec(p)).pre++; });
+  COMPS.forEach(c => { add(X.comp, ikey(c.inst), c); pp(cSec(c)).comp++; });
+  return SIGX = X;
+}
+function instLinks(inst, own){
+  const X = sigIndex(), k = ikey(inst);
+  const o = k ? {open: X.open.get(k) || [], pre: X.pre.get(k) || [], comp: X.comp.get(k) || [], sig: (X.sig.get(k) || []).filter(x => !own.has(x))} : {open: [], pre: [], comp: [], sig: []};
+  o.any = !!(o.open.length || o.pre.length || o.comp.length || o.sig.length);
+  o.lead = !!(o.open.length || o.pre.length || o.comp.length);
+  return o;
+}
+const sigLinks = r => instLinks(r.inst, new Set([r]));
+function sigFiltered(skip){
+  const q = QS.trim().toLowerCase(), cut = SF.seen ? new Date(today0() - (+SF.seen) * 864e5) : null;
+  return ROWS.filter(r => {
+    if(r.bucket !== "SIGNAL") return false;
+    if(!has(q, r.name, r.inst, r.reason, r.sigType, r.sigStage)) return false;
+    if(skip !== "typ" && SF.typ.size && !SF.typ.has(sTyp(r))) return false;
+    if(skip !== "grp" && SF.grp.size){ const g = cGrp(r); if(!SF.grp.has(g)) return false;
+      const ts = (IGROUPS.find(x => x[0] === g) || [0, []])[1].filter(x => SF.ityp.has(x)); if(ts.length && !ts.includes(cTyp(r))) return false; }
+    if(skip !== "sec" && SF.sec.size && !SF.sec.has(cSec(r))) return false;
+    if(skip !== "amt" && SF.amt.size){ const e = (r.amount || 0) / 1e8; if(![...SF.amt].some(s => rng(e, s))) return false; }
+    if(skip !== "close" && SF.close){ const d = dLeft(r.closeDt), live = d === null || d >= 0; if((SF.close === "live") !== live) return false; }
+    if(skip !== "seen" && cut){ const f = parseDt(r.firstSeen); if(!f || f < cut) return false; }
+    if(skip !== "link" && SF.link && !sigLinks(r).any) return false;
+    return true;
+  });
+}
+const SIG_SORT = {
+  new: (a,b) => String(b.firstSeen||"").localeCompare(String(a.firstSeen||"")) || (b.amount||0)-(a.amount||0),
+  amt: (a,b) => (b.amount||0)-(a.amount||0) || String(b.firstSeen||"").localeCompare(String(a.firstSeen||"")),
+  // 진행 중(임박순) → 마감 지남(최근순)
+  close: (a,b) => { const da = dLeft(a.closeDt), db_ = dLeft(b.closeDt), ka = da === null ? 2 : da < 0 ? 1 : 0, kb = db_ === null ? 2 : db_ < 0 ? 1 : 0;
+    return ka - kb || (ka === 0 ? da - db_ : ka === 1 ? db_ - da : 0); },
+};
+const sigSorted = () => sigFiltered().sort(SIG_SORT[SF.sort] || SIG_SORT.new);
+const typeCount = rows => { const n = {}; rows.forEach(r => { n[sTyp(r)] = (n[sTyp(r)] || 0) + 1; }); return n; };
+const typeMix = n => { const ks = Object.keys(n).sort((a,b) => tIdx(a) - tIdx(b)), tot = ks.reduce((s,k) => s + n[k], 0) || 1;
+  return `<div class="tbar" aria-hidden="true">${ks.map(k => `<i data-t="${tIdx(k)}" style="flex:${n[k]} 1 0" title="${esc(k)} ${n[k]}건"></i>`).join("")}</div>` +
+    ks.map(k => `<span class="tl" data-t="${tIdx(k)}" title="${esc(k)}">${esc(SIG_SHORT[tIdx(k)] === "기타" ? k : SIG_SHORT[tIdx(k)])}<b>${n[k]}</b></span>`).join(""); };
+function linkChips(L){
+  const v = (L.comp.find(c => !cFailed(c) && (c.vendor || c.winner)) || {}), vn = v.vendor || v.winner || "";
+  return [L.open.length && `<button type="button" class="lk">이 기관 검토 중 ${L.open.length}</button>`,
+    L.pre.length && `<button type="button" class="lk">사전규격 ${L.pre.length}</button>`,
+    L.comp.length && `<button type="button" class="lk" title="${esc(vn ? "최근 낙찰사 " + vn : "")}">낙찰 ${L.comp.length}${vn ? ` (${esc(vn)})` : ""}</button>`,
+    L.sig.length && `<button type="button" class="lk">다른 선행 사업 ${L.sig.length}</button>`].filter(Boolean).join("");
+}
+function linkBody(L){
+  const li = (url, name, tail) => `<li>${url ? `<a class="lnk" href="${esc(url)}" target="_blank" rel="noopener">${esc(name)}</a>` : esc(name)}<span class="tl2"> · ${esc(tail)}</span></li>`;
+  const blk = (title, arr, f) => arr.length ? `<div class="blk"><h4>${title} <small>${arr.length}건</small></h4><ul>${arr.slice(0, 8).map(f).join("")}${arr.length > 8 ? `<li class="tl2">외 ${arr.length - 8}건</li>` : ""}</ul></div>` : "";
+  const d10 = s => String(s || "").slice(0, 10);
+  return blk("이 기관 검토 중인 공고", L.open, x => li(g2bUrl(x), x.name, `투찰 마감 ${d10(x.closeDt) || "미상"} · ${won(x.amount)} · ${x.score ?? "—"}점`)) +
+    blk("이 기관 사전규격", L.pre, x => li(x.url || `https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=${encodeURIComponent(x.id)}`, x.name, `공개 ${d10(x.rgst)} · ${won(x.amount)}${x.bid ? " · 본공고 등록" : ""}`)) +
+    blk("이 기관 낙찰 기록 (최근 1년)", L.comp, x => li(g2bUrl({id: x.id}), x.name, `${x.date || ""} · ${cFailed(x) ? "유찰" : (x.vendor || x.winner || "낙찰사 미상") + " " + won(x.amount)}`)) +
+    blk("이 기관의 다른 선행 사업", L.sig, x => li(g2bUrl(x), x.name, `${sTyp(x)} · 수집 ${d10(x.firstSeen)} · ${won(x.amount)}`));
+}
+function sigCard(r){
+  const L = sigLinks(r), d = dLeft(r.closeDt), cd = String(r.closeDt || "").slice(0, 10);
+  return `<article class="row sg" data-id="${esc(r.id)}">
+    <div class="sty" data-t="${tIdx(sTyp(r))}">${esc(sTyp(r))}</div>
+    <div class="body">
+      <p class="name">${g2bUrl(r) ? `<a class="lnk" href="${esc(g2bUrl(r))}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)}</p>
+      <div class="meta"><span class="inst">${esc(r.inst) || "기관 미표기"}</span><span>${won(r.amount)}</span><span>${cd ? `마감 ${esc(cd)}${d !== null && d < 0 ? " (지남)" : ""}` : "마감일 미상"}</span><span>수집 ${esc(String(r.firstSeen || "").slice(0,10)) || "—"}</span></div>
+      <div class="keys"><span class="g">${cSec(r) === "미분류" ? "산업 미분류" : esc(cSec(r))}</span><span class="g">${cTyp(r) === "미분류" ? "기관 미분류" : esc(cTyp(r))}</span>${r.sigStage ? `<span class="g stage">${esc(r.sigStage)}</span>` : ""}${linkChips(L)}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
+      <div class="xbody" hidden>
+        ${r.reason ? `<p class="why">${esc(r.reason)}</p>` : ""}
+        ${r.bidNo ? `<p class="bno">공고번호 ${esc(r.bidNo)}</p>` : ""}
+        ${L.any ? linkBody(L) : `<p class="cos">같은 수요기관의 검토·사전규격·낙찰·다른 선행 사업 기록이 없습니다.</p>`}
+      </div>
+    </div>
+  </article>`;
+}
+function sigGroups(list){
+  const m = new Map();
+  list.forEach(r => { const k = ikey(r.inst) || "(기관 미표기)"; if(!m.has(k)) m.set(k, {inst: r.inst || "기관 미표기", rows: [], amt: 0}); const g = m.get(k); g.rows.push(r); g.amt += r.amount || 0; });
+  return [...m.values()].sort((a,b) => b.rows.length - a.rows.length || b.amt - a.amt || String(a.inst).localeCompare(String(b.inst), "ko"));
+}
+function instCard(g){
+  const L = instLinks(g.inst, new Set(g.rows)), n = typeCount(g.rows), r0 = g.rows[0];
+  const last = g.rows.map(r => String(r.firstSeen || "").slice(0,10)).sort().pop() || "—";
+  const secs = [...new Set(g.rows.map(cSec))];
+  return `<article class="row sg" data-inst="${esc(ikey(g.inst))}" data-n="${g.rows.length}">
+    <div class="sty" data-t="${tIdx(Object.keys(n).sort((a,b) => n[b]-n[a] || tIdx(a)-tIdx(b))[0])}">${g.rows.length}건<small>선행 사업</small></div>
+    <div class="body">
+      <p class="name">${esc(g.inst)}</p>
+      <div class="meta"><span class="inst">${esc(cTyp(r0))}</span><span>${esc(secs.join(", "))}</span><span>합계 ${won(g.amt)}</span><span>최근 수집 ${esc(last)}</span></div>
+      <div class="keys">${Object.keys(n).sort((a,b) => tIdx(a)-tIdx(b)).map(k => `<span class="tl" data-t="${tIdx(k)}">${esc(k)}<b>${n[k]}</b></span>`).join("")}${linkChips(L)}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
+      <div class="xbody" hidden>
+        <div class="blk"><h4>선행 사업 <small>${g.rows.length}건</small></h4><ul>${g.rows.map(x => `<li>${g2bUrl(x) ? `<a class="lnk" href="${esc(g2bUrl(x))}" target="_blank" rel="noopener">${esc(x.name)}</a>` : esc(x.name)}<span class="tl2"> · ${esc(sTyp(x))} · 수집 ${esc(String(x.firstSeen||"").slice(0,10))} · ${won(x.amount)}${x.sigStage ? " · " + esc(x.sigStage) : ""}</span></li>`).join("")}</ul></div>
+        ${L.any ? linkBody(L) : `<p class="cos">같은 수요기관의 검토·사전규격·낙찰·필터 밖 선행 사업 기록이 없습니다.</p>`}
+      </div>
+    </div>
+  </article>`;
+}
 function renderSig(){
-  const q = QS.trim().toLowerCase();
-  const sig = ROWS.filter(r => r.bucket === "SIGNAL" && has(q, r.name, r.inst, r.reason));
-  const el = document.getElementById("sigRows"); el.dataset.total = sig.length;
-  const vis = sig.slice(0, SHOW.sig);
-  el.innerHTML = sig.length ? vis.map(r =>
-      `<div class="srow"><span class="t">${g2bUrl(r) ? `<a class="lnk" href="${esc(g2bUrl(r))}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)}</span><span class="r">${esc(r.reason)}</span><span class="i">${esc(r.inst)||""}</span></div>`
-    ).join("") + moreBtn("sig", vis.length, sig.length) : `<div class="empty">${q ? "검색 결과가 없습니다." : "신호 없음"}</div>`;
+  const total = ROWS.filter(r => r.bucket === "SIGNAL").length, list = sigSorted(), X = sigIndex();
+  const chip = (f, v, label, n, on, dis) => `<button type="button" data-f="${f}" data-v="${esc(v)}" aria-pressed="${on}"${dis ? " disabled" : ""}>${esc(label)}${n === null ? "" : `<span class="ct">${n}</span>`}</button>`;
+  document.getElementById("nSig").textContent = total ? (list.length !== total ? `${list.length} / ${total}건` : total + "건") : "";
+  // 요약 타일
+  const groups = sigGroups(list), amt = list.reduce((s, r) => s + (r.amount || 0), 0);
+  const gl = groups.map(g => instLinks(g.inst, new Set(g.rows)));
+  const lead = gl.filter(L => L.lead).length;
+  document.getElementById("sSum").innerHTML = [
+    ["선행 사업", list.length.toLocaleString() + "건", total !== list.length ? `전체 ${total}건 중` : "감리·ISP·영향평가·연구 등"],
+    ["기관 수", groups.length.toLocaleString() + "곳", groups.length ? `기관당 평균 ${(list.length / groups.length).toFixed(1)}건` : ""],
+    ["선행 사업 금액 합계", amt ? won(amt).replace("원", "") : "—", list.length ? "건당 평균 " + won(amt / list.length) : ""],
+    ["후속 기록이 있는 기관", lead + "곳", `검토 ${gl.filter(L => L.open.length).length} · 사전규격 ${gl.filter(L => L.pre.length).length} · 낙찰 ${gl.filter(L => L.comp.length).length}곳`],
+  ].map(([l,v,s]) => `<div><span>${l}</span><b>${v}</b><small>${s}</small></div>`).join("");
+  // 산업별 분석 — 산업 필터만 뺀 나머지 조건 기준
+  const bs = {}; sigFiltered("sec").forEach(r => { const s = (bs[cSec(r)] ||= {rows: [], inst: new Set(), amt: 0}); s.rows.push(r); s.inst.add(ikey(r.inst)); s.amt += r.amount || 0; });
+  const secs = Object.keys(bs).sort((a,b) => bs[b].rows.length - bs[a].rows.length || bs[b].amt - bs[a].amt);
+  const pl = (l, n) => `<span class="pl${n ? "" : " z"}">${l}<b>${n}</b></span>`;
+  document.getElementById("sSecRows").innerHTML = secs.length ? secs.map(s => { const x = bs[s], p = X.pipe[s] || {open: 0, watch: 0, pre: 0, comp: 0};
+    return `<tr class="pick" data-sec="${esc(s)}" tabindex="0" role="button" aria-pressed="${SF.sec.has(s)}"><td class="sn">${esc(s)}</td><td class="r em">${x.rows.length}</td><td class="r">${x.inst.size}</td><td class="r">${x.amt ? won(x.amt).replace("원", "") : "—"}</td><td>${typeMix(typeCount(x.rows))}</td><td>${pl("검토", p.open)}${pl("지켜볼 것", p.watch)}${pl("사전규격", p.pre)}${pl("낙찰", p.comp)}</td></tr>`; }).join("")
+    : `<tr><td colspan="6" class="muted">조건에 맞는 선행 사업이 없습니다.</td></tr>`;
+  document.getElementById("sLegend").innerHTML = SIG_TYPES.map((k, i) => `<span class="tl" data-t="${i}">${esc(k)}</span>`).join("");
+  const note = document.getElementById("sNote");
+  if(secs.length){ const s = secs[0], x = bs[s], n = typeCount(x.rows), top = Object.keys(n).sort((a,b) => n[b]-n[a] || tIdx(a)-tIdx(b)).slice(0, 2), p = X.pipe[s] || {open: 0, pre: 0, comp: 0};
+    note.textContent = `선행 사업이 가장 많은 산업은 ${s} ${x.rows.length}건(기관 ${x.inst.size}곳), 그중 ${top.map(k => `${k} ${n[k]}건`).join(" · ")}. 같은 산업에서 검토 중 ${p.open}건 · 사전규격 ${p.pre}건 · 최근 1년 낙찰 ${p.comp}건.`; }
+  else note.textContent = "";
+  // 필터 칩 — 각 칩의 건수는 자기 축만 뺀 현재 조건 기준
+  const cnt = (rows, f) => { const n = {}; rows.forEach(r => { const k = f(r); n[k] = (n[k] || 0) + 1; }); return n; };
+  const tn = cnt(sigFiltered("typ"), sTyp);
+  document.getElementById("sfTyp").innerHTML = chip("typ", "", "전체", null, !SF.typ.size) + [...SIG_TYPES, ...Object.keys(tn).filter(k => !SIG_TYPES.includes(k))].filter(k => tn[k] || SF.typ.has(k)).map(k => chip("typ", k, k, tn[k] || 0, SF.typ.has(k))).join("");
+  const gs = {}; sigFiltered("grp").forEach(r => { const g = (gs[cGrp(r)] ||= {n: 0, amt: 0, t: {}}); g.n++; g.amt += r.amount || 0; g.t[cTyp(r)] = (g.t[cTyp(r)] || 0) + 1; });
+  const gmax = Math.max(1, ...Object.values(gs).map(x => x.n));
+  document.getElementById("sfGrp").innerHTML = IGROUPS.map(([g]) => { const x = gs[g] || {n: 0, amt: 0};
+    return `<button type="button" data-f="grp" data-v="${esc(g)}" aria-pressed="${SF.grp.has(g)}"${x.n || SF.grp.has(g) ? "" : " disabled"}><span class="gn">${esc(g)}</span><b>${x.n.toLocaleString()}</b><small>${x.amt ? won(x.amt).replace("원", "") : "—"}</small><i><u style="width:${(x.n / gmax * 100).toFixed(1)}%"></u></i></button>`; }).join("");
+  const subs = IGROUPS.filter(([g, ts]) => SF.grp.has(g) && ts.length > 1).flatMap(([g, ts]) => ts.map(x => [x, (gs[g] || {t: {}}).t[x] || 0]));
+  document.getElementById("sfITypRow").hidden = !subs.length;
+  document.getElementById("sfITyp").innerHTML = subs.map(([x, n]) => chip("ityp", x, x, n, SF.ityp.has(x))).join("");
+  const sn = cnt(sigFiltered("sec"), cSec);
+  document.getElementById("sfSec").innerHTML = chip("sec", "", "전체", null, !SF.sec.size) + ISECTORS.filter(x => sn[x] || SF.sec.has(x)).map(x => chip("sec", x, x, sn[x] || 0, SF.sec.has(x))).join("");
+  const ab = sigFiltered("amt");
+  document.getElementById("sfAmt").innerHTML = chip("amt", "", "전체", null, !SF.amt.size) + SAMT.map(([v, l]) => chip("amt", v, l, ab.filter(r => rng((r.amount || 0) / 1e8, v)).length, SF.amt.has(v))).join("");
+  const cb = sigFiltered("close"), nl = cb.filter(r => { const d = dLeft(r.closeDt); return d === null || d >= 0; }).length;
+  document.getElementById("sfClose").innerHTML = chip("close", "", "전체", null, !SF.close) + chip("close", "live", "진행 중", nl, SF.close === "live") + chip("close", "done", "마감", cb.length - nl, SF.close === "done");
+  const sb = sigFiltered("seen"), since = d => { const c = new Date(today0() - d * 864e5); return sb.filter(r => { const f = parseDt(r.firstSeen); return f && f >= c; }).length; };
+  document.getElementById("sfSeen").innerHTML = chip("seen", "7", "최근 7일", since(7), SF.seen === "7") + chip("seen", "30", "최근 30일", since(30), SF.seen === "30") + chip("seen", "", "전체", sb.length, !SF.seen);
+  document.getElementById("sfLink").innerHTML = chip("link", "1", "연결 있음만", sigFiltered("link").filter(r => sigLinks(r).any).length, SF.link);
+  document.getElementById("sfView").innerHTML = chip("view", "list", "목록", null, SF.view === "list") + chip("view", "inst", "기관별 묶음", null, SF.view === "inst");
+  // 목록
+  const el = document.getElementById("sigRows");
+  el.dataset.total = list.length; el.dataset.groups = groups.length; el.dataset.view = SF.view;
+  document.getElementById("sCount").textContent = SF.view === "inst" ? `기관 ${groups.length}곳 · 선행 사업 ${list.length}건` : `${list.length}건`;
+  if(!list.length){ el.innerHTML = `<div class="empty">${total ? "조건에 맞는 선행 사업이 없습니다." : "신호 없음"}</div>`; return; }
+  if(SF.view === "inst"){ const vis = groups.slice(0, SHOW.sig); el.innerHTML = vis.map(instCard).join("") + moreBtn("sig", vis.length, groups.length); }
+  else { const vis = list.slice(0, SHOW.sig); el.innerHTML = vis.map(sigCard).join("") + moreBtn("sig", vis.length, list.length); }
+}
+// 지금 필터된 결과 전체를 CSV 로
+function sigCsv(){
+  const rows = sigSorted(), btn = document.getElementById("sfCsv");
+  if(!rows.length){ btn.textContent = "받을 결과가 없습니다"; setTimeout(() => btn.textContent = "엑셀(CSV) 다운로드", 1800); return; }
+  const head = ["유형","단계","공고명","수요기관","대분류","세부","산업","금액","마감","수집일","공고번호","URL"];
+  const q = v => '"' + String(v ?? "").replace(/"/g, '""') + '"';
+  const lines = [head.join(",")].concat(rows.map(r => [sTyp(r), r.sigStage || "", r.name || "", r.inst || "", cGrp(r), cTyp(r), cSec(r), r.amount || "", String(r.closeDt || "").slice(0,16), String(r.firstSeen || "").slice(0,10), r.bidNo || r.id || "", g2bUrl(r) || ""].map(q).join(",")));
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["﻿" + lines.join("\r\n")], {type: "text/csv;charset=utf-8"}));
+  a.download = `사전영업_${new Date(Date.now() + 9*3600e3).toISOString().slice(0,10).replace(/-/g,"")}_${rows.length}건.csv`;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
 }
 function renderWatch(){
   const q = QW.trim().toLowerCase();
@@ -726,7 +1015,7 @@ function renderToday(){
   const td = dkey(last.date), ord = {OPEN: 0, WATCH: 1, SIGNAL: 2};
   const neu = ROWS.filter(r => td && dkey(r.firstSeen) === td && stOf(r) !== "드롭").sort((a,b) => (ord[a.bucket] ?? 3) - (ord[b.bucket] ?? 3) || (b.score||0)-(a.score||0));
   const union = new Set([...hot, ...neu].map(r => r.id)).size;
-  const live = PRE ? PRE.filter(p => !(p.bidNos||[]).length).length : 0;
+  const nBid = PRE ? PRE.filter(p => p.bid).length : 0, live = PRE ? PRE.length - nBid : 0;
   const watch = ROWS.filter(r => r.bucket === "WATCH").length;
   const dt = parseDt(last.date), wk = dt ? " (" + "일월화수목금토"[dt.getDay()] + ")" : "";
   document.getElementById("todayEb").textContent = last.date ? `${last.date}${wk} 수집 기준` : "수집 기록 없음";
@@ -737,7 +1026,7 @@ function renderToday(){
     tile("#review", "이번 주 결정", hot.length, "D-14 이내" + (hotAll.length - hot.length ? ` · 드롭 ${hotAll.length - hot.length}건 제외` : ""), hot.length ? "pos" : "") +
     tile("#review", "검토 대상", open.length, "공고서 열어 판단", "acc") +
     tile("#today", "오늘 신규", neu.length, "오늘 처음 잡힌 공고", "") +
-    tile("#prespec", "사전규격", live, "본공고 전 사전영업", "") +
+    tile("#prespec", "사전규격", live, "본공고 미등록" + (nBid ? ` · 본공고 등록 ${nBid}` : ""), "") +
     tile("#watch", "지켜볼 것", watch, "재공고·컨소 대기", "");
   const hv = hot.slice(0, SHOW.hot), nv = neu.slice(0, SHOW.neu);
   const hEl = document.getElementById("hotRows"), nEl = document.getElementById("newRows");
@@ -1144,6 +1433,54 @@ document.getElementById("hideDrop").addEventListener("change", e => { HIDE_DROP 
 document.getElementById("stf").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; STF = b.dataset.st; SHOW.open = STEP.open; renderOpen(); });
 document.getElementById("qPre").addEventListener("input", e => { QP = e.target.value; SHOW.pre = STEP.pre; renderPre(); });
 document.getElementById("qSig").addEventListener("input", e => { QS = e.target.value; SHOW.sig = STEP.sig; renderSig(); });
+// 사전규격 필터
+document.getElementById("pfSt").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; PF.st = b.dataset.v; SHOW.pre = STEP.pre; renderPre(); });
+document.getElementById("pfLive").addEventListener("change", e => { PF.live = e.target.checked; SHOW.pre = STEP.pre; renderPre(); });
+document.getElementById("pfSort").addEventListener("change", e => { PF.sort = e.target.value; SHOW.pre = STEP.pre; renderPre(); });
+document.getElementById("pfSec").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return;
+  b.dataset.sec ? (PF.sec.has(b.dataset.sec) ? PF.sec.delete(b.dataset.sec) : PF.sec.add(b.dataset.sec)) : PF.sec.clear(); SHOW.pre = STEP.pre; renderPre(); });
+// "검토 목록에 있음" → 검토 탭의 그 공고 카드로
+document.addEventListener("click", e => {
+  const a = e.target.closest("a[data-goto]"); if(!a) return;
+  e.preventDefault();
+  const id = a.dataset.goto;
+  QUERY = ""; document.getElementById("q").value = ""; STF = ""; SHOW.open = 9999; renderOpen();
+  if(location.hash !== "#review") location.hash = "#review";
+  setTimeout(() => { const card = [...document.querySelectorAll("#openRows article")].find(x => x.dataset.id === id); if(!card) return;
+    card.scrollIntoView({block: "center"}); card.classList.add("flash"); setTimeout(() => card.classList.remove("flash"), 2600); }, 80);
+});
+// 사전영업 필터·보기·CSV
+(() => {
+  const tog = (set, v) => set.has(v) ? set.delete(v) : set.add(v);
+  const again = () => { SHOW.sig = STEP.sig; renderSig(); };
+  document.getElementById("sFil").addEventListener("click", e => {
+    const b = e.target.closest("button[data-f]"); if(!b || b.disabled) return;
+    const f = b.dataset.f, v = b.dataset.v;
+    if(f === "typ" || f === "sec" || f === "amt" || f === "ityp") v ? tog(SF[f], v) : SF[f].clear();
+    else if(f === "grp"){ tog(SF.grp, v); if(!SF.grp.has(v)) (IGROUPS.find(x => x[0] === v) || [0, []])[1].forEach(x => SF.ityp.delete(x)); }
+    else if(f === "close" || f === "seen") SF[f] = v;
+    else if(f === "link") SF.link = !SF.link;
+    else if(f === "view") SF.view = v;
+    again();
+  });
+  const pick = tr => { tog(SF.sec, tr.dataset.sec); again(); };
+  const tb = document.getElementById("sSecRows");
+  tb.addEventListener("click", e => { const tr = e.target.closest("tr.pick"); if(tr) pick(tr); });
+  tb.addEventListener("keydown", e => { if(e.key !== "Enter" && e.key !== " ") return; const tr = e.target.closest("tr.pick"); if(tr){ e.preventDefault(); const s = tr.dataset.sec; pick(tr);
+    const again_ = [...tb.querySelectorAll("tr.pick")].find(x => x.dataset.sec === s); if(again_) again_.focus(); } });
+  document.getElementById("sfSort").addEventListener("change", e => { SF.sort = e.target.value; again(); });
+  document.getElementById("sfReset").addEventListener("click", () => {
+    ["typ","grp","ityp","sec","amt"].forEach(k => SF[k].clear()); SF.close = SF.seen = ""; SF.link = false; QS = ""; document.getElementById("qSig").value = ""; again();
+  });
+  document.getElementById("sfCsv").addEventListener("click", sigCsv);
+  // 연결 칩: 누르면 자세히가 펼쳐진다
+  document.addEventListener("click", e => { const k = e.target.closest(".lk"); if(!k) return;
+    const keys = k.closest(".keys"), body = keys.nextElementSibling, xt = keys.querySelector(".xt");
+    body.hidden = false; if(xt){ xt.setAttribute("aria-expanded", "true"); xt.textContent = "접기"; }
+    const hs = [...body.querySelectorAll(".blk h4")], want = k.textContent.includes("검토") ? "검토" : k.textContent.includes("사전규격") ? "사전규격" : k.textContent.includes("낙찰") ? "낙찰" : "다른 선행";
+    const h = hs.find(x => x.textContent.includes(want)); if(h) h.scrollIntoView({block: "nearest"});
+  });
+})();
 document.getElementById("qWatch").addEventListener("input", e => { QW = e.target.value; SHOW.watch = STEP.watch; renderWatch(); });
 
 /* ── 탭 전환 (해시 라우팅, 기본 #today). 예전 #sec-* 주소도 받는다 ── */
