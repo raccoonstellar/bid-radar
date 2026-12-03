@@ -5,13 +5,13 @@
 대시보드: docs/history.html (업체별 투찰 이력·경쟁사 패턴·투찰가 시뮬레이터)
 
 opening.py(낙찰 현황)는 "누가 낙찰받았나"만 쌓는다. 이 스크립트는 공고마다 **전체 투찰자**
-(업체·사업자번호·투찰금액·순위·부적격 사유)를 쌓아, 사업자번호 하나로 그 업체의 최근 2년 투찰 이력을 볼 수 있게 한다.
+(업체·사업자번호·투찰금액·순위·부적격 사유)를 쌓아, 사업자번호 하나로 그 업체의 최근 3년 투찰 이력을 볼 수 있게 한다.
 
  1) 목록: getOpengResultListInfo{Servc,Thng}PPSSrch — 공고명 키워드 × 주 단위(조회 범위 7일 제한), 개찰일 기준
  2) 상세: getOpengResultListInfoOpengCompt — 공고 1건당 1회, 전체 투찰자
 
 한도: 오퍼레이션별 일 1,000회. 하루 사용량을 docs/data/bidhist_state.json 에 적고 DAY_CAP 에서 멈춘다.
-      첫 소급(2년)은 목록 1일 + 상세 2~3일에 걸쳐 채워진다. 이후에는 하루 수십 회.
+      첫 소급(3년)은 목록 2일 + 상세 3~5일에 걸쳐 채워진다. 이후에는 하루 수십 회.
       같은 날 여러 번 돌려도 남은 한도 안에서 이어서 받는다.
 
 사용: python3 bidhist.py            # 이어받기 (평소)
@@ -28,12 +28,14 @@ DATA  = "docs/data"
 OUT   = f"{DATA}/bidhist.json"
 STATE = f"{DATA}/bidhist_state.json"
 
-YEARS_BACK = 2          # 수집 범위(개찰일 기준)
+YEARS_BACK = 3          # 수집 범위(개찰일 기준) — 다년도 과업 대비 3년
 DAY_CAP    = 950        # 오퍼레이션별 일일 호출 상한 (한도 1,000 — 여유 50)
 RECENT_DAYS = 14        # 최근 2주는 매번 다시 조회 (늦게 올라오는 개찰결과)
-WORKERS    = 5          # 동시 호출 (초당 제한에 걸리면 call() 이 쉬었다 재시도)
-LIST_BUDGET   = 3.5 * 60   # 목록 단계에 쓰는 최대 시간(초)
-TIME_BUDGET   = 7 * 60     # 한 번 실행 전체 최대 시간(초) — 루틴의 명령 제한(10분) 안에 끝나야 한다
+WORKERS    = 6          # 동시 호출 (초당 제한에 걸리면 call() 이 쉬었다 재시도)
+# 한 번 실행 전체 최대 시간(초). 루틴의 명령 1회 제한(10분) 안에 끝나야 한다. run_daily.sh 안에서는 BIDHIST_BUDGET 로 짧게 돌리고,
+# 루틴이 별도 명령으로 한 번 더 돌려(기본 8.5분) 그날 한도(오퍼레이션별 950회)를 채운다.
+TIME_BUDGET   = float(os.environ.get("BIDHIST_BUDGET", 8.5 * 60))
+LIST_BUDGET   = TIME_BUDGET * 0.4   # 목록 단계에 쓰는 최대 시간(초)
 CHECKPOINT    = 150        # 이만큼 받을 때마다 파일에 저장 (중간에 끊겨도 받은 만큼 남는다)
 LOCK = threading.Lock()
 
@@ -213,9 +215,9 @@ def summary(notices):
 def write(notices, state, today):
     rows = sorted(notices.values(), key=lambda x: (x.get("dt", ""), x["id"]), reverse=True)
     lim = today.replace(year=today.year - YEARS_BACK).isoformat()
-    rows = [x for x in rows if (x.get("dt") or "9999") >= lim]          # 2년 지난 건은 버린다
+    rows = [x for x in rows if (x.get("dt") or "9999") >= lim]          # 3년 지난 건은 버린다
     head = {"generatedAt": today.isoformat(), "builtAt": kst_now(), "range": [lim, today.isoformat()],
-            "scope": "공고명 키워드: AI·생성형·인공지능·챗봇·상담·LLM·콜센터 (용역·물품), 개찰일 기준 최근 2년",
+            "scope": "공고명 키워드: AI·생성형·인공지능·챗봇·상담·LLM·콜센터 (용역·물품), 개찰일 기준 최근 3년",
             "stats": summary({x["id"]: x for x in rows})}
     try:                                   # 수요기관 분류(대분류·산업) — 화면의 기관·산업별 통계용
         from inst_class import classify_inst

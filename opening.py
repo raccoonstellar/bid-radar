@@ -6,7 +6,7 @@
  - 유찰(낙찰금액 0·"공고문참조")은 재공고 신호로 별도 표기
  - 콜센터·BPO 운영 낙찰사는 경쟁자가 아니라 AICC 도입 접점 → tag "partner"
 
-사용: python3 opening.py                 # 마지막 성공일-1 ~ 오늘 (3~14일) + 1년 소급 이어받기
+사용: python3 opening.py                 # 마지막 성공일-1 ~ 오늘 (3~14일) + 3년 소급 이어받기
       python3 opening.py 20260910 20260917
       python3 opening.py --probe         # API 응답 필드명 1건 출력 (첫 연결 확인용)
 필요: data.go.kr 「조달청_나라장터 낙찰정보서비스」 활용신청 승인 + G2B_KEY
@@ -37,10 +37,10 @@ import importlib.util as _iu
 _spec = _iu.spec_from_file_location("screen_g2b", os.path.join(os.path.dirname(os.path.abspath(__file__)), "screen_g2b.py"))
 _sg = _iu.module_from_spec(_spec); _spec.loader.exec_module(_sg)
 STRONG = ["챗봇","콜봇","AICC","IPCC","생성형","LLM","RAG","OCR","콜센터","상담","음성인식","에이전트","Agent","AI","인공지능","비정형","문서","STT","TTS","민원"]
-KEEP_DAYS = 365  # 개찰일 기준 보관기간 (1년)
-# 1년 소급 — 일일 한도(1,000회)를 넘지 않게 하루에 정해진 구간(7일 단위)만 받고 다음 실행이 이어받는다.
+KEEP_DAYS = 365 * 3  # 개찰일 기준 보관기간 (3년 — 다년도 과업의 이전 낙찰사를 보려면 3년이 필요)
+# 3년 소급 — 일일 한도(1,000회)를 넘지 않게 하루에 정해진 구간(7일 단위)만 받고 다음 실행이 이어받는다.
 # 진행 위치는 docs/data/backfill.json 에 기록 (coveredFrom = 이 날짜부터 오늘까지는 수집 완료)
-BACKFILL_RANGES = int(os.environ.get("BACKFILL_RANGES", "13"))   # 하루 13구간 ≈ 300회 호출 → 39구간을 3일에
+BACKFILL_RANGES = int(os.environ.get("BACKFILL_RANGES", "20"))   # 하루 13구간 ≈ 300회 호출 → 39구간을 3일에
 BACKFILL = f"{DATA}/backfill.json"
 from inst_class import classify_inst
 PARTNER = re.compile(r"콜센터.*(운영|위탁)|상담센터.*(운영|위탁)|BPO|고객센터 운영")
@@ -145,7 +145,7 @@ def main():
         b = (today - dt.timedelta(days=back)).strftime("%Y%m%d"); e = today.strftime("%Y%m%d")
     manual = len(sys.argv) >= 3 and not sys.argv[1].startswith("--")
     ranges = [(b, e)]
-    # 1년 소급 — coveredFrom 앞쪽을 7일 구간으로, 최신 → 과거 순서로 하루 BACKFILL_RANGES 개씩 메운다.
+    # 3년 소급 — coveredFrom 앞쪽을 7일 구간으로, 최신 → 과거 순서로 하루 BACKFILL_RANGES 개씩 메운다.
     # 구간을 빠짐없이 받았을 때만 coveredFrom 을 당긴다 → 중단돼도 다음 실행이 같은 자리부터 이어받고, 재실행해도 중복이 없다(공고번호-차수로 거름)
     start = today - dt.timedelta(days=KEEP_DAYS)
     try: bf = json.load(open(BACKFILL, encoding="utf-8"))

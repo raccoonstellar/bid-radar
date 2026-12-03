@@ -438,7 +438,20 @@ tr.pick{cursor:pointer} tr.pick:hover>td{background:var(--hover)} tr.pick[aria-p
 .g.stage{white-space:normal;border-radius:10px}
 .lk{border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:0 10px;font-size:12px;line-height:20px;font-weight:700;color:var(--text);cursor:pointer;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
 .lk:hover{border-color:var(--accent);color:var(--accent)}
-.lk.on{background:var(--accent-soft);border-color:var(--accent-soft);color:var(--accent)}
+.lk.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.lk::after{content:" ▾";font-weight:400;opacity:.6} .lk.on::after{content:" ✕"}
+button.g.fl,button.tl.fl{border:0;font-family:inherit;cursor:pointer;text-align:left}
+button.tl.fl{background:none;padding:0}
+.g.fl:hover{background:var(--accent-soft);color:var(--accent)} .tl.fl:hover{color:var(--accent);text-decoration:underline}
+.g.fl[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)} .tl.fl[aria-pressed="true"]{color:var(--accent);font-weight:700;text-decoration:underline}
+.g.fl:focus-visible,.tl.fl:focus-visible,.lk:focus-visible,.lkall:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.blk.hit{animation:blkhit 1.8s ease-out} @keyframes blkhit{0%{background:var(--accent-soft)}100%{background:transparent}}
+.blk{border-radius:10px;padding:4px 6px;margin-left:-6px;margin-right:-6px}
+.jump{font-size:12px;font-weight:700;color:var(--accent);white-space:nowrap;text-decoration:none;margin-left:2px} .jump:hover{text-decoration:underline}
+.lkall{all:unset;cursor:pointer;font-size:12px;font-weight:700;color:var(--accent);margin-top:2px} .lkall:hover{text-decoration:underline}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--text);color:var(--surface);padding:10px 18px;border-radius:999px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:calc(100vw - 32px);text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.blk.hit{animation:none;background:var(--accent-soft)}#toast{transition:none}}
 .xbody .tl2{color:var(--muted)}
 @media (max-width:600px){.rows.pre .row{grid-template-columns:74px minmax(0,1fr)}.rows .row.sg{grid-template-columns:70px minmax(0,1fr)}.sty{font-size:11.5px}.rows.pre .dday span{font-size:10px}.bidlink{white-space:normal;line-height:18px;padding:3px 11px;border-radius:14px}.lk{white-space:normal;text-align:left;border-radius:12px}}
 
@@ -634,10 +647,10 @@ tr.vdet .tw{background:var(--surface)}
   </section>
 
   <section id="sec-comp" hidden>
-    <div class="hero"><div class="eb">낙찰 현황</div><h2>최근 1년, 누가 얼마에 땄나 <span id="nComp"></span></h2><p>우리가 들어갔을 법한 사업의 낙찰사·금액·투찰률. 투찰률이 낮을수록 가격 싸움이 붙은 것.</p></div>
+    <div class="hero"><div class="eb">낙찰 현황</div><h2>최근 3년, 누가 얼마에 땄나 <span id="nComp"></span></h2><p>우리가 들어갔을 법한 사업의 낙찰사·금액·투찰률. 투찰률이 낮을수록 가격 싸움이 붙은 것.</p></div>
     <details class="help"><summary>안내</summary><ul><li>우리가 들어갔을 법한 사업의 낙찰사·금액·투찰률.</li><li>투찰률이 낮을수록 가격 싸움이 붙은 것 (≈는 추정가격 대비). 참가사가 1개사면 "단독"(경쟁 없음).</li><li>적합도는 입찰공고와 같은 스크리닝 규칙으로 매긴 점수 — 10점↑이면 OPEN에 올랐을 사업.</li><li>유찰은 재공고 신호, "AICC 접점"은 콜센터 운영사 = 파트너 후보.</li><li>사업명을 누르면 나라장터 공고 상세(개찰결과 포함)로 이동.</li><li>기관 카드를 누르면 그 유형만 본다(여러 개 선택 가능). 분류는 수요기관 이름 기준이고, 규칙에 안 걸리면 "미분류".</li></ul></details>
     <div class="cfil" id="cFil">
-      <div class="frow"><span class="lb">기간</span><span data-g="days"><button data-v="30">30일</button><button data-v="92" aria-pressed="true">3개월</button><button data-v="183">6개월</button><button data-v="365">1년</button></span></div>
+      <div class="frow"><span class="lb">기간</span><span data-g="days"><button data-v="30">30일</button><button data-v="92" aria-pressed="true">3개월</button><button data-v="183">6개월</button><button data-v="365">1년</button><button data-v="730">2년</button><button data-v="1095">3년</button></span></div>
       <div class="frow"><span class="lb">금액</span><span data-g="amt"><button data-v="" aria-pressed="true">전체</button><button data-v="0-1">1억 미만</button><button data-v="1-3">1~3억</button><button data-v="3-5">3~5억</button><button data-v="5-10">5~10억</button><button data-v="10-">10억↑</button></span>
         <span class="amt">직접 <input id="cMin" inputmode="decimal" placeholder="최소" aria-label="최소 금액(억)">~<input id="cMax" inputmode="decimal" placeholder="최대" aria-label="최대 금액(억)">억</span></div>
       <div class="frow"><span class="lb">적합도</span><span data-g="fit"><button data-v="" aria-pressed="true">전체</button><button data-v="10">10점↑ OPEN급</button><button data-v="6">6점↑</button><button data-v="-6">6점 미만</button></span></div>
@@ -833,7 +846,7 @@ function instHistory(inst){
 function sectorTop(sec){
   const s = jx().sec[sec]; if(!s || !s.vend.size) return "";
   const top = [...s.vend.values()].sort((a,b) => b.n - a.n || b.amt - a.amt).slice(0, 5);
-  return `<div class="blk"><h4>같은 산업 상위 낙찰사 <small>${esc(sec)} · 최근 1년 낙찰 건수순</small></h4><div class="posi">${top.map(v => `<a class="pk" href="${esc(histLink(v.name))}" title="투찰 이력 보기">${esc(v.name)}<b>${v.n}건 · ${won(v.amt).replace("원", "")}</b></a>`).join("")}</div></div>`;
+  return `<div class="blk"><h4>같은 산업 상위 낙찰사 <small>${esc(sec)} · 최근 3년 낙찰 건수순</small></h4><div class="posi">${top.map(v => `<a class="pk" href="${esc(histLink(v.name))}" title="투찰 이력 보기">${esc(v.name)}<b>${v.n}건 · ${won(v.amt).replace("원", "")}</b></a>`).join("")}</div></div>`;
 }
 const dwPicker = id => `드롭 사유${DROP_WHY.map(w => `<button type="button" data-why="${esc(w)}" data-id="${esc(id)}">${esc(w)}</button>`).join("")}<button type="button" class="skip" data-why="" data-id="${esc(id)}">건너뛰기</button>`;
 
@@ -1082,19 +1095,19 @@ const typeMix = n => { const ks = Object.keys(n).sort((a,b) => tIdx(a) - tIdx(b)
     ks.map(k => `<span class="tl" data-t="${tIdx(k)}" title="${esc(k)}">${esc(SIG_SHORT[tIdx(k)] === "기타" ? k : SIG_SHORT[tIdx(k)])}<b>${n[k]}</b></span>`).join(""); };
 function linkChips(L){
   const v = (L.comp.find(c => !cFailed(c) && (c.vendor || c.winner)) || {}), vn = v.vendor || v.winner || "";
-  return [L.open.length && `<button type="button" class="lk">이 기관 검토 중 ${L.open.length}</button>`,
-    L.pre.length && `<button type="button" class="lk">사전규격 ${L.pre.length}</button>`,
-    L.comp.length && `<button type="button" class="lk" title="${esc(vn ? "최근 낙찰사 " + vn : "")}">낙찰 ${L.comp.length}${vn ? ` (${esc(vn)})` : ""}</button>`,
-    L.sig.length && `<button type="button" class="lk">다른 선행 사업 ${L.sig.length}</button>`].filter(Boolean).join("");
+  return [L.open.length && `<button type="button" class="lk" data-k="open" aria-pressed="false" title="이 기관에서 지금 검토 중인 공고만 펼쳐 보기">이 기관 검토 중 ${L.open.length}</button>`,
+    L.pre.length && `<button type="button" class="lk" data-k="pre" aria-pressed="false" title="이 기관의 사전규격만 펼쳐 보기">사전규격 ${L.pre.length}</button>`,
+    L.comp.length && `<button type="button" class="lk" data-k="comp" aria-pressed="false" title="${esc("이 기관의 낙찰 기록만 펼쳐 보기" + (vn ? " · 최근 낙찰사 " + vn : ""))}">낙찰 ${L.comp.length}${vn ? ` (${esc(vn)})` : ""}</button>`,
+    L.sig.length && `<button type="button" class="lk" data-k="sig" aria-pressed="false" title="이 기관의 다른 선행 사업만 펼쳐 보기">다른 선행 사업 ${L.sig.length}</button>`].filter(Boolean).join("");
 }
 function linkBody(L){
-  const li = (url, name, tail) => `<li>${url ? `<a class="lnk" href="${esc(url)}" target="_blank" rel="noopener">${esc(name)}</a>` : esc(name)}<span class="tl2"> · ${esc(tail)}</span></li>`;
-  const blk = (title, arr, f) => arr.length ? `<div class="blk"><h4>${title} <small>${arr.length}건</small></h4><ul>${arr.slice(0, 8).map(f).join("")}${arr.length > 8 ? `<li class="tl2">외 ${arr.length - 8}건</li>` : ""}</ul></div>` : "";
+  const li = (url, name, tail, go, gid, golabel) => `<li>${url ? `<a class="lnk" href="${esc(url)}" target="_blank" rel="noopener" title="나라장터에서 열기">${esc(name)}</a>` : esc(name)}<span class="tl2"> · ${esc(tail)}</span>${go ? ` <a class="jump" href="#${go}" data-go="${go}" data-gid="${esc(gid)}">${golabel} →</a>` : ""}</li>`;
+  const blk = (title, arr, f, k) => arr.length ? `<div class="blk" data-k="${k}"><h4>${title} <small>${arr.length}건</small></h4><ul>${arr.slice(0, 8).map(f).join("")}${arr.length > 8 ? `<li class="tl2">외 ${arr.length - 8}건</li>` : ""}</ul></div>` : "";
   const d10 = s => String(s || "").slice(0, 10);
-  return blk("이 기관 검토 중인 공고", L.open, x => li(g2bUrl(x), x.name, `투찰 마감 ${d10(x.closeDt) || "미상"} · ${won(x.amount)} · ${x.score ?? "—"}점`)) +
-    blk("이 기관 사전규격", L.pre, x => li(x.url || `https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=${encodeURIComponent(x.id)}`, x.name, `공개 ${d10(x.rgst)} · ${won(x.amount)}${x.bid ? " · 본공고 등록" : ""}`)) +
-    blk("이 기관 낙찰 기록 (최근 1년)", L.comp, x => li(g2bUrl({id: x.id}), x.name, `${x.date || ""} · ${cFailed(x) ? "유찰" : (x.vendor || x.winner || "낙찰사 미상") + " " + won(x.amount)}`)) +
-    blk("이 기관의 다른 선행 사업", L.sig, x => li(g2bUrl(x), x.name, `${sTyp(x)} · 수집 ${d10(x.firstSeen)} · ${won(x.amount)}`));
+  return blk("이 기관 검토 중인 공고", L.open, x => li(g2bUrl(x), x.name, `투찰 마감 ${d10(x.closeDt) || "미상"} · ${won(x.amount)} · ${x.score ?? "—"}점`, "review", x.id, "검토 탭에서 보기"), "open") +
+    blk("이 기관 사전규격", L.pre, x => li(x.url || `https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=${encodeURIComponent(x.id)}`, x.name, `공개 ${d10(x.rgst)} · ${won(x.amount)}${x.bid ? " · 본공고 등록" : ""}`, "prespec", x.id, "사전규격 탭에서 보기"), "pre") +
+    blk("이 기관 낙찰 기록 (최근 3년)", L.comp, x => li(g2bUrl({id: x.id}), x.name, `${x.date || ""} · ${cFailed(x) ? "유찰" : (x.vendor || x.winner || "낙찰사 미상") + " " + won(x.amount)}`, "comp", x.name, "낙찰 탭에서 보기"), "comp") +
+    blk("이 기관의 다른 선행 사업", L.sig, x => li(g2bUrl(x), x.name, `${sTyp(x)} · 수집 ${d10(x.firstSeen)} · ${won(x.amount)}`, "signal", x.name, "이 사업 카드 보기"), "sig");
 }
 function sigCard(r){
   const L = sigLinks(r), d = dLeft(r.closeDt), cd = String(r.closeDt || "").slice(0, 10);
@@ -1103,7 +1116,7 @@ function sigCard(r){
     <div class="body">
       <p class="name">${g2bUrl(r) ? `<a class="lnk" href="${esc(g2bUrl(r))}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)}</p>
       <div class="meta"><span class="inst">${esc(r.inst) || "기관 미표기"}</span><span>${won(r.amount)}</span><span>${cd ? `마감 ${esc(cd)}${d !== null && d < 0 ? " (지남)" : ""}` : "마감일 미상"}</span><span>수집 ${esc(String(r.firstSeen || "").slice(0,10)) || "—"}</span></div>
-      <div class="keys"><span class="g">${cSec(r) === "미분류" ? "산업 미분류" : esc(cSec(r))}</span><span class="g">${cTyp(r) === "미분류" ? "기관 미분류" : esc(cTyp(r))}</span>${r.sigStage ? `<span class="g stage">${esc(r.sigStage)}</span>` : ""}${linkChips(L)}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
+      <div class="keys"><button type="button" class="g fl" data-ff="sec" data-fv="${esc(cSec(r))}" aria-pressed="${SF.sec.has(cSec(r))}" title="이 산업만 보기 (다시 누르면 해제)">${cSec(r) === "미분류" ? "산업 미분류" : esc(cSec(r))}</button><button type="button" class="g fl" data-ff="ityp" data-fv="${esc(cTyp(r))}" aria-pressed="${SF.ityp.has(cTyp(r))}" title="이 기관 유형만 보기 (다시 누르면 해제)">${cTyp(r) === "미분류" ? "기관 미분류" : esc(cTyp(r))}</button>${r.sigStage ? `<button type="button" class="g stage fl" data-ff="typ" data-fv="${esc(sTyp(r))}" aria-pressed="${SF.typ.has(sTyp(r))}" title="같은 유형(${esc(sTyp(r))})만 보기 (다시 누르면 해제)">${esc(r.sigStage)}</button>` : ""}${linkChips(L)}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
       <div class="xbody" hidden>
         ${r.reason ? `<p class="why">${esc(r.reason)}</p>` : ""}
         ${r.bidNo ? `<p class="bno">공고번호 ${esc(r.bidNo)}</p>` : ""}
@@ -1126,7 +1139,7 @@ function instCard(g){
     <div class="body">
       <p class="name">${esc(g.inst)}</p>
       <div class="meta"><span class="inst">${esc(cTyp(r0))}</span><span>${esc(secs.join(", "))}</span><span>합계 ${won(g.amt)}</span><span>최근 수집 ${esc(last)}</span></div>
-      <div class="keys">${Object.keys(n).sort((a,b) => tIdx(a)-tIdx(b)).map(k => `<span class="tl" data-t="${tIdx(k)}">${esc(k)}<b>${n[k]}</b></span>`).join("")}${linkChips(L)}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
+      <div class="keys">${Object.keys(n).sort((a,b) => tIdx(a)-tIdx(b)).map(k => `<button type="button" class="tl fl" data-t="${tIdx(k)}" data-ff="typ" data-fv="${esc(k)}" aria-pressed="${SF.typ.has(k)}" title="이 유형만 보기 (다시 누르면 해제)">${esc(k)}<b>${n[k]}</b></button>`).join("")}${linkChips(L)}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
       <div class="xbody" hidden>
         <div class="blk"><h4>선행 사업 <small>${g.rows.length}건</small></h4><ul>${g.rows.map(x => `<li>${g2bUrl(x) ? `<a class="lnk" href="${esc(g2bUrl(x))}" target="_blank" rel="noopener">${esc(x.name)}</a>` : esc(x.name)}<span class="tl2"> · ${esc(sTyp(x))} · 수집 ${esc(String(x.firstSeen||"").slice(0,10))} · ${won(x.amount)}${x.sigStage ? " · " + esc(x.sigStage) : ""}</span></li>`).join("")}</ul></div>
         ${L.any ? linkBody(L) : `<p class="cos">같은 수요기관의 검토·사전규격·낙찰·필터 밖 선행 사업 기록이 없습니다.</p>`}
@@ -1158,7 +1171,7 @@ function renderSig(){
   document.getElementById("sLegend").innerHTML = SIG_TYPES.map((k, i) => `<span class="tl" data-t="${i}">${esc(k)}</span>`).join("");
   const note = document.getElementById("sNote");
   if(secs.length){ const s = secs[0], x = bs[s], n = typeCount(x.rows), top = Object.keys(n).sort((a,b) => n[b]-n[a] || tIdx(a)-tIdx(b)).slice(0, 2), p = X.pipe[s] || {open: 0, pre: 0, comp: 0};
-    note.textContent = `선행 사업이 가장 많은 산업은 ${s} ${x.rows.length}건(기관 ${x.inst.size}곳), 그중 ${top.map(k => `${k} ${n[k]}건`).join(" · ")}. 같은 산업에서 검토 중 ${p.open}건 · 사전규격 ${p.pre}건 · 최근 1년 낙찰 ${p.comp}건.`; }
+    note.textContent = `선행 사업이 가장 많은 산업은 ${s} ${x.rows.length}건(기관 ${x.inst.size}곳), 그중 ${top.map(k => `${k} ${n[k]}건`).join(" · ")}. 같은 산업에서 검토 중 ${p.open}건 · 사전규격 ${p.pre}건 · 최근 3년 낙찰 ${p.comp}건.`; }
   else note.textContent = "";
   // 필터 칩 — 각 칩의 건수는 자기 축만 뺀 현재 조건 기준
   const cnt = (rows, f) => { const n = {}; rows.forEach(r => { const k = f(r); n[k] = (n[k] || 0) + 1; }); return n; };
@@ -1410,7 +1423,7 @@ function render(rows, runs, comps){
     ["이번 주 결정", hot, "D-14 이내 · 지금 정해야 함", hot > 0 ? "hot" : "dim"],
     ["사전영업", sig.length, "본사업 예상 기관", ""],
     ["지켜볼 것", watch.length, "재공고·컨소 대기", ""],
-    ["낙찰 기록", comps.length, "최근 1년", ""],
+    ["낙찰 기록", comps.length, "최근 3년", ""],
     ["오늘 수집", (last.total || 0).toLocaleString(), `통과 ${todayPass} · 제외 ${dropped.toLocaleString()}`, "dim"],
   ].map(([l,v,s,cls]) => `<div class="cell ${cls}"><span>${l}</span><b class="mono">${v}</b><small>${s}</small></div>`).join("");
 
@@ -1579,10 +1592,10 @@ function renderComp(){
   const ss = {}; compFiltered("sec").forEach(c => { ss[cSec(c)] = (ss[cSec(c)] || 0) + 1; });
   document.getElementById("cSec").innerHTML = `<button type="button" data-sec="" aria-pressed="${!CF.sec.size}">전체</button>` +
     ISECTORS.filter(x => ss[x] || CF.sec.has(x)).map(x => `<button type="button" data-sec="${esc(x)}" aria-pressed="${CF.sec.has(x)}">${esc(x)}<span class="ct mono">${ss[x] || 0}</span></button>`).join("");
-  // 1년 소급이 아직 안 끝났으면 어디까지 있는지 알린다
+  // 3년 소급이 아직 안 끝났으면 어디까지 있는지 알린다
   const cov = document.getElementById("cCov"), covFrom = BF && !BF.complete ? BF.coveredFrom : null;
   cov.hidden = !(covFrom && covFrom > cCut());
-  if(!cov.hidden) cov.textContent = `1년치 소급 수집 중 — 지금은 ${covFrom} 이후 기록만 있습니다. 매일 실행 때마다 약 3개월분씩 채워집니다${BF.rangesLeft ? ` (남은 구간 ${BF.rangesLeft}개)` : ""}.`;
+  if(!cov.hidden) cov.textContent = `3년치 소급 수집 중 — 지금은 ${covFrom} 이후 기록만 있습니다. 매일 실행 때마다 약 4~5개월분씩 채워집니다${BF.rangesLeft ? ` (남은 구간 ${BF.rangesLeft}개)` : ""}.`;
   const pages = Math.max(1, Math.ceil(list.length / CF.size)); CF.page = Math.min(Math.max(1, CF.page), pages);
   const from = (CF.page - 1) * CF.size, shown = list.slice(from, from + CF.size);
   CSHOWN = shown;
@@ -1767,6 +1780,11 @@ document.addEventListener("input", e => {
   document.querySelectorAll(".memoline").forEach(x => { if(x.dataset.id === id){ x.textContent = "메모: " + v; x.hidden = !v; } });
 });
 // 흐름 단계·연결 링크 → 해당 탭의 카드로
+function toast(msg){
+  let t = document.getElementById("toast");
+  if(!t){ t = document.createElement("div"); t.id = "toast"; t.setAttribute("role", "status"); t.setAttribute("aria-live", "polite"); document.body.appendChild(t); }
+  t.textContent = msg; t.classList.add("show"); clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove("show"), 3200);
+}
 function goTo(tab, id){
   const flash = sel => setTimeout(() => { const card = [...document.querySelectorAll(sel)].find(x => x.dataset.id === id); if(!card) return;
     card.scrollIntoView({block: "center"}); card.classList.add("flash"); setTimeout(() => card.classList.remove("flash"), 2600); }, 90);
@@ -1775,8 +1793,8 @@ function goTo(tab, id){
   else if(tab === "watch"){ QW = ""; document.getElementById("qWatch").value = ""; if(typeof WF === "object"){ WF.grp.clear(); WF.sec.clear(); WF.amt.clear(); } SHOW.watch = 9999; renderWatch(); flash("#watchRows article"); }
   else if(tab === "signal"){ ["typ","grp","ityp","sec","amt"].forEach(k => SF[k].clear()); SF.close = SF.seen = ""; SF.link = false; SF.view = "list"; QS = id; document.getElementById("qSig").value = id; SHOW.sig = STEP.sig; renderSig();
     setTimeout(() => document.getElementById("sFil").scrollIntoView({block: "start"}), 90); }
-  else if(tab === "comp"){ CF.q = id; document.getElementById("cQ").value = id; CF.days = 365; CF.page = 1; if("view" in CF) CF.view = "biz";
-    document.querySelectorAll('#cFil [data-g="days"] button').forEach(x => x.setAttribute("aria-pressed", String(x.dataset.v === "365"))); renderComp();
+  else if(tab === "comp"){ CF.q = id; document.getElementById("cQ").value = id; CF.days = 1095; CF.page = 1; if("view" in CF) CF.view = "biz";
+    document.querySelectorAll('#cFil [data-g="days"] button').forEach(x => x.setAttribute("aria-pressed", String(x.dataset.v === "1095"))); renderComp();
     setTimeout(() => document.getElementById("cSum").scrollIntoView({block: "start"}), 90); }
   if(location.hash !== "#" + tab) location.hash = "#" + tab;
 }
@@ -1785,7 +1803,9 @@ document.addEventListener("click", e => { const a = e.target.closest("a[data-go]
 document.addEventListener("click", e => {
   const x = e.target.closest(".xt");
   if(x){ const body = x.closest(".keys").nextElementSibling, open = x.getAttribute("aria-expanded") === "true";
-    body.hidden = open; x.setAttribute("aria-expanded", String(!open)); x.textContent = open ? "자세히" : "접기"; return; }
+    body.hidden = open; x.setAttribute("aria-expanded", String(!open)); x.textContent = open ? "자세히" : "접기";
+    x.closest(".keys").querySelectorAll(".lk").forEach(k => { k.setAttribute("aria-pressed", "false"); k.classList.remove("on"); });
+    body.querySelectorAll(".blk[data-k],.why,.bno").forEach(k => { k.hidden = false; }); const all = body.querySelector(".lkall"); if(all) all.hidden = true; return; }
   const m = e.target.closest("button[data-more]");
   if(m){ const k = m.dataset.more; SHOW[k] += STEP[k];
     ({hot: renderToday, neu: renderToday, nextw: renderToday, open: renderOpen, pre: renderPre, sig: renderSig, watch: renderWatch})[k](); }
@@ -1923,12 +1943,36 @@ document.addEventListener("click", e => {
     ["typ","grp","ityp","sec","amt"].forEach(k => SF[k].clear()); SF.close = SF.seen = ""; SF.link = false; QS = ""; document.getElementById("qSig").value = ""; again();
   });
   document.getElementById("sfCsv").addEventListener("click", sigCsv);
-  // 연결 칩: 누르면 자세히가 펼쳐진다
+  // 연결 칩: 누르면 그 기록만 펼쳐 보여 준다. 같은 칩을 다시 누르면 전체 기록으로 돌아간다
   document.addEventListener("click", e => { const k = e.target.closest(".lk"); if(!k) return;
-    const keys = k.closest(".keys"), body = keys.nextElementSibling, xt = keys.querySelector(".xt");
+    const keys = k.closest(".keys"), body = keys.nextElementSibling, xt = keys.querySelector(".xt"), want = k.dataset.k;
+    const wasOn = k.getAttribute("aria-pressed") === "true" && !body.hidden;
     body.hidden = false; if(xt){ xt.setAttribute("aria-expanded", "true"); xt.textContent = "접기"; }
-    const hs = [...body.querySelectorAll(".blk h4")], want = k.textContent.includes("검토") ? "검토" : k.textContent.includes("사전규격") ? "사전규격" : k.textContent.includes("낙찰") ? "낙찰" : "다른 선행";
-    const h = hs.find(x => x.textContent.includes(want)); if(h) h.scrollIntoView({block: "nearest"});
+    const only = wasOn ? "" : want;
+    keys.querySelectorAll(".lk").forEach(x => { const on = !!only && x.dataset.k === only; x.setAttribute("aria-pressed", String(on)); x.classList.toggle("on", on); });
+    body.querySelectorAll(".blk[data-k]").forEach(x => { x.hidden = !!only && x.dataset.k !== only; x.classList.remove("hit"); });
+    body.querySelectorAll(".why,.bno").forEach(x => { x.hidden = !!only; });
+    let all = body.querySelector(".lkall");
+    if(only && !all){ all = document.createElement("button"); all.type = "button"; all.className = "lkall"; all.textContent = "이 기관 전체 기록 보기"; body.appendChild(all); }
+    if(all) all.hidden = !only;
+    const b = only && body.querySelector('.blk[data-k="' + only + '"]');
+    if(b){ void b.offsetWidth; b.classList.add("hit"); b.scrollIntoView({block: "nearest", behavior: "smooth"}); }
+  });
+  document.addEventListener("click", e => { const a = e.target.closest(".lkall"); if(!a) return;
+    const body = a.closest(".xbody"), keys = body.previousElementSibling;
+    keys.querySelectorAll(".lk").forEach(x => { x.setAttribute("aria-pressed", "false"); x.classList.remove("on"); });
+    body.querySelectorAll(".blk[data-k],.why,.bno").forEach(x => { x.hidden = false; }); a.hidden = true; });
+  // 카드의 산업·기관 유형·단계 칩: 누르면 그 조건으로 목록을 거른다 (다시 누르면 해제)
+  document.getElementById("sigRows").addEventListener("click", e => { const c = e.target.closest(".fl[data-ff]"); if(!c) return;
+    const f = c.dataset.ff, v = c.dataset.fv; let on;
+    if(f === "ityp"){ const g = (IGROUPS.find(x => x[1].includes(v)) || [v])[0];
+      if(SF.ityp.has(v)){ SF.ityp.delete(v); if(!(IGROUPS.find(x => x[0] === g) || [0, []])[1].some(x => SF.ityp.has(x))) SF.grp.delete(g); on = false; }
+      else { SF.grp.add(g); SF.ityp.add(v); on = true; } }
+    else { tog(SF[f], v); on = SF[f].has(v); }
+    again();
+    const n = sigFiltered().length, label = ({sec: "산업", ityp: "기관 유형", typ: "유형"})[f];
+    toast(on ? `${label} ‘${v}’만 보는 중 · ${n}건 (칩을 다시 누르면 해제)` : `${label} ‘${v}’ 필터 해제 · ${n}건`);
+    document.getElementById("sFil").scrollIntoView({block: "start", behavior: "smooth"});
   });
 })();
 document.getElementById("qWatch").addEventListener("input", e => { QW = e.target.value; SHOW.watch = STEP.watch; renderWatch(); });
