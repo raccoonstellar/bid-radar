@@ -27,8 +27,10 @@ BASE  = "https://apis.data.go.kr/1230000/as/ScsbidInfoService"
 DATA  = "docs/data"
 OUT   = f"{DATA}/bidhist.json"
 STATE = f"{DATA}/bidhist_state.json"
+PREC  = f"{DATA}/precedents.json"   # 5년치 선행 사업(구축·ISP·감리·연구 등) 목록 — 투찰자 상세 없이 낙찰 1위만
 
-YEARS_BACK = 3          # 수집 범위(개찰일 기준) — 다년도 과업 대비 3년
+YEARS_BACK = 3          # 투찰자 상세를 받는 범위(개찰일 기준) — 다년도 과업 대비 3년
+LIST_YEARS = 5          # 목록(선행 사업 훑어보기용)을 받는 범위 — 5년. 상세는 받지 않고 개찰 1위만 남긴다
 DAY_CAP    = 950        # 오퍼레이션별 일일 호출 상한 (한도 1,000 — 여유 50)
 RECENT_DAYS = 14        # 최근 2주는 매번 다시 조회 (늦게 올라오는 개찰결과)
 WORKERS    = 6          # 동시 호출 (초당 제한에 걸리면 call() 이 쉬었다 재시도)
@@ -68,6 +70,19 @@ def keep(name, kind="S"):
     if AIW.search(name):    return bool(BUILD.search(name)) and not NOISE.search(name)
     if CC.search(name):     return bool(CC_OK.search(name)) and not CC_NO.search(name)
     return False
+
+# 선행 사업(우리가 입찰하는 건이 아니라 본사업의 앞 단계) — 5년 목록에만 남긴다
+PREC_RX = re.compile(r"ISP|ISMP|정보화 ?전략|마스터 ?플랜|BPR|중장기|기본 ?계획|감리|영향 ?평가|PMO|PMC|사업 ?관리|실증|시범|PoC|파일럿|연구|조사|방안|타당성|컨설팅")
+PREC_HARD = re.compile(r"ISP|ISMP|정보화 ?전략|마스터 ?플랜|BPR|감리|영향 ?평가|PMO|PMC")
+PREC_NO = re.compile(r"급식|수학여행|설치 ?공사|토목|건설사업관리|전기 ?감리|소방|만족도|설문|여론조사|교육과정|캠프|행사|홍보|심리|강사|연수")
+def prec_type(name, kind="S"):
+    """구축 건이 아닌 선행 사업이면 유형(ISP·정보화전략/감리/영향평가/PMO·사업관리/실증·시범/연구·조사), 아니면 None"""
+    if kind != "S" or not PREC_RX.search(name) or PREC_NO.search(name): return None
+    if not (STRONG.search(name) or AIW.search(name) or (CC.search(name) and CC_OK.search(name))): return None
+    try:
+        from build_data import sig_type
+        return sig_type(name, "")[0]
+    except Exception: return "연구·조사"
 
 # ── 상태·한도 ─────────────────────────────────────────────────────────────
 def kst_today(): return (dt.datetime.utcnow() + dt.timedelta(hours=9)).date()
@@ -123,7 +138,7 @@ def call(op, params, quota, tries=6):
 def weeks(today):
     """개찰일 기준 주 단위 구간 [(bgn, end, 완료표시 가능 여부)] — 최신부터"""
     out, e = [], today
-    lim = today.replace(year=today.year - YEARS_BACK)
+    lim = today.replace(year=today.year - LIST_YEARS)
     while e > lim:
         b = e - dt.timedelta(days=6)
         out.append((b.strftime("%Y%m%d") + "0000", e.strftime("%Y%m%d") + "2359", (today - e).days > RECENT_DAYS))
@@ -138,7 +153,7 @@ def money(v):
 def collect_list(notices, state, quota, today, deadline, save):
     done = state.setdefault("weeks", {})
     jobs = [(k, op, kw, w) for k, op, kws in LIST_OPS for kw in kws for w in weeks(today)]
-    jobs = [j for j in jobs if f"{j[0]}|{j[2]}|{j[3][0]}" not in done]
+    jobs = [j for j in jobs if f"v2|{j[0]}|{j[2]}|{j[3][0]}" not in done]
     stat = {"jobs": len(jobs), "ok": 0, "found": 0, "new": 0, "errs": []}
 
     def one(job):
@@ -156,23 +171,29 @@ def collect_list(notices, state, quota, today, deadline, save):
                 stat["found"] += 1
                 nid = f"{x.get('bidNtceNo', '')}-{x.get('bidNtceOrd', '')}"
                 name = x.get("bidNtceNm") or ""
-                if not keep(name, k): continue
+                # ISP·감리·영향평가·PMO 는 공고명에 "구축"이 있어도 선행 사업이다(우리가 입찰하는 건이 아님)
+                hard = k == "S" and PREC_HARD.search(name) and not PREC_NO.search(name)
+                ty = prec_type(name, k) if (hard or not keep(name, k)) else None
+                if ty is None and not keep(name, k): continue
                 w1 = (x.get("opengCorpInfo") or "").split("^")
                 rec = {"id": nid, "no": x.get("bidNtceNo", ""), "ord": x.get("bidNtceOrd", ""), "k": k, "nm": name,
                        "dt": (x.get("opengDt") or "")[:10], "n": money(x.get("prtcptCnum")), "st": x.get("progrsDivCdNm") or "",
                        "dm": x.get("dminsttNm") or "", "nt": x.get("ntceInsttNm") or "",
                        "w": [w1[0], w1[1] if len(w1) > 1 else "", money(w1[3]) if len(w1) > 3 else 0] if w1[0] else None}
+                if ty: rec["ty"] = ty                      # 선행 사업 — 투찰자 상세는 받지 않는다
                 cur = notices.get(nid)
                 if cur is None: notices[nid] = rec; stat["new"] += 1
                 else:
                     # 진행상태·참여 수가 바뀌었으면(재입찰→개찰완료 등) 상세를 다시 받는다
                     if (cur.get("st"), cur.get("n")) != (rec["st"], rec["n"]): cur.pop("b", None)
+                    if not ty: cur.pop("ty", None)
+                    else: cur.pop("b", None)
                     cur.update(rec)
             LOCK.release()
             if not items or got >= total or page >= 10: break
             page += 1
         with LOCK:
-            if w[2]: done[f"{k}|{kw}|{w[0]}"] = 1
+            if w[2]: done[f"v2|{k}|{kw}|{w[0]}"] = 1
             stat["ok"] += 1
             if stat["ok"] % CHECKPOINT == 0: save()
 
@@ -180,7 +201,8 @@ def collect_list(notices, state, quota, today, deadline, save):
     return stat
 
 def collect_detail(notices, quota, deadline, save):
-    todo = [x for x in notices.values() if "b" not in x and x.get("n", 0) > 0]
+    cut = detail_cut(kst_today())
+    todo = [x for x in notices.values() if needs_detail(x, cut)]
     # 우리 투찰 건 → 용역 → 최신 순
     todo.sort(key=lambda x: (0 if PRIORITY.search(x["nm"]) else 1, 0 if x["k"] == "S" else 1, tuple(-ord(c) for c in x.get("dt", ""))))
     stat = {"todo": len(todo), "ok": 0, "errs": []}
@@ -204,18 +226,26 @@ def collect_detail(notices, quota, deadline, save):
     with ThreadPoolExecutor(WORKERS) as ex: list(ex.map(one, todo))
     return stat
 
+def detail_cut(today): return today.replace(year=today.year - YEARS_BACK).isoformat()
+def needs_detail(x, cut):
+    """투찰자 상세를 받을 건: 구축 건(선행 사업 아님) · 최근 3년 · 참여 1곳 이상 · 아직 없음"""
+    return "ty" not in x and "b" not in x and x.get("n", 0) > 0 and (x.get("dt") or "9999") >= cut
+
 def summary(notices):
-    rows = list(notices.values())
+    cut = detail_cut(kst_today())
+    rows = [x for x in notices.values() if "ty" not in x and (x.get("dt") or "9999") >= cut]
     withb = [x for x in rows if "b" in x]
-    pend = [x for x in rows if "b" not in x and x.get("n", 0) > 0]
+    pend = [x for x in rows if needs_detail(x, cut)]
     mine = [x for x in withb if any(b[2] == SELF_BIZNO for b in x["b"])]
     return {"notices": len(rows), "withBidders": len(withb), "pending": len(pend),
             "bidRows": sum(len(x["b"]) for x in withb), "selfBids": len(mine)}
 
 def write(notices, state, today):
-    rows = sorted(notices.values(), key=lambda x: (x.get("dt", ""), x["id"]), reverse=True)
-    lim = today.replace(year=today.year - YEARS_BACK).isoformat()
-    rows = [x for x in rows if (x.get("dt") or "9999") >= lim]          # 3년 지난 건은 버린다
+    every = sorted(notices.values(), key=lambda x: (x.get("dt", ""), x["id"]), reverse=True)
+    lim5 = today.replace(year=today.year - LIST_YEARS).isoformat()
+    every = [x for x in every if (x.get("dt") or "9999") >= lim5]       # 5년 지난 건은 버린다
+    lim = detail_cut(today)
+    rows = [x for x in every if "ty" not in x and (x.get("dt") or "9999") >= lim]   # 투찰 이력 화면용: 구축 건 · 3년
     head = {"generatedAt": today.isoformat(), "builtAt": kst_now(), "range": [lim, today.isoformat()],
             "scope": "공고명 키워드: AI·생성형·인공지능·챗봇·상담·LLM·콜센터 (용역·물품), 개찰일 기준 최근 3년",
             "stats": summary({x["id"]: x for x in rows})}
@@ -223,6 +253,8 @@ def write(notices, state, today):
         from inst_class import classify_inst
         for x in rows:
             g, _t, sec = classify_inst(x.get("dm", "")); x["ig"] = g; x["sc"] = sec
+        for x in every:
+            if "ig" not in x: g, _t, sec = classify_inst(x.get("dm", "")); x["ig"] = g; x["sc"] = sec
     except Exception: pass
     os.makedirs(DATA, exist_ok=True)
     # 공고 1건 = 1줄 (커밋 diff 가 바뀐 건만 잡히게)
@@ -230,15 +262,33 @@ def write(notices, state, today):
         f.write(json.dumps(head, ensure_ascii=False, separators=(",", ":"))[:-1] + ',"notices":[\n')
         f.write(",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in rows))
         f.write("\n]}\n")
+    # 5년 선행 사업 목록 — 구축 건(ty 없음 → "구축·도입")과 선행 사업(ISP·감리·연구 등)을 함께, 상세 없이
+    keys = ("id", "no", "ord", "k", "nm", "dt", "n", "st", "dm", "w", "ig", "sc")
+    ph = {"generatedAt": today.isoformat(), "builtAt": kst_now(), "range": [lim5, today.isoformat()],
+          "listDone": sum(1 for k in state.get("weeks", {}) if k.startswith("v2|")), "listTotal": sum(len(kws) for _k, _op, kws in LIST_OPS) * len(weeks(today)),
+          "count": len(every), "types": {}}
+    for x in every: t = x.get("ty") or "구축·도입"; ph["types"][t] = ph["types"].get(t, 0) + 1
+    with open(PREC, "w", encoding="utf-8") as f:
+        f.write(json.dumps(ph, ensure_ascii=False, separators=(",", ":"))[:-1] + ',"rows":[\n')
+        f.write(",\n".join(json.dumps({**{k: x.get(k) for k in keys}, "ty": x.get("ty") or "구축·도입"}, ensure_ascii=False, separators=(",", ":")) for x in every))
+        f.write("\n]}\n")
     with open(STATE, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+    head["stats"]["precedents"] = len(every)
     return head["stats"]
 
 def main():
     today = kst_today()
     data = load(OUT, {})
     notices = {x["id"]: x for x in data.get("notices", []) if x.get("id")}
+    for x in load(PREC, {}).get("rows", []):            # 5년 목록(3년 밖의 구축 건 + 선행 사업)을 이어받는다
+        if not x.get("id") or x["id"] in notices: continue
+        x = dict(x)
+        if x.get("ty") == "구축·도입": x.pop("ty")
+        notices[x["id"]] = x
     state = load(STATE, {})
+    if any(not k.startswith("v2|") for k in state.get("weeks", {})):     # v1 완료 표시는 버린다(선행 사업 분류 전 기록)
+        state["weeks"] = {k: v for k, v in state["weeks"].items() if k.startswith("v2|")}
     if "--status" in sys.argv:
         print(json.dumps({"stats": summary(notices), "used": state.get("used"), "weeksDone": len(state.get("weeks", {}))}, ensure_ascii=False)); return
     if not KEY: print("G2B_KEY 없음", file=sys.stderr); sys.exit(2)
@@ -269,7 +319,7 @@ def main():
     if time.time() - t0 >= TIME_BUDGET - 5: print("  · 시간 한도 도달 — 남은 건은 다음 실행이 이어받음 (같은 날 다시 돌려도 됨)", file=sys.stderr)
     if quota.dead: print(f"  · 일일 한도 도달: {', '.join(sorted(quota.dead))} — 내일 이어받음", file=sys.stderr)
     print(f"[투찰 이력] 목록 조회 {ls['ok']}/{ls['jobs']}회 · 신규 공고 {ls['new']}건 · 투찰자 목록 {ds['ok']}건 수집 · "
-          f"누적 공고 {st['notices']}건(투찰자 확보 {st['withBidders']} · 대기 {st['pending']}) · 포지큐브 투찰 {st['selfBids']}건")
+          f"누적 공고 {st['notices']}건(투찰자 확보 {st['withBidders']} · 대기 {st['pending']}) · 포지큐브 투찰 {st['selfBids']}건 · 5년 선행 사업 목록 {st.get('precedents', 0)}건")
     if ls["jobs"] and not ls["ok"] and not ds["ok"] and errs: sys.exit(1)
 
 if __name__ == "__main__":

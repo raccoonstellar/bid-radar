@@ -724,6 +724,23 @@ const loadStatus = () => { try { return JSON.parse(localStorage.getItem(STORE_KE
 const saveStatus = m => { try { localStorage.setItem(STORE_KEY, JSON.stringify(m)); } catch {} };
 let STATUS = loadStatus();
 let ROWS = [], RUNS = [], COMPS = [], GATE = {};
+// 5년 선행 사업 목록(data/precedents.json): 개찰 기준, 구축·ISP·감리·영향평가·PMO·연구 등. 수요기관으로 묶어 본다
+let PREC = null, PRECX = null;
+function precOf(inst){
+  if(!PREC || !PREC.rows) return [];
+  if(!PRECX){ PRECX = new Map(); PREC.rows.forEach(x => { const k = String(x.dm || "").replace(/\s+/g, ""); if(!k) return; if(!PRECX.has(k)) PRECX.set(k, []); PRECX.get(k).push(x); });
+    PRECX.forEach(a => a.sort((p, q) => String(q.dt || "").localeCompare(String(p.dt || "")))); }
+  return PRECX.get(String(inst || "").replace(/\s+/g, "")) || [];
+}
+const precMix = a => { const n = {}; a.forEach(x => { n[x.ty || "구축·도입"] = (n[x.ty || "구축·도입"] || 0) + 1; }); return Object.keys(n).sort((p, q) => n[q] - n[p]).map(k => `${k} ${n[k]}`).join(" · "); };
+const precTail = x => `${x.dt || ""} · ${x.ty || "구축·도입"} · ${x.st === "유찰" ? "유찰" : x.w && x.w[0] ? "개찰 1위 " + x.w[0] + (x.w[2] ? " " + won(x.w[2]) : "") : (x.st || "결과 미상")}${x.n ? " · 참여 " + x.n + "곳" : ""}`;
+const precUrl = x => `https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=${encodeURIComponent(x.no || "")}&bidPbancOrd=${encodeURIComponent(x.ord || "000")}`;
+function precBlock(inst, max){
+  const a = precOf(inst); if(!a.length) return PREC ? "" : "";
+  const yrs = a.map(x => String(x.dt || "").slice(0, 4)).filter(Boolean).sort();
+  return `<div class="blk" data-k="prec"><h4>이 기관 지난 5년 사업 <small>${a.length}건 · ${esc(yrs[0])}~${esc(yrs[yrs.length - 1])} · ${esc(precMix(a))}</small></h4><ul>${a.slice(0, max || 10).map(x =>
+    `<li><a class="lnk" href="${esc(precUrl(x))}" target="_blank" rel="noopener" title="나라장터에서 열기">${esc(x.nm)}</a><span class="tl2"> · ${esc(precTail(x))}</span></li>`).join("")}${a.length > (max || 10) ? `<li class="tl2">외 ${a.length - (max || 10)}건 — <a class="jump" href="history.html#notices">투찰 이력에서 전체 보기 →</a></li>` : ""}</ul></div>`;
+}
 let ALLB = [];   // bids.json 전체(마감 임박으로 화면에서 뺀 건 포함) — 흐름 연결·주간 집계용
 // 메모·드롭 사유(g2b_note_v1), 상태 변경 이력(g2b_stlog_v1). g2b_status_v1 형식은 그대로 둔다
 const NOTE_KEY = "g2b_note_v1", LOG_KEY = "g2b_stlog_v1", DROP_WHY = ["실적 미달","공동수급 불가","일정 촉박","수익성","영역 불일치","기타"];
@@ -808,7 +825,7 @@ function jx(){
 function flowSteps(o){
   const X = jx(), S = [];
   const sig = (X.sigByInst.get(instKey(o.inst)) || []).filter(x => x !== o.self);
-  S.push(sig.length ? {l: "선행 사업", on: 1, info: `${sig.length}건 · 최근 ${d10(sig.map(x => x.firstSeen || "").sort().pop())}`, go: "signal", id: o.inst || ""} : {l: "선행 사업", info: "기록 없음"});
+  S.push(sig.length ? {l: "선행 사업", on: 1, info: `${sig.length}건 · 최근 ${d10(sig.map(x => x.firstSeen || "").sort().pop())}`, go: "signal", id: o.inst || ""} : (precOf(o.inst).length ? {l: "선행 사업", on: 1, info: `지난 5년 ${precOf(o.inst).length}건 · 최근 ${String(precOf(o.inst)[0].dt || "").slice(0, 7)}`} : {l: "선행 사업", info: "기록 없음"}));
   S.push(o.pre ? {l: "사전규격", on: 1, info: `공개 ${d10(o.pre.rgst)}`, go: "prespec", id: o.pre.id} : {l: "사전규격", info: "연결 없음"});
   const row = o.row, bo = o.bidObj, close = row ? row.closeDt : bo ? bo.closeDt : "";
   if(row || bo || o.bidId){
@@ -837,7 +854,8 @@ function compInfo(r){
     return {txt: `같은 산업 평균 참여 ${avg}곳 · 단독 응찰 ${Math.round(s.solo / s.n * 100)}%`, short: `같은 산업 평균 참여 ${avg}곳`, title: `${cSec(r)} 산업 낙찰 ${s.n}건 기준(참여 수가 있는 건)`}; }
   return null;
 }
-function instHistory(inst){
+function instHistory(inst){ return instHistory0(inst) + precBlock(inst, 8); }
+function instHistory0(inst){
   const all = jx().compByInst.get(instKey(inst)) || [], cs = all.slice(0, 5);
   if(!cs.length) return "";
   return `<div class="blk"><h4>이 기관 낙찰 이력 <small>최근 ${cs.length}건${all.length > cs.length ? ` / 전체 ${all.length}건` : ""}</small></h4><div class="tw"><table class="mini"><thead><tr><th>개찰일</th><th>사업명</th><th>낙찰사</th><th class="num">금액</th><th class="num">투찰률</th><th class="num">참여</th></tr></thead><tbody>${cs.map(c => { const rt = cRate(c), u = g2bUrl({id: c.id}), v = vendOf(c);
@@ -1060,6 +1078,7 @@ function sigIndex(){
 function instLinks(inst, own){
   const X = sigIndex(), k = ikey(inst);
   const o = k ? {open: X.open.get(k) || [], pre: X.pre.get(k) || [], comp: X.comp.get(k) || [], sig: (X.sig.get(k) || []).filter(x => !own.has(x))} : {open: [], pre: [], comp: [], sig: []};
+  o.prec = precOf(inst); o.inst5 = inst;
   o.any = !!(o.open.length || o.pre.length || o.comp.length || o.sig.length);
   o.lead = !!(o.open.length || o.pre.length || o.comp.length);
   return o;
@@ -1098,7 +1117,8 @@ function linkChips(L){
   return [L.open.length && `<button type="button" class="lk" data-k="open" aria-pressed="false" title="이 기관에서 지금 검토 중인 공고만 펼쳐 보기">이 기관 검토 중 ${L.open.length}</button>`,
     L.pre.length && `<button type="button" class="lk" data-k="pre" aria-pressed="false" title="이 기관의 사전규격만 펼쳐 보기">사전규격 ${L.pre.length}</button>`,
     L.comp.length && `<button type="button" class="lk" data-k="comp" aria-pressed="false" title="${esc("이 기관의 낙찰 기록만 펼쳐 보기" + (vn ? " · 최근 낙찰사 " + vn : ""))}">낙찰 ${L.comp.length}${vn ? ` (${esc(vn)})` : ""}</button>`,
-    L.sig.length && `<button type="button" class="lk" data-k="sig" aria-pressed="false" title="이 기관의 다른 선행 사업만 펼쳐 보기">다른 선행 사업 ${L.sig.length}</button>`].filter(Boolean).join("");
+    L.sig.length && `<button type="button" class="lk" data-k="sig" aria-pressed="false" title="이 기관의 다른 선행 사업만 펼쳐 보기">다른 선행 사업 ${L.sig.length}</button>`,
+    L.prec && L.prec.length && `<button type="button" class="lk" data-k="prec" aria-pressed="false" title="${esc("이 기관이 지난 5년간 개찰한 AI·컨택센터 사업: " + precMix(L.prec))}">5년 이력 ${L.prec.length}</button>`].filter(Boolean).join("");
 }
 function linkBody(L){
   const li = (url, name, tail, go, gid, golabel) => `<li>${url ? `<a class="lnk" href="${esc(url)}" target="_blank" rel="noopener" title="나라장터에서 열기">${esc(name)}</a>` : esc(name)}<span class="tl2"> · ${esc(tail)}</span>${go ? ` <a class="jump" href="#${go}" data-go="${go}" data-gid="${esc(gid)}">${golabel} →</a>` : ""}</li>`;
@@ -1107,7 +1127,8 @@ function linkBody(L){
   return blk("이 기관 검토 중인 공고", L.open, x => li(g2bUrl(x), x.name, `투찰 마감 ${d10(x.closeDt) || "미상"} · ${won(x.amount)} · ${x.score ?? "—"}점`, "review", x.id, "검토 탭에서 보기"), "open") +
     blk("이 기관 사전규격", L.pre, x => li(x.url || `https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=${encodeURIComponent(x.id)}`, x.name, `공개 ${d10(x.rgst)} · ${won(x.amount)}${x.bid ? " · 본공고 등록" : ""}`, "prespec", x.id, "사전규격 탭에서 보기"), "pre") +
     blk("이 기관 낙찰 기록 (최근 3년)", L.comp, x => li(g2bUrl({id: x.id}), x.name, `${x.date || ""} · ${cFailed(x) ? "유찰" : (x.vendor || x.winner || "낙찰사 미상") + " " + won(x.amount)}`, "comp", x.name, "낙찰 탭에서 보기"), "comp") +
-    blk("이 기관의 다른 선행 사업", L.sig, x => li(g2bUrl(x), x.name, `${sTyp(x)} · 수집 ${d10(x.firstSeen)} · ${won(x.amount)}`, "signal", x.name, "이 사업 카드 보기"), "sig");
+    blk("이 기관의 다른 선행 사업", L.sig, x => li(g2bUrl(x), x.name, `${sTyp(x)} · 수집 ${d10(x.firstSeen)} · ${won(x.amount)}`, "signal", x.name, "이 사업 카드 보기"), "sig") +
+    precBlock(L.inst5 || "", 10);
 }
 function sigCard(r){
   const L = sigLinks(r), d = dLeft(r.closeDt), cd = String(r.closeDt || "").slice(0, 10);
@@ -1120,7 +1141,7 @@ function sigCard(r){
       <div class="xbody" hidden>
         ${r.reason ? `<p class="why">${esc(r.reason)}</p>` : ""}
         ${r.bidNo ? `<p class="bno">공고번호 ${esc(r.bidNo)}</p>` : ""}
-        ${L.any ? linkBody(L) : `<p class="cos">같은 수요기관의 검토·사전규격·낙찰·다른 선행 사업 기록이 없습니다.</p>`}
+        ${L.any || L.prec.length ? linkBody(L) : `<p class="cos">같은 수요기관의 검토·사전규격·낙찰·다른 선행 사업·5년 이력이 없습니다.</p>`}
       </div>
     </div>
   </article>`;
@@ -1142,7 +1163,7 @@ function instCard(g){
       <div class="keys">${Object.keys(n).sort((a,b) => tIdx(a)-tIdx(b)).map(k => `<button type="button" class="tl fl" data-t="${tIdx(k)}" data-ff="typ" data-fv="${esc(k)}" aria-pressed="${SF.typ.has(k)}" title="이 유형만 보기 (다시 누르면 해제)">${esc(k)}<b>${n[k]}</b></button>`).join("")}${linkChips(L)}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
       <div class="xbody" hidden>
         <div class="blk"><h4>선행 사업 <small>${g.rows.length}건</small></h4><ul>${g.rows.map(x => `<li>${g2bUrl(x) ? `<a class="lnk" href="${esc(g2bUrl(x))}" target="_blank" rel="noopener">${esc(x.name)}</a>` : esc(x.name)}<span class="tl2"> · ${esc(sTyp(x))} · 수집 ${esc(String(x.firstSeen||"").slice(0,10))} · ${won(x.amount)}${x.sigStage ? " · " + esc(x.sigStage) : ""}</span></li>`).join("")}</ul></div>
-        ${L.any ? linkBody(L) : `<p class="cos">같은 수요기관의 검토·사전규격·낙찰·필터 밖 선행 사업 기록이 없습니다.</p>`}
+        ${L.any || L.prec.length ? linkBody(L) : `<p class="cos">같은 수요기관의 검토·사전규격·낙찰·필터 밖 선행 사업·5년 이력이 없습니다.</p>`}
       </div>
     </div>
   </article>`;
@@ -2055,6 +2076,7 @@ document.getElementById("csvBtn").addEventListener("click", () => {
     try { PRE = await get("data/prespec.json"); } catch { PRE = null; }
     try { BRIEFS = await get("data/briefs.json"); } catch { BRIEFS = {}; }
     try { BF = await get("data/backfill.json"); } catch { BF = null; }
+    try { PREC = await get("data/precedents.json"); } catch { PREC = null; }
     RUNS.sort((a,b) => String(b.date||"").localeCompare(String(a.date||"")));
     COMPS.sort((a,b) => String(b.date||"").localeCompare(String(a.date||"")));
     ALLB = ROWS; NEAR = ROWS.filter(tooLate).length; ROWS = ROWS.filter(r => !tooLate(r));
