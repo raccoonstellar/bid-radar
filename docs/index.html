@@ -449,6 +449,36 @@ button.tl.fl{background:none;padding:0}
 .blk{border-radius:10px;padding:4px 6px;margin-left:-6px;margin-right:-6px}
 .jump{font-size:12px;font-weight:700;color:var(--accent);white-space:nowrap;text-decoration:none;margin-left:2px} .jump:hover{text-decoration:underline}
 .lkall{all:unset;cursor:pointer;font-size:12px;font-weight:700;color:var(--accent);margin-top:2px} .lkall:hover{text-decoration:underline}
+
+/* 전체 검색 — 오른쪽 여백의 버튼과 서랍 */
+#gsBtn{position:fixed;right:18px;top:92px;z-index:40;display:flex;align-items:center;gap:8px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:9px 16px 9px 13px;font:inherit;font-weight:700;font-size:13.5px;cursor:pointer;box-shadow:0 4px 18px rgba(20,25,60,.10)}
+#gsBtn:hover{border-color:var(--accent);color:var(--accent)} #gsBtn kbd{font:inherit;font-size:11px;font-weight:600;color:var(--muted);border:1px solid var(--border);border-radius:6px;padding:0 5px}
+#gsBtn svg{width:16px;height:16px;flex:none}
+#gs{position:fixed;top:0;right:0;bottom:0;width:min(400px,100vw);z-index:50;background:var(--surface);border-left:1px solid var(--border);box-shadow:-12px 0 40px rgba(20,25,60,.14);display:flex;flex-direction:column;transform:translateX(105%);transition:transform .18s ease-out;visibility:hidden}
+#gs.open{transform:none;visibility:visible}
+#gs .gh{display:flex;gap:8px;align-items:center;padding:14px 14px 10px}
+#gs input{flex:1;min-width:0;border:1px solid var(--border);border-radius:999px;padding:10px 16px;font:inherit;font-size:14.5px;background:var(--page);color:var(--text)}
+#gs input:focus{outline:2px solid var(--accent);outline-offset:1px}
+#gs .gx{all:unset;cursor:pointer;width:34px;height:34px;text-align:center;line-height:34px;border-radius:50%;color:var(--muted);font-size:18px} #gs .gx:hover{background:var(--tile2);color:var(--text)} #gs .gx:focus-visible{outline:2px solid var(--accent)}
+#gs .gsum{padding:0 18px 8px;font-size:12.5px;color:var(--muted)}
+#gs .gcats{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}
+#gs .gcats button{border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:3px 11px;font:inherit;font-size:12.5px;font-weight:600;color:var(--muted);cursor:pointer}
+#gs .gcats button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+#gs .gcats button b{margin-left:4px;font-weight:700}
+#gs .gbody{flex:1;overflow-y:auto;padding:0 10px 18px;overscroll-behavior:contain}
+#gs h3{font-size:12.5px;margin:14px 8px 4px;color:var(--muted);font-weight:700;display:flex;justify-content:space-between;align-items:baseline}
+#gs h3 a{font-weight:700;color:var(--accent);text-decoration:none;font-size:12px} #gs h3 a:hover{text-decoration:underline}
+#gs .gi{display:block;padding:8px 10px;border-radius:12px;text-decoration:none;color:var(--text)}
+#gs .gi:hover,#gs .gi:focus-visible{background:var(--accent-soft);outline:none}
+#gs .gi .t{font-size:13.5px;font-weight:600;line-height:1.35;display:block;overflow-wrap:anywhere}
+#gs .gi .m{font-size:12px;color:var(--muted);display:block;margin-top:2px;overflow-wrap:anywhere}
+#gs .gi mark{background:var(--warn-bg);color:inherit;border-radius:3px;padding:0 1px}
+#gs .gmore{all:unset;cursor:pointer;font-size:12px;font-weight:700;color:var(--accent);padding:4px 10px} #gs .gmore:hover{text-decoration:underline}
+#gs .gempty{padding:26px 16px;color:var(--muted);font-size:13.5px;line-height:1.6}
+#gs .gempty b{color:var(--text)}
+@media (min-width:1780px){ #gsBtn{right:26px} }
+@media (max-width:760px){ #gsBtn{top:auto;bottom:18px;right:14px;padding:11px 16px} #gsBtn kbd{display:none} #gs{width:100vw;border-left:0} }
+@media (prefers-reduced-motion:reduce){ #gs{transition:none} }
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--text);color:var(--surface);padding:10px 18px;border-radius:999px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:calc(100vw - 32px);text-align:center}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){.blk.hit{animation:none;background:var(--accent-soft)}#toast{transition:none}}
@@ -681,6 +711,13 @@ tr.vdet .tw{background:var(--surface)}
 </main>
 <footer class="note">본 스크리닝은 공고 요약정보만 본 트리아지다. RFP 원문 정독을 대체하지 않는다. · <a href="index_v1.html">이전 화면(v1) 열기</a></footer>
 
+<button type="button" id="gsBtn" aria-haspopup="dialog" aria-controls="gs" title="검토·사전규격·사전영업·지켜볼 것·낙찰·5년 이력을 한 번에 검색 ( / 또는 Ctrl+K )"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>전체 검색 <kbd>/</kbd></button>
+<aside id="gs" role="dialog" aria-label="전체 검색" aria-hidden="true">
+  <div class="gh"><input type="search" id="gsQ" placeholder="사업명·기관·업체 검색 (띄어 쓰면 모두 포함)" aria-label="전체 검색어" autocomplete="off"><button type="button" class="gx" id="gsX" aria-label="검색 닫기">✕</button></div>
+  <div class="gsum" id="gsSum"></div>
+  <div class="gcats" id="gsCats"></div>
+  <div class="gbody" id="gsBody"></div>
+</aside>
 <script>
 const won = n => !n ? "금액 미표기" : (n >= 1e8 ? (n/1e8).toFixed(n>=1e9?0:2).replace(/\.00$/,"") + "억" : Math.round(n/1e4).toLocaleString() + "만") + "원";
 const parseDt = s => {
@@ -2068,6 +2105,63 @@ document.getElementById("csvBtn").addEventListener("click", () => {
   document.getElementById("toolMsg").textContent = "CSV " + ROWS.length + "건 내보냄";
 });
 
+// ── 전체 검색: 모든 탭의 데이터를 한 번에 찾는다 ──
+(() => {
+  const el = document.getElementById("gs"), q = document.getElementById("gsQ"), body = document.getElementById("gsBody"), sum = document.getElementById("gsSum"), cats = document.getElementById("gsCats"), btn = document.getElementById("gsBtn");
+  const N0 = 6; let only = "", more = {}, lastFocus = null, timer = 0;
+  const lo = s => String(s || "").toLowerCase();
+  const hit = (toks, ...f) => { const h = lo(f.join(" \u0001 ")); return toks.every(t => h.includes(t)); };
+  const mark = (text, toks) => { let out = esc(text); toks.filter(t => t.length > 1 || toks.length === 1).forEach(t => { const e = esc(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); out = out.replace(new RegExp("(" + e + ")(?![^<]*>)", "gi"), "<mark>$1</mark>"); }); return out; };
+  const dd = s => String(s || "").slice(0, 10);
+  const GROUPS = [
+    ["review", "검토", toks => ROWS.filter(r => r.bucket === "OPEN" && hit(toks, r.name, r.inst, r.bidNo, r.id)).map(r => ({t: r.name, m: `${r.inst || ""} · ${won(r.amount)} · 마감 ${dd(r.closeDt) || "미상"} · ${r.score ?? "—"}점`, go: "review", id: r.id}))],
+    ["prespec", "사전규격", toks => (PRE || []).filter(p => hit(toks, p.name, p.inst, p.id)).map(p => ({t: p.name, m: `${p.inst || ""} · ${won(p.amount)} · 공개 ${dd(p.rgst)} · ${p.bid ? "본공고 등록" : "본공고 미등록"}`, go: "prespec", id: p.id}))],
+    ["signal", "사전영업", toks => ROWS.filter(r => r.bucket === "SIGNAL" && hit(toks, r.name, r.inst, r.sigType, r.bidNo)).map(r => ({t: r.name, m: `${r.sigType || "선행 사업"} · ${r.inst || ""} · ${won(r.amount)} · 수집 ${dd(r.firstSeen)}`, go: "signal", id: r.name}))],
+    ["watch", "지켜볼 것", toks => ROWS.filter(r => r.bucket === "WATCH" && hit(toks, r.name, r.inst, r.reason, r.bidNo)).map(r => ({t: r.name, m: `${r.inst || ""} · ${won(r.amount)} · 마감 ${dd(r.closeDt) || "미상"}`, go: "watch", id: r.id}))],
+    ["comp", "낙찰", toks => COMPS.filter(c => hit(toks, c.name, c.inst, vendOf(c), c.id)).map(c => ({t: c.name, m: `${c.date || ""} · ${c.inst || ""} · ${cFailed(c) ? "유찰" : (vendOf(c) || "낙찰사 미상") + " " + won(c.amount)}`, go: "comp", id: c.name}))],
+    ["vendor", "업체", toks => { const m = new Map(); COMPS.forEach(c => { const v = vendOf(c); if(!v || cFailed(c) || !hit(toks, v)) return; const x = m.get(v) || {n: 0, amt: 0, last: ""}; x.n++; x.amt += c.amount || 0; if((c.date || "") > x.last) x.last = c.date || ""; m.set(v, x); });
+      return [...m].sort((a, b) => b[1].n - a[1].n).map(([v, x]) => ({t: v, m: `낙찰 ${x.n}건 · ${won(x.amt)} · 최근 ${x.last}`, href: histLink(v), ext: "투찰 이력"})); }],
+    ["prec", "5년 이력", toks => ((PREC && PREC.rows) || []).filter(x => hit(toks, x.nm, x.dm, x.w && x.w[0], x.no)).map(x => ({t: x.nm, m: `${x.dt || ""} · ${x.ty || "구축·도입"} · ${x.dm || ""}${x.w && x.w[0] ? " · 1위 " + x.w[0] : ""}`, href: precUrl(x), ext: "나라장터", blank: 1}))],
+  ];
+  function run(){
+    const raw = q.value.trim(), toks = lo(raw).split(/\s+/).filter(Boolean);
+    if(!toks.length){ sum.textContent = ""; cats.innerHTML = ""; body.innerHTML = `<div class="gempty"><b>모든 탭을 한 번에 찾습니다.</b><br>사업명, 수요기관, 낙찰 업체, 공고번호로 검색하세요. 띄어 쓰면 모든 단어가 들어간 것만 나옵니다.<br><br>예: <b>챗봇 서울</b> · <b>국민건강보험공단</b> · <b>솔트룩스</b></div>`; return; }
+    const res = GROUPS.map(([k, label, f]) => { let a = []; try { a = f(toks); } catch(e){ a = []; } return {k, label, a}; });
+    const total = res.reduce((n, g) => n + g.a.length, 0);
+    sum.textContent = total ? `‘${raw}’ 검색 결과 ${total.toLocaleString()}건` : "";
+    cats.innerHTML = total ? `<button type="button" data-c="" aria-pressed="${!only}">전체<b>${total.toLocaleString()}</b></button>` + res.filter(g => g.a.length).map(g => `<button type="button" data-c="${g.k}" aria-pressed="${only === g.k}">${g.label}<b>${g.a.length.toLocaleString()}</b></button>`).join("") : "";
+    if(only && !res.find(g => g.k === only && g.a.length)) only = "";
+    if(!total){ body.innerHTML = `<div class="gempty"><b>‘${esc(raw)}’에 맞는 결과가 없습니다.</b><br>단어를 줄이거나 기관명 일부만 넣어 보세요. 낙찰 기록은 최근 3년, 5년 이력은 수집된 범위 안에서만 찾습니다.<br><br><a class="jump" href="${esc(histLink(raw))}">투찰 이력에서 ‘${esc(raw)}’ 업체 찾기 →</a></div>`; return; }
+    body.innerHTML = res.filter(g => g.a.length && (!only || only === g.k)).map(g => { const lim = only === g.k ? 60 : (more[g.k] || N0), tabGo = ["review","prespec","signal","watch","comp"].includes(g.k);
+      return `<section><h3><span>${g.label} ${g.a.length.toLocaleString()}건</span>${tabGo ? `<a href="#${g.k}" data-gsall="${g.k}">탭에서 모두 보기 →</a>` : ""}</h3>` +
+        g.a.slice(0, lim).map(x => x.href ? `<a class="gi" href="${esc(x.href)}"${x.blank ? ' target="_blank" rel="noopener"' : ""}><span class="t">${mark(x.t, toks)}</span><span class="m">${mark(x.m, toks)} · ${esc(x.ext)} ↗</span></a>`
+          : `<a class="gi" href="#${x.go}" data-gsgo="${x.go}" data-gsid="${esc(x.id)}"><span class="t">${mark(x.t, toks)}</span><span class="m">${mark(x.m, toks)}</span></a>`).join("") +
+        (g.a.length > lim ? `<button type="button" class="gmore" data-gsmore="${g.k}">${g.label} ${(g.a.length - lim).toLocaleString()}건 더 보기</button>` : "") + `</section>`; }).join("");
+  }
+  const open = () => { if(el.classList.contains("open")){ q.focus(); q.select(); return; } lastFocus = document.activeElement; el.classList.add("open"); el.setAttribute("aria-hidden", "false"); btn.setAttribute("aria-expanded", "true"); run(); setTimeout(() => { q.focus(); q.select(); }, 30); };
+  const close = () => { if(!el.classList.contains("open")) return; el.classList.remove("open"); el.setAttribute("aria-hidden", "true"); btn.setAttribute("aria-expanded", "false"); if(lastFocus && lastFocus.focus) lastFocus.focus(); };
+  const wide = () => window.innerWidth >= 1780;      // 아주 넓은 화면에서는 이동 후에도 서랍을 열어 둔다
+  btn.addEventListener("click", open);
+  if(new URLSearchParams(location.search).has("search")) setTimeout(open, 400);   // 투찰 이력 페이지의 "전체 검색" 버튼에서 넘어온 경우
+  document.getElementById("gsX").addEventListener("click", close);
+  q.addEventListener("input", () => { clearTimeout(timer); more = {}; timer = setTimeout(run, 120); });
+  cats.addEventListener("click", e => { const b = e.target.closest("button[data-c]"); if(!b) return; only = b.dataset.c; run(); body.scrollTop = 0; });
+  body.addEventListener("click", e => {
+    const m = e.target.closest("[data-gsmore]"); if(m){ more[m.dataset.gsmore] = (more[m.dataset.gsmore] || N0) + 20; run(); return; }
+    const all = e.target.closest("a[data-gsall]"); if(all){ e.preventDefault(); const k = all.dataset.gsall, v = q.value.trim(); if(!wide()) close();
+      if(k === "signal" || k === "comp") goTo(k, v);
+      else { location.hash = "#" + k; setTimeout(() => { const inp = document.getElementById({review: "q", prespec: "qPre", watch: "qWatch"}[k]); if(inp){ inp.value = v; inp.dispatchEvent(new Event("input", {bubbles: true})); } }, 60); }
+      return; }
+    const a = e.target.closest("a[data-gsgo]"); if(a){ e.preventDefault(); if(!wide()) close(); goTo(a.dataset.gsgo, a.dataset.gsid); }
+  });
+  document.addEventListener("keydown", e => {
+    const typing = /^(INPUT|TEXTAREA|SELECT)$/.test((e.target.tagName || "")) || e.target.isContentEditable;
+    if((e.key === "k" || e.key === "K") && (e.ctrlKey || e.metaKey)){ e.preventDefault(); open(); }
+    else if(e.key === "/" && !typing && !e.ctrlKey && !e.metaKey && !e.altKey){ e.preventDefault(); open(); }
+    else if(e.key === "Escape" && el.classList.contains("open")){ e.preventDefault(); close(); }
+  });
+  document.addEventListener("click", e => { if(el.classList.contains("open") && !wide() && !e.target.closest("#gs") && !e.target.closest("#gsBtn")) close(); }, true);
+})();
 (async () => {
   const get = async p => { const r = await fetch(p + "?t=" + Date.now(), {cache: "no-store"}); if(!r.ok) throw new Error(p); return r.json(); };
   try {
@@ -2088,5 +2182,6 @@ document.getElementById("csvBtn").addEventListener("click", () => {
   }
 })();
 </script>
+
 
 </body></html>

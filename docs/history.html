@@ -1123,5 +1123,7 @@ fetch('data/bidhist.json?d='+ymd()).then(function(res){
 }).catch(function(){showEmpty();});
 })();
 </script>
+<style>#gsBtn{position:fixed;right:18px;top:92px;z-index:40;display:flex;align-items:center;gap:8px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:9px 16px 9px 13px;font-weight:700;font-size:13.5px;text-decoration:none;box-shadow:0 4px 18px rgba(20,25,60,.10)}#gsBtn:hover{border-color:var(--accent);color:var(--accent)}#gsBtn svg{width:16px;height:16px;flex:none}@media (max-width:760px){#gsBtn{top:auto;bottom:18px;right:14px;padding:11px 16px}}</style>
+<a id="gsBtn" href="index.html?search=1" title="검토·사전규격·사전영업·지켜볼 것·낙찰·5년 이력을 한 번에 검색"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>전체 검색</a>
 </body>
 </html>
