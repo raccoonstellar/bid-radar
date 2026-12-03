@@ -32,7 +32,7 @@ PREC  = f"{DATA}/precedents.json"   # 5년치 선행 사업(구축·ISP·감리�
 YEARS_BACK = 3          # 투찰자 상세를 받는 범위(개찰일 기준) — 다년도 과업 대비 3년
 LIST_YEARS = 5          # 목록(선행 사업 훑어보기용)을 받는 범위 — 5년. 상세는 받지 않고 개찰 1위만 남긴다
 DAY_CAP    = 950        # 오퍼레이션별 일일 호출 상한 (한도 1,000 — 여유 50)
-RECENT_DAYS = 14        # 최근 2주는 매번 다시 조회 (늦게 올라오는 개찰결과)
+RECENT_DAYS = 60        # 최근 60일은 매번 다시 조회 — 협상계약은 개찰 직후 금액이 비어 있다가 나중에 채워진다
 WORKERS    = 6          # 동시 호출 (초당 제한에 걸리면 call() 이 쉬었다 재시도)
 # 한 번 실행 전체 최대 시간(초). 루틴의 명령 1회 제한(10분) 안에 끝나야 한다. run_daily.sh 안에서는 BIDHIST_BUDGET 로 짧게 돌리고,
 # 루틴이 별도 명령으로 한 번 더 돌려(기본 8.5분) 그날 한도(오퍼레이션별 950회)를 채운다.
@@ -186,6 +186,7 @@ def collect_list(notices, state, quota, today, deadline, save):
                 else:
                     # 진행상태·참여 수가 바뀌었으면(재입찰→개찰완료 등) 상세를 다시 받는다
                     if (cur.get("st"), cur.get("n")) != (rec["st"], rec["n"]): cur.pop("b", None)
+                    if (cur.get("w") or [0, 0, 0])[2] != (rec.get("w") or [0, 0, 0])[2]: cur.pop("b", None)   # 1위 금액이 새로 공개됨 → 투찰자 금액도 다시 받는다
                     if not ty: cur.pop("ty", None)
                     else: cur.pop("b", None)
                     cur.update(rec)
@@ -204,7 +205,7 @@ def collect_detail(notices, quota, deadline, save):
     cut = detail_cut(kst_today())
     todo = [x for x in notices.values() if needs_detail(x, cut)]
     # 우리 투찰 건 → 용역 → 최신 순
-    todo.sort(key=lambda x: (0 if PRIORITY.search(x["nm"]) else 1, 0 if x["k"] == "S" else 1, tuple(-ord(c) for c in x.get("dt", ""))))
+    todo.sort(key=lambda x: (1 if "b" in x else 0, 0 if PRIORITY.search(x["nm"]) else 1, 0 if x["k"] == "S" else 1, tuple(-ord(c) for c in x.get("dt", ""))))
     stat = {"todo": len(todo), "ok": 0, "errs": []}
 
     def one(x):
@@ -219,7 +220,7 @@ def collect_detail(notices, quota, deadline, save):
                  i.get("rmrk") or "", i.get("techEvlVal") or "", i.get("bidPrceEvlVal") or "", i.get("totalEvlAmtVal") or "", i.get("bidprcrt") or ""]
                 for i in items if (i.get("rbidNo") or "000") == last]
         with LOCK:
-            x["b"] = rows
+            x["b"] = rows; x["bf"] = kst_today().isoformat()
             stat["ok"] += 1
             if stat["ok"] % CHECKPOINT == 0: save()
 
@@ -229,7 +230,12 @@ def collect_detail(notices, quota, deadline, save):
 def detail_cut(today): return today.replace(year=today.year - YEARS_BACK).isoformat()
 def needs_detail(x, cut):
     """투찰자 상세를 받을 건: 구축 건(선행 사업 아님) · 최근 3년 · 참여 1곳 이상 · 아직 없음"""
-    return "ty" not in x and "b" not in x and x.get("n", 0) > 0 and (x.get("dt") or "9999") >= cut
+    if "ty" in x or x.get("n", 0) <= 0 or (x.get("dt") or "9999") < cut: return False
+    if "b" not in x: return True
+    # 금액이 비어 있는 최근 건은 7일마다 다시 받는다(협상계약은 가격 개찰이 늦다). 90일이 지나면 그대로 둔다
+    t = kst_today()
+    return (any(not r[3] for r in x["b"]) and (x.get("dt") or "") >= (t - dt.timedelta(days=90)).isoformat()
+            and (x.get("bf") or "") <= (t - dt.timedelta(days=7)).isoformat())
 
 def summary(notices):
     cut = detail_cut(kst_today())

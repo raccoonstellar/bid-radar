@@ -42,6 +42,7 @@ KEEP_DAYS = 365 * 3  # 개찰일 기준 보관기간 (3년 — 다년도 과업�
 # 진행 위치는 docs/data/backfill.json 에 기록 (coveredFrom = 이 날짜부터 오늘까지는 수집 완료)
 BACKFILL_RANGES = int(os.environ.get("BACKFILL_RANGES", "20"))   # 하루 13구간 ≈ 300회 호출 → 39구간을 3일에
 BACKFILL = f"{DATA}/backfill.json"
+AWARDS = f"{DATA}/awards.json"     # 투찰 이력 공고의 최종 낙찰 결과 (history.html 이 읽음)
 from inst_class import classify_inst
 PARTNER = re.compile(r"콜센터.*(운영|위탁)|상담센터.*(운영|위탁)|BPO|고객센터 운영")
 
@@ -150,6 +151,8 @@ def main():
     start = today - dt.timedelta(days=KEEP_DAYS)
     try: bf = json.load(open(BACKFILL, encoding="utf-8"))
     except Exception: bf = {}
+    if bf.get("awardsPass") != 1:      # awards.json 도입(26-12-03): 이미 지나온 구간도 낙찰 결과를 남기려면 한 번 다시 훑는다
+        bf = {"awardsPass": 1, "coveredFrom": (today - dt.timedelta(days=14)).isoformat()}
     if not bf.get("coveredFrom"):
         dates = [c["date"] for c in comps if c.get("date")]
         bf["coveredFrom"] = min(dates) if dates else (today - dt.timedelta(days=14)).isoformat()
@@ -175,6 +178,12 @@ def main():
     seen = {c["id"] for c in comps}
     try: est = {b.get("bidNo") or str(b["id"]).rsplit("-",1)[0]: b.get("amount") for b in json.load(open(f"{DATA}/bids.json", encoding="utf-8"))}
     except Exception: est = {}
+    # 투찰 이력 화면용 낙찰 결과(awards.json): 공고번호 → 최종 낙찰사·낙찰금액·낙찰률·일자
+    try: awards = json.load(open(AWARDS, encoding="utf-8")).get("awards", {})
+    except Exception: awards = {}
+    hist_nos = set()
+    try: hist_nos = {r.get("no") for r in json.load(open(f"{DATA}/precedents.json", encoding="utf-8")).get("rows", []) if r.get("no")}
+    except Exception: pass
     def ingest(items, kind):
         """응답 항목 → comps 추가. 추가 건수 반환"""
         n = 0
@@ -183,6 +192,14 @@ def main():
             # 입찰공고와 같은 필터 통과 건만 (OPEN 이 됐을 사업 = 우리가 경쟁했을 사업). 감리·연구(SIGNAL)·노이즈는 제외
             no = str(pick(it, F["no"])); ord_ = str(pick(it, F["ord"]) or "000")
             cid = f"{no}-{ord_}"
+            if no in hist_nos:                       # 투찰 이력·5년 목록에 있는 공고면 필터와 무관하게 낙찰 결과를 남긴다
+                a_ = money(pick(it, F["amount"])); w_ = str(pick(it, F["winner"])); r_ = pick(it, F["rate"])
+                try: r_ = round(float(str(r_).replace("%", "")), 2) if r_ != "" else None
+                except Exception: r_ = None
+                d_ = re.sub(r"\D", "", str(pick(it, F["date"])))[:8]
+                if a_ or w_:
+                    awards[no] = {"w": w_, "a": a_, "r": r_, "d": f"{d_[:4]}-{d_[4:6]}-{d_[6:]}" if len(d_) == 8 else "",
+                                  "b": money(pick(it, F["budget"])) or 0, "ord": ord_}
             if cid in seen: continue
             amt = money(pick(it, F["amount"])); budget = money(pick(it, F["budget"])) or money(est.get(no) or 0)
             b_, reason_, score_, *_ = _sg.classify({"bidNtceNm": name, "presmptPrce": budget or amt, "dminsttNm": pick(it, F["inst"])}, kind, today)
@@ -231,6 +248,10 @@ def main():
                    "complete": covered <= start, "rangesLeft": left, "updatedOn": today.isoformat()})
         json.dump(bf, open(BACKFILL, "w", encoding="utf-8"), ensure_ascii=False)
         print(f"[소급] {covered} 까지 수집 · 목표 {start} · " + ("완료" if covered <= start else f"남은 구간 {left}개 (약 {-(-left // BACKFILL_RANGES)}일)") + f" · 이번 실행 API 호출 {FETCH['calls']}회")
+    try:
+        json.dump({"generatedAt": today.isoformat(), "count": len(awards), "awards": awards}, open(AWARDS, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+        print(f"  · 투찰 이력 공고의 낙찰 결과 {len(awards)}건 (awards.json)")
+    except Exception as e: print(f"  ! awards.json 저장 실패 {e}", file=sys.stderr)
     # 보관: 개찰일 기준 최근 KEEP_DAYS일 롤링 (날짜 없는 건은 수집일 기준)
     cutoff = (today - dt.timedelta(days=KEEP_DAYS)).isoformat()
     comps = [c for c in comps if (c.get("date") or c.get("fetchedOn") or "") >= cutoff]

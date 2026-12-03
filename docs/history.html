@@ -489,6 +489,19 @@ function noticeNameCell(n){
   return h('td',{class:'nm'},h('span',{class:'caret','aria-hidden':'true',text:'▶'}),
     h('a',{href:g2bHref(n),target:'_blank',rel:'noopener',title:'나라장터에서 열기 ('+n.no+'-'+n.ord+')',text:n.nm||n.no||'(공고명 없음)'}));
 }
+/* 최종 낙찰 결과(data/awards.json: 공고번호 → 낙찰사·낙찰금액·낙찰률·일자·사업기간). 개찰 1위와 다를 수 있다 */
+var AW={};
+function awardOf(n){return AW[n.no||String(n.id||'').split('-')[0]]||null;}
+function awardCell(n){
+  var a=awardOf(n);
+  if(!a)return h('td',{class:'muted',title:'낙찰 결과 미수집 — 매일 수집 때 채워집니다',text:'–'});
+  var sub=[];
+  if(a.r!=null&&a.r!=='')sub.push('낙찰률 '+Number(a.r).toFixed(1)+'%');
+  if(a.d)sub.push(a.d);
+  return h('td',null,h('span',{class:'em'},money(a.a||null)),a.w?h('span',{class:'sub2',text:a.w}):null,
+    sub.length?h('span',{class:'sub2',text:sub.join(' · ')}):null,
+    a.p?h('span',{class:'sub2',title:'계약 기간',text:'사업기간 '+a.p}):null);
+}
 function firstCell(n){
   if(!n.first)return h('td',{class:'muted',text:'–'});
   return h('td',null,coLink(n.first.key,n.first.name),h('span',{class:'sub2'},money(n.first.amt)));
@@ -612,12 +625,12 @@ function renderCompany(key,hint){
   main.appendChild(h('p',{class:'tnote',text:'괴리율 = (투찰가 − 개찰 1위 금액) ÷ 개찰 1위 금액. 본인이 1위인 건은 평균에서 제외합니다.'}));
 
   main.appendChild(card('투찰 이력','개찰일 최신순 · 행을 누르면 전체 투찰자 목록',pagedTable({
-    cols:[{t:'개찰일'},{t:'공고명'},{t:'수요기관'},{t:'참여',r:1},{t:'개찰 1위'},{t:'내 투찰가',r:1},{t:'괴리율',r:1},{t:'순위',r:1},{t:'비고'}],
+    cols:[{t:'개찰일'},{t:'공고명'},{t:'수요기관'},{t:'참여',r:1},{t:'개찰 1위'},{t:'낙찰 결과'},{t:'내 투찰가',r:1},{t:'괴리율',r:1},{t:'순위',r:1},{t:'비고'}],
     rows:c.entries,
     rowFn:function(e){
       var n=e.n,b=e.b;
       var tr=h('tr',null,h('td',{class:'nw',text:n.dt||'–'}),noticeNameCell(n),h('td',{class:'ag',text:n.dm||'–'}),
-        h('td',{class:'r',text:n.n==null?'–':fmtInt(n.n)}),firstCell(n),h('td',{class:'r em'},money(b.amt)),
+        h('td',{class:'r',text:n.n==null?'–':fmtInt(n.n)}),firstCell(n),awardCell(n),h('td',{class:'r em'},money(b.amt)),
         h('td',{class:'r'},b.isFirst?h('span',{class:'badge gold',text:'1위'}):devEl(b.ratio==null?null:b.ratio-1)),
         h('td',{class:'r'},rankEl(b.rank)),h('td',null,noteTag(b.note)));
       tr._detail=function(){return bidderDetail(n,c.key);};
@@ -784,7 +797,7 @@ function renderNotices(){
   }
   main.appendChild(h('div',{class:'bar'},seg,h('div',{class:'grow'},q),sel('nSc','산업',D.secList,ui.nSc,function(v){ui.nSc=v;}),sel('nIg','기관 대분류',D.igList,ui.nIg,function(v){ui.nIg=v;}),cnt));
   main.appendChild(body);
-  var cols=[{t:'개찰일',sort:'dt'},{t:'공고명'},{t:'수요기관'},{t:'구분'},{t:'참여',r:1,sort:'n'},{t:'개찰 1위'},{t:'상태'}];
+  var cols=[{t:'개찰일',sort:'dt'},{t:'공고명'},{t:'수요기관'},{t:'구분'},{t:'참여',r:1,sort:'n'},{t:'개찰 1위'},{t:'낙찰 결과'},{t:'상태'}];
   function draw(){
     var nq=norm(ui.nQ),co=cutoff(ui.nMonths),d=ui.nDir;
     var rows=D.notices.filter(function(n){return (!co||n.dt>=co)&&(!nq||n.q.indexOf(nq)>=0)&&(!ui.nSc||n.sc===ui.nSc)&&(!ui.nIg||n.ig===ui.nIg);});
@@ -799,7 +812,7 @@ function renderNotices(){
       rowFn:function(n){
         var tr=h('tr',null,h('td',{class:'nw',text:n.dt||'–'}),noticeNameCell(n),
           h('td',{class:'ag'},n.dm||'–',n.org&&n.org!==n.dm?h('span',{class:'sub2',text:'공고: '+n.org}):null),
-          h('td',{class:'nw',text:n.k||'–'}),h('td',{class:'r',text:n.n==null?'–':fmtInt(n.n)}),firstCell(n),
+          h('td',{class:'nw',text:n.k||'–'}),h('td',{class:'r',text:n.n==null?'–':fmtInt(n.n)}),firstCell(n),awardCell(n),
           h('td',{class:'nw'},n.st?h('span',{class:'tag',text:n.st}):null,n.bids?null:h('span',{class:'sub2',text:'투찰자 미수집'})));
         tr._detail=function(){return bidderDetail(n,HOME);};
         return tr;
@@ -1119,7 +1132,10 @@ fetch('data/bidhist.json?d='+ymd()).then(function(res){
   return res.json();
 }).then(function(raw){
   if(!raw||typeof raw!=='object'||!Array.isArray(raw.notices)||!raw.notices.length)throw new Error('empty');
-  showData(raw);
+  return fetch('data/awards.json?d='+ymd()).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}).then(function(aw){
+    if(aw&&aw.awards&&typeof aw.awards==='object')AW=aw.awards;
+    showData(raw);
+  });
 }).catch(function(){showEmpty();});
 })();
 </script>
