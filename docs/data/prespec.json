@@ -80,84 +80,6 @@
 "sector":"행정·민원"
 },
 {
-"id":"R26BD00286939",
-"name":"ISTANS 인공지능 챗봇 구축 사업",
-"inst":"산업연구원",
-"order":"산업연구원",
-"amount":100000000,
-"rgst":"2026-10-19 16:45",
-"opnClse":"2026-10-24 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"곽진",
-"tel":"",
-"dlvr":"2026-12-22 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-19 16:45",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00286939",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00286939&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":15,
-"keywords":[
-"챗봇",
-"인공지능"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-20",
-"bid":null,
-"instGroup":"연구",
-"instType":"연구기관·과학기술원",
-"sector":"과학기술·ICT"
-},
-{
-"id":"R26BD00287674",
-"name":"(동의대학교 산학협력단) 2026학년도 동의대학교 AI부트캠프 소프트웨어(AI Agent 개발 솔루션) 플랫폼 구축 및 운영지원",
-"inst":"동의대학교 산학협력단",
-"order":"동의대학교 산학협력단",
-"amount":120000000,
-"rgst":"2026-10-20 17:00",
-"opnClse":"2026-10-27 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"서지웅",
-"tel":"051-890-2402",
-"dlvr":"2027-02-28 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-20 17:00",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00287674",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00287674&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00287674&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":15,
-"keywords":[
-"Agent",
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-21",
-"bid":null,
-"instGroup":"교육",
-"instType":"대학·산학협력단",
-"sector":"교육"
-},
-{
 "id":"R26BD00295377",
 "name":"헬프데스크 AI 상담지원시스템 구축 사업",
 "inst":"인천국제공항공사",
@@ -314,97 +236,6 @@
 "sector":"행정·민원"
 },
 {
-"id":"R26BD00294185",
-"name":"온라인 AX 수준진단 솔루션 개발 용역",
-"inst":"(재)구미전자정보기술원",
-"order":"조달청 대구지방조달청",
-"amount":201830000,
-"rgst":"2026-11-03 14:24",
-"opnClse":"2026-11-08 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"박현민",
-"tel":"070-4056-7986",
-"dlvr":"",
-"dlvrDays":90,
-"div":"일반용역",
-"chg":"2026-11-03 14:24",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00294185",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294185&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":13,
-"keywords":[
-"AX"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-04",
-"bid":{
-"id":"R26BK01836048-000",
-"no":"R26BK01836048",
-"ord":"000",
-"name":"온라인 AX 수준진단 솔루션 개발 용역",
-"closeDt":"2026-12-11 10:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01836048&bidPbancOrd=000",
-"how":"name",
-"inPipeline":true,
-"foundOn":"2026-12-02"
-},
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"과학기술·ICT"
-},
-{
-"id":"R26BD00296427",
-"name":"AX 디바이스 AI 모델 검증 플랫폼 구축 용역",
-"inst":"특수법인 한국전파진흥협회",
-"order":"특수법인 한국전파진흥협회",
-"amount":200000000,
-"rgst":"2026-11-06 17:29",
-"opnClse":"2026-11-11 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"곽현수",
-"tel":"02-317-6119",
-"dlvr":"2026-12-31 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-11-06 17:29",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00296427",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296427&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296427&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296427&fileType=BFDTL&fileSeq=3",
-"name":"사전규격 첨부 3"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":13,
-"keywords":[
-"AX",
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-07",
-"bid":null,
-"instGroup":"민간",
-"instType":"협회·조합",
-"sector":"과학기술·ICT"
-},
-{
 "id":"R26BD00301614",
 "name":"제주대학교 생성형 AI 멀티 LLM 플랫폼 이용권 및 크래딧 구입",
 "inst":"제주대학교 디지털정보처",
@@ -443,98 +274,6 @@
 "sector":"교육"
 },
 {
-"id":"R26BD00301516",
-"name":"지능형 분석 기반 사비도성 유적정보 통합 데이터베이스 구축 용역",
-"inst":"재단법인 백제문화재단",
-"order":"재단법인 백제문화재단",
-"amount":150000000,
-"rgst":"2026-11-17 17:05",
-"opnClse":"2026-11-22 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"김유태",
-"tel":"041-835-2721",
-"dlvr":"",
-"dlvrDays":150,
-"div":"일반용역",
-"chg":"2026-11-17 17:05",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00301516",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00301516&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00301516&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00301516&fileType=BFDTL&fileSeq=3",
-"name":"사전규격 첨부 3"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":13,
-"keywords":[
-"지능형"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-18",
-"bid":{
-"id":"R26BK01848574-000",
-"no":"R26BK01848574",
-"ord":"000",
-"name":"지능형 분석 기반 사비도성 유적정보 통합 데이터베이스 구축 용역",
-"closeDt":"2026-12-14 12:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848574&bidPbancOrd=000",
-"how":"name",
-"inPipeline":true,
-"foundOn":"2026-12-02"
-},
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"문화·관광·체육"
-},
-{
-"id":"R26BD00304375",
-"name":"제주 넙치양식 AX전환을 위한 AI지능형 양식실증 및 레트로핏 RAS 거점조성사업 실시설계 용역(양식시스템)",
-"inst":"어업회사법인 해온바다 주식회사",
-"order":"어업회사법인 해온바다 주식회사",
-"amount":554405000,
-"rgst":"2026-11-20 22:20",
-"opnClse":"2026-11-23 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"강민주",
-"tel":"",
-"dlvr":"",
-"dlvrDays":45,
-"div":"기술용역",
-"chg":"2026-11-23 09:05",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00304375",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00304375&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":13,
-"keywords":[
-"지능형",
-"AX",
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-21",
-"bid":null,
-"instGroup":"민간",
-"instType":"민간기업",
-"sector":"민간(업종 미상)"
-},
-{
 "id":"R26BD00305052",
 "name":"AI 기반 LMS 및 스마트자기관리시스템 통합플랫폼 구축 사업",
 "inst":"한성대학교",
@@ -570,349 +309,6 @@
 "instGroup":"교육",
 "instType":"대학·산학협력단",
 "sector":"교육"
-},
-{
-"id":"R26BD00305363",
-"name":"(2026/27 EIPP 카자흐스탄) 전력공급 안정화를 위한 지능형 스마트그리드 구축 마스터플랜 수립",
-"inst":"한국수출입은행",
-"order":"한국수출입은행",
-"amount":383685337,
-"rgst":"2026-11-24 14:00",
-"opnClse":"2026-11-27 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"이건영",
-"tel":"",
-"dlvr":"2027-08-31 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-11-24 14:00",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00305363",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00305363&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00305363&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00305363&fileType=BFDTL&fileSeq=3",
-"name":"사전규격 첨부 3"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":13,
-"keywords":[
-"지능형"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-24",
-"bid":{
-"id":"R26BK01859198-000",
-"no":"R26BK01859198",
-"ord":"000",
-"name":"(2026/27 EIPP 카자흐스탄) 전력공급 안정화를 위한 지능형 스마트그리드 구축 마스터플랜 수립",
-"closeDt":"2026-12-15 17:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859198&bidPbancOrd=000",
-"how":"name",
-"inPipeline":true,
-"foundOn":"2026-12-02"
-},
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"금융·보험"
-},
-{
-"id":"R26BD00287609",
-"name":"이화여자대학교 지능형학생지원시스템 E-벗 기능 개선",
-"inst":"이화여자대학교",
-"order":"이화여자대학교",
-"amount":100000000,
-"rgst":"2026-10-20 16:19",
-"opnClse":"2026-10-25 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"임희진",
-"tel":"",
-"dlvr":"2027-01-31 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-20 16:19",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00287609",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00287609&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"기존 구축사 존재 추정(F2)",
-"score":12,
-"keywords":[
-"지능형"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-21",
-"bid":null,
-"instGroup":"교육",
-"instType":"대학·산학협력단",
-"sector":"교육"
-},
-{
-"id":"R26BD00300891",
-"name":"「지역거점 AX 혁신 기술개발 사업」 AX 혁신 R&D센터 구축 설계 용역",
-"inst":"재단법인 대구디지털혁신진흥원(지역거점 AX혁신 기술개발 사업단)",
-"order":"재단법인 대구디지털혁신진흥원(지역거점 AX혁신 기술개발 사업단)",
-"amount":704000000,
-"rgst":"2026-11-16 14:44",
-"opnClse":"2026-11-19 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"장지해",
-"tel":"053-219-3745",
-"dlvr":"",
-"dlvrDays":120,
-"div":"기술용역",
-"chg":"2026-11-16 14:44",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00300891",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300891&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300891&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":12,
-"keywords":[
-"AX"
-],
-"position":"단독 가능 — 실적요건 50% 기준이면 통과, 100%면 컨소 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-17",
-"bid":{
-"id":"R26BK01839783-000",
-"no":"R26BK01839783",
-"ord":"000",
-"name":"「지역거점 AX 혁신 기술개발 사업」 AX 혁신 R&D센터 구축 설계 용역",
-"closeDt":"2026-12-11 15:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839783&bidPbancOrd=000",
-"how":"name",
-"inPipeline":true,
-"foundOn":"2026-12-02"
-},
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"기타"
-},
-{
-"id":"R26BD00286820",
-"name":"CES2027 KOREA-M.AX Alliance 공동관 운영 용역",
-"inst":"한국로봇산업진흥원",
-"order":"한국로봇산업진흥원",
-"amount":149856870,
-"rgst":"2026-10-19 15:42",
-"opnClse":"2026-10-22 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"류주리",
-"tel":"",
-"dlvr":"2027-02-28 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-19 15:42",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00286820",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00286820&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00286820&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00286820&fileType=BFDTL&fileSeq=3",
-"name":"사전규격 첨부 3"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":11,
-"keywords":[
-"AX"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-20",
-"bid":null,
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"산업·기업지원"
-},
-{
-"id":"R26BD00286868",
-"name":"CES 2027 KOREA-M.AX ALLIANCE 공동관 조성·운영",
-"inst":"한국산업기술기획평가원",
-"order":"한국산업기술기획평가원",
-"amount":295000000,
-"rgst":"2026-10-19 17:06",
-"opnClse":"2026-10-22 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"김주영",
-"tel":"053-718-8745",
-"dlvr":"2027-02-28 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-19 17:06",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00286868",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00286868&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00286868&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":11,
-"keywords":[
-"AX"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-20",
-"bid":null,
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"산업·기업지원"
-},
-{
-"id":"R26BD00287517",
-"name":"지능형 무역투자 플랫폼 구축",
-"inst":"대한무역투자진흥공사",
-"order":"조달청 서울지방조달청",
-"amount":20790905200,
-"rgst":"2026-10-20 15:17",
-"opnClse":"2026-10-26 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"장기순",
-"tel":"02-590-8884",
-"dlvr":"2028-09-30 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-20 15:28",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00287517",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00287517&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":11,
-"keywords":[
-"지능형"
-],
-"position":"대형사 컨소 구성사 — 대표사 수배 필요 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-21",
-"bid":null,
-"instGroup":"공공기관",
-"instType":"공기업·공단",
-"sector":"산업·기업지원"
-},
-{
-"id":"R26BD00287576",
-"name":"첨단 AI 기반 디지털의료기기 신속제품화 지원사업(AX-Sprint 300) - 디지털의료기기 신속 인허가를 위한 임상시험 수탁(CRO) 용역 (RS-SWALLOW · RS-SLEEP)",
-"inst":"주식회사 알에스리햅",
-"order":"주식회사 알에스리햅",
-"amount":211042700,
-"rgst":"2026-10-20 16:14",
-"opnClse":"2026-10-25 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"이혜원",
-"tel":"",
-"dlvr":"2027-05-31 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-20 16:14",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00287576",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00287576&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":11,
-"keywords":[
-"AX",
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-21",
-"bid":{
-"id":"R26BK01790885-000",
-"no":"R26BK01790885",
-"ord":"000",
-"name":"첨단 AI 기반 디지털의료기기 신속제품화 지원사업(AX-Sprint 300) - 디지털의료기기 신속 인허가를 위한 임상시험 수탁(CRO) 용역 (RS-SWALLOW · RS-SLEEP)",
-"closeDt":"2026-12-07 10:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01790885&bidPbancOrd=000",
-"how":"name",
-"inPipeline":false,
-"foundOn":"2026-12-02"
-},
-"instGroup":"민간",
-"instType":"민간기업",
-"sector":"민간(업종 미상)"
-},
-{
-"id":"R26BD00287685",
-"name":"2026년 지역AX R&D 사업 성과 분석 용역",
-"inst":"정보통신산업진흥원",
-"order":"조달청 충북지방조달청",
-"amount":151595000,
-"rgst":"2026-10-20 17:04",
-"opnClse":"2026-10-25 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"송화원",
-"tel":"070-4056-8572",
-"dlvr":"2027-02-28 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-20 17:04",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00287685",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00287685&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":11,
-"keywords":[
-"AX"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-21",
-"bid":null,
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"과학기술·ICT"
 },
 {
 "id":"R26BD00296252",
@@ -1023,163 +419,6 @@
 "sector":"교육"
 },
 {
-"id":"R26BD00307108",
-"name":"AI 콜봇 고도화 사업",
-"inst":"한국장학재단",
-"order":"한국장학재단",
-"amount":801000000,
-"rgst":"2026-11-26 13:32",
-"opnClse":"2026-12-01 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"장인오",
-"tel":"053-238-2501",
-"dlvr":"",
-"dlvrDays":195,
-"div":"일반용역",
-"chg":"2026-11-26 13:32",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00307108",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00307108&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00307108&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"기존 구축사 존재 추정(F2)",
-"score":11,
-"keywords":[
-"콜봇",
-"AI"
-],
-"position":"단독 가능 — 실적요건 50% 기준이면 통과, 100%면 컨소 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-27",
-"bid":null,
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"교육"
-},
-{
-"id":"R26BD00286460",
-"name":"피지컬AI 실증단지 구축사업 공공건축 기획용역",
-"inst":"재단법인 전북테크노파크",
-"order":"조달청 전북지방조달청",
-"amount":138005413,
-"rgst":"2026-10-19 09:30",
-"opnClse":"2026-10-22 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"이성우",
-"tel":"070-4056-8923",
-"dlvr":"",
-"dlvrDays":120,
-"div":"기술용역",
-"chg":"2026-10-19 14:34",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00286460",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00286460&fileType=BFDTL&fileSeq=3",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00286460&fileType=BFDTL&fileSeq=4",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-20",
-"bid":null,
-"instGroup":"지자체",
-"instType":"지자체 출연·지방공기업",
-"sector":"산업·기업지원"
-},
-{
-"id":"R26BD00287014",
-"name":"AI기반 조사 데이터 구조화 및 분석 기술 개발",
-"inst":"기후에너지환경부 국립생물자원관",
-"order":"조달청 인천지방조달청",
-"amount":200822400,
-"rgst":"2026-10-19 17:28",
-"opnClse":"2026-10-24 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"이민정",
-"tel":"070-4056-7870",
-"dlvr":"",
-"dlvrDays":180,
-"div":"일반용역",
-"chg":"2026-10-19 17:28",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00287014",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00287014&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-20",
-"bid":null,
-"instGroup":"정부",
-"instType":"중앙행정기관",
-"sector":"에너지·환경"
-},
-{
-"id":"R26BD00287650",
-"name":"경북 학생평가 전환을 위한 AI  기반 서·논술형 평가지원시스템 도입 및 운영",
-"inst":"경상북도교육청",
-"order":"조달청 대구지방조달청",
-"amount":504521000,
-"rgst":"2026-10-20 16:43",
-"opnClse":"2026-10-25 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"구현영",
-"tel":"070-4056-7992",
-"dlvr":"",
-"dlvrDays":395,
-"div":"일반용역",
-"chg":"2026-10-20 16:43",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00287650",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00287650&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00287650&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-21",
-"bid":null,
-"instGroup":"교육",
-"instType":"교육청·학교",
-"sector":"교육"
-},
-{
 "id":"R26BD00288102",
 "name":"국회 업무용 AI 음성 기록 앱 개발 사업(통합발주)",
 "inst":"국회 국회사무처",
@@ -1214,56 +453,6 @@
 "instGroup":"미분류",
 "instType":"미분류",
 "sector":"미분류"
-},
-{
-"id":"R26BD00288778",
-"name":"AI기반 수중물체 탐지체계 개발을 위한 수중타겟 실해역 설치 및 측면주사소나를 이용한 학습용 수중음향 데이터 취득 용역",
-"inst":"한국해양과학기술원 부설 선박해양플랜트연구소",
-"order":"조달청",
-"amount":332818000,
-"rgst":"2026-10-22 12:28",
-"opnClse":"2026-10-27 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"정지혜",
-"tel":"070-4056-7426",
-"dlvr":"2027-12-30 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-22 12:28",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00288778",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00288778&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00288778&fileType=BFDTL&fileSeq=3",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-23",
-"bid":{
-"id":"R26BK01850957-000",
-"no":"R26BK01850957",
-"ord":"000",
-"name":"AI기반 수중물체 탐지체계 개발을 위한 수중타겟 실해역 설치 및 측면주사소나를 이용한 학습용 수중음향 데이터 취득 용역",
-"closeDt":"2026-12-08 10:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01850957&bidPbancOrd=000",
-"how":"name",
-"inPipeline":false,
-"foundOn":"2026-12-02"
-},
-"instGroup":"연구",
-"instType":"연구기관·과학기술원",
-"sector":"농림·해양수산"
 },
 {
 "id":"R26BD00289804",
@@ -1445,52 +634,6 @@
 "sector":"의료·보건·복지"
 },
 {
-"id":"R26BD00293288",
-"name":"국민인공지능서비스혁신추진단 온프레미스SW 개발 환경 구성 용역",
-"inst":"과학기술정보통신부",
-"order":"조달청 대전지방조달청",
-"amount":165712040,
-"rgst":"2026-11-02 09:59",
-"opnClse":"2026-11-07 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"박수경",
-"tel":"070-4056-8383",
-"dlvr":"",
-"dlvrDays":30,
-"div":"일반용역",
-"chg":"2026-11-02 09:59",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00293288",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00293288&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"인공지능"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-03",
-"bid":{
-"id":"R26BK01855842-000",
-"no":"R26BK01855842",
-"ord":"000",
-"name":"국민인공지능서비스혁신추진단 온프레미스SW 개발 환경 구성 용역",
-"closeDt":"2026-12-16 10:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855842&bidPbancOrd=000",
-"how":"name",
-"inPipeline":true,
-"foundOn":"2026-12-02"
-},
-"instGroup":"정부",
-"instType":"중앙행정기관",
-"sector":"과학기술·ICT"
-},
-{
 "id":"R26BD00294478",
 "name":"AI 기반 완전자율형 스마트양식 제어 플랫폼 개발",
 "inst":"전북특별자치도",
@@ -1567,203 +710,6 @@
 "sector":"교육"
 },
 {
-"id":"R26BD00298774",
-"name":"방과후 AI 강사 인증·관리 기능 개발",
-"inst":"한국과학창의재단",
-"order":"한국과학창의재단",
-"amount":499000000,
-"rgst":"2026-11-11 18:40",
-"opnClse":"2026-11-14 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"이원표",
-"tel":"",
-"dlvr":"2027-05-31 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-11-11 18:49",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00298774",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00298774&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00298774&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-12",
-"bid":null,
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"교육"
-},
-{
-"id":"R26BD00300221",
-"name":"AI 기반 식품정보시스템 통합 구축(1차) 사업관리(PMO) 용역",
-"inst":"식품의약품안전처",
-"order":"조달청 충북지방조달청",
-"amount":170753840,
-"rgst":"2026-11-13 16:20",
-"opnClse":"2026-11-18 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"윤재용",
-"tel":"070-4056-8570",
-"dlvr":"2027-12-31 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-11-13 16:20",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00300221",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300221&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-14",
-"bid":null,
-"instGroup":"정부",
-"instType":"중앙행정기관",
-"sector":"의료·보건·복지"
-},
-{
-"id":"R26BD00300370",
-"name":"AI 데이터 기반 R&D 정보 분석·매칭 및 산학연협력 체계 구축을 위한「개방형 산학연 공유플랫폼 OCEAN+」기능 개발",
-"inst":"한국해양대학교 산학협력단",
-"order":"한국해양대학교 산학협력단",
-"amount":104000000,
-"rgst":"2026-11-13 18:44",
-"opnClse":"2026-11-18 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"오윤정",
-"tel":"051-410-5286",
-"dlvr":"",
-"dlvrDays":70,
-"div":"일반용역",
-"chg":"2026-11-13 18:44",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00300370",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300370&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300370&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300370&fileType=BFDTL&fileSeq=3",
-"name":"사전규격 첨부 3"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-14",
-"bid":null,
-"instGroup":"교육",
-"instType":"대학·산학협력단",
-"sector":"교육"
-},
-{
-"id":"R26BD00300685",
-"name":"온디바이스 형태의 AI 의사결정체계 개발 실증 사업",
-"inst":"국방부 국군재정관리단",
-"order":"국방부 국군재정관리단",
-"amount":600000000,
-"rgst":"2026-11-16 10:56",
-"opnClse":"2026-11-18 00:00",
-"bidNos":[],
-"sw":"N",
-"ofcl":"",
-"tel":"",
-"dlvr":"",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00300685",
-"files":[],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-17",
-"bid":null,
-"instGroup":"정부",
-"instType":"중앙행정기관",
-"sector":"국방·치안·안전"
-},
-{
-"id":"R26BD00301333",
-"name":"국민인공지능서비스혁신추진단 온프레미스SW 개발 환경 구성 용역",
-"inst":"과학기술정보통신부",
-"order":"조달청 대전지방조달청",
-"amount":165712040,
-"rgst":"2026-11-17 09:34",
-"opnClse":"2026-11-22 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"박수경",
-"tel":"070-4056-8383",
-"dlvr":"",
-"dlvrDays":30,
-"div":"일반용역",
-"chg":"2026-11-17 09:34",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00301333",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00301333&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"인공지능"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-18",
-"bid":{
-"id":"R26BK01855842-000",
-"no":"R26BK01855842",
-"ord":"000",
-"name":"국민인공지능서비스혁신추진단 온프레미스SW 개발 환경 구성 용역",
-"closeDt":"2026-12-16 10:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855842&bidPbancOrd=000",
-"how":"name",
-"inPipeline":true,
-"foundOn":"2026-12-02"
-},
-"instGroup":"정부",
-"instType":"중앙행정기관",
-"sector":"과학기술·ICT"
-},
-{
 "id":"R26BD00300498",
 "name":"천안시 AI기반 화재대응 솔루션 개발 용역",
 "inst":"충청남도 천안시",
@@ -1804,52 +750,6 @@
 "sector":"행정·민원"
 },
 {
-"id":"R26BD00302193",
-"name":"뿌리산업 AI 디지털 플랫폼 구축을 위한 멀티테넌트 산업데이터 운영 플랫폼 공급 및 통합 포털연동 규격 구축",
-"inst":"한국생산기술연구원",
-"order":"한국생산기술연구원",
-"amount":200000000,
-"rgst":"2026-11-18 10:38",
-"opnClse":"2026-11-23 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"이승옥",
-"tel":"041-589-8547",
-"dlvr":"",
-"dlvrDays":90,
-"div":"일반용역",
-"chg":"2026-11-18 10:38",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00302193",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00302193&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-19",
-"bid":{
-"id":"R26BK01858677-000",
-"no":"R26BK01858677",
-"ord":"000",
-"name":"뿌리산업 AI 디지털 플랫폼 구축을 위한 멀티테넌트 산업데이터 운영 플랫폼 공급 및 통합 포털연동 규격 구축",
-"closeDt":"2026-12-07 12:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858677&bidPbancOrd=000",
-"how":"name",
-"inPipeline":false,
-"foundOn":"2026-12-02"
-},
-"instGroup":"연구",
-"instType":"연구기관·과학기술원",
-"sector":"과학기술·ICT"
-},
-{
 "id":"R26BD00303108",
 "name":"미래교원 역량 강화를 위한 ｢AI 마이크로티칭 랩｣ 1단계 구축 사업",
 "inst":"부산대학교",
@@ -1870,50 +770,6 @@
 {
 "url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00303108&fileType=BFDTL&fileSeq=1",
 "name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-20",
-"bid":null,
-"instGroup":"교육",
-"instType":"대학·산학협력단",
-"sector":"교육"
-},
-{
-"id":"R26BD00303179",
-"name":"[K-Health 국민의료 AI서비스 사업] 거점병원 통합 CDW 구축을 위한 임상 데이터 마이그레이션",
-"inst":"조선대학교병원",
-"order":"조선대학교병원",
-"amount":300000000,
-"rgst":"2026-11-19 15:15",
-"opnClse":"2026-11-24 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"임강인",
-"tel":"062-220-3335",
-"dlvr":"",
-"dlvrDays":240,
-"div":"일반용역",
-"chg":"2026-11-19 15:15",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00303179",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00303179&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00303179&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00303179&fileType=BFDTL&fileSeq=3",
-"name":"사전규격 첨부 3"
 }
 ],
 "bucket":"OPEN",
@@ -1964,50 +820,6 @@
 "instGroup":"교육",
 "instType":"교육청·학교",
 "sector":"교육"
-},
-{
-"id":"R26BD00307514",
-"name":"공단형 AI 플랫폼 구축",
-"inst":"주택관리공단(주)",
-"order":"주택관리공단(주)",
-"amount":198000000,
-"rgst":"2026-11-26 18:02",
-"opnClse":"2026-12-01 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"고경만",
-"tel":"055-923-3053",
-"dlvr":"",
-"dlvrDays":30,
-"div":"일반용역",
-"chg":"2026-11-26 18:02",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00307514",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00307514&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00307514&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00307514&fileType=BFDTL&fileSeq=3",
-"name":"사전규격 첨부 3"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-27",
-"bid":null,
-"instGroup":"민간",
-"instType":"민간기업",
-"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BD00308492",
@@ -2080,5 +892,1045 @@
 "instGroup":"교육",
 "instType":"대학·산학협력단",
 "sector":"교육"
+},
+{
+"id":"R26BD00299166",
+"name":"한림대학교 글로컬 사업 관련 전공 특화 H-LLM 기반 AI 교육서비스 연계 적용 구축 용역 업체 선정",
+"inst":"한림대학교",
+"order":"한림대학교",
+"amount":230000000,
+"rgst":"2026-11-12 14:20",
+"opnClse":"2026-11-17 23:59",
+"bidNos":[
+"R26BK01826759"
+],
+"sw":"N",
+"ofcl":"문희성",
+"tel":"033-248-1171",
+"dlvr":"",
+"dlvrDays":60,
+"div":"일반용역",
+"chg":"2026-11-12 14:20",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00299166",
+"files":[],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":15,
+"keywords":[
+"LLM",
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-05",
+"bid":{
+"id":"R26BK01826759-000",
+"no":"R26BK01826759",
+"ord":"000",
+"name":"",
+"closeDt":"",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01826759&bidPbancOrd=000",
+"how":"api",
+"inPipeline":false,
+"foundOn":"2026-12-05"
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
+},
+{
+"id":"R26BD00294185",
+"name":"온라인 AX 수준진단 솔루션 개발 용역",
+"inst":"(재)구미전자정보기술원",
+"order":"조달청 대구지방조달청",
+"amount":201830000,
+"rgst":"2026-11-03 14:24",
+"opnClse":"2026-11-08 23:59",
+"bidNos":[],
+"sw":"Y",
+"ofcl":"박현민",
+"tel":"070-4056-7986",
+"dlvr":"",
+"dlvrDays":90,
+"div":"일반용역",
+"chg":"2026-11-03 14:24",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00294185",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294185&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":13,
+"keywords":[
+"AX"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-04",
+"bid":{
+"id":"R26BK01836048-000",
+"no":"R26BK01836048",
+"ord":"000",
+"name":"온라인 AX 수준진단 솔루션 개발 용역",
+"closeDt":"2026-12-11 10:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01836048&bidPbancOrd=000",
+"how":"name",
+"inPipeline":true,
+"foundOn":"2026-12-02"
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT"
+},
+{
+"id":"R26BD00296427",
+"name":"AX 디바이스 AI 모델 검증 플랫폼 구축 용역",
+"inst":"특수법인 한국전파진흥협회",
+"order":"특수법인 한국전파진흥협회",
+"amount":200000000,
+"rgst":"2026-11-06 17:29",
+"opnClse":"2026-11-11 23:59",
+"bidNos":[
+"R26BK01815779",
+"R26BK01847979"
+],
+"sw":"N",
+"ofcl":"곽현수",
+"tel":"02-317-6119",
+"dlvr":"2026-12-31 00:00",
+"dlvrDays":0,
+"div":"일반용역",
+"chg":"2026-11-06 17:29",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00296427",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296427&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296427&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 2"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296427&fileType=BFDTL&fileSeq=3",
+"name":"사전규격 첨부 3"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":13,
+"keywords":[
+"AX",
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-07",
+"bid":{
+"id":"R26BK01847979-000",
+"no":"R26BK01847979",
+"ord":"000",
+"name":"",
+"closeDt":"",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847979&bidPbancOrd=000",
+"how":"api",
+"inPipeline":false,
+"foundOn":"2026-12-05"
+},
+"instGroup":"민간",
+"instType":"협회·조합",
+"sector":"과학기술·ICT"
+},
+{
+"id":"R26BD00300986",
+"name":"레미콘 D-MES 구축 및 AX 품질정보 Platform 개발",
+"inst":"한국표준협회",
+"order":"한국표준협회",
+"amount":300000000,
+"rgst":"2026-11-16 15:52",
+"opnClse":"2026-11-21 23:59",
+"bidNos":[
+"R26BK01833281"
+],
+"sw":"N",
+"ofcl":"홍종은",
+"tel":"",
+"dlvr":"",
+"dlvrDays":150,
+"div":"일반용역",
+"chg":"2026-11-16 15:52",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00300986",
+"files":[],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":13,
+"keywords":[
+"AX"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-05",
+"bid":{
+"id":"R26BK01833281-000",
+"no":"R26BK01833281",
+"ord":"000",
+"name":"",
+"closeDt":"",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01833281&bidPbancOrd=000",
+"how":"api",
+"inPipeline":false,
+"foundOn":"2026-12-05"
+},
+"instGroup":"민간",
+"instType":"협회·조합",
+"sector":"기타"
+},
+{
+"id":"R26BD00301516",
+"name":"지능형 분석 기반 사비도성 유적정보 통합 데이터베이스 구축 용역",
+"inst":"재단법인 백제문화재단",
+"order":"재단법인 백제문화재단",
+"amount":150000000,
+"rgst":"2026-11-17 17:05",
+"opnClse":"2026-11-22 23:59",
+"bidNos":[
+"R26BK01848574"
+],
+"sw":"Y",
+"ofcl":"김유태",
+"tel":"041-835-2721",
+"dlvr":"",
+"dlvrDays":150,
+"div":"일반용역",
+"chg":"2026-11-17 17:05",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00301516",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00301516&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00301516&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 2"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00301516&fileType=BFDTL&fileSeq=3",
+"name":"사전규격 첨부 3"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":13,
+"keywords":[
+"지능형"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-18",
+"bid":{
+"id":"R26BK01848574-000",
+"no":"R26BK01848574",
+"ord":"000",
+"name":"지능형 분석 기반 사비도성 유적정보 통합 데이터베이스 구축 용역",
+"closeDt":"2026-12-14 12:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848574&bidPbancOrd=000",
+"how":"api",
+"inPipeline":true,
+"foundOn":"2026-12-02"
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"문화·관광·체육"
+},
+{
+"id":"R26BD00304375",
+"name":"제주 넙치양식 AX전환을 위한 AI지능형 양식실증 및 레트로핏 RAS 거점조성사업 실시설계 용역(양식시스템)",
+"inst":"어업회사법인 해온바다 주식회사",
+"order":"어업회사법인 해온바다 주식회사",
+"amount":554405000,
+"rgst":"2026-11-20 22:20",
+"opnClse":"2026-11-23 23:59",
+"bidNos":[],
+"sw":"N",
+"ofcl":"강민주",
+"tel":"",
+"dlvr":"",
+"dlvrDays":45,
+"div":"기술용역",
+"chg":"2026-11-23 09:05",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00304375",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00304375&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":13,
+"keywords":[
+"지능형",
+"AX",
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-21",
+"bid":{
+"id":"R26BK01881611-000",
+"no":"R26BK01881611",
+"ord":"000",
+"name":"제주 넙치양식 AX전환을 위한 AI지능형 양식실증 및 레트로핏 RAS 거점조성사업 실시설계 용역(양식시스템)",
+"closeDt":"2026-12-14 17:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881611&bidPbancOrd=000",
+"how":"bfspec",
+"inPipeline":true,
+"foundOn":"2026-12-05"
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
+},
+{
+"id":"R26BD00305363",
+"name":"(2026/27 EIPP 카자흐스탄) 전력공급 안정화를 위한 지능형 스마트그리드 구축 마스터플랜 수립",
+"inst":"한국수출입은행",
+"order":"한국수출입은행",
+"amount":383685337,
+"rgst":"2026-11-24 14:00",
+"opnClse":"2026-11-27 23:59",
+"bidNos":[],
+"sw":"N",
+"ofcl":"이건영",
+"tel":"",
+"dlvr":"2027-08-31 00:00",
+"dlvrDays":0,
+"div":"일반용역",
+"chg":"2026-11-24 14:00",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00305363",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00305363&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00305363&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 2"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00305363&fileType=BFDTL&fileSeq=3",
+"name":"사전규격 첨부 3"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":13,
+"keywords":[
+"지능형"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-24",
+"bid":{
+"id":"R26BK01859198-000",
+"no":"R26BK01859198",
+"ord":"000",
+"name":"(2026/27 EIPP 카자흐스탄) 전력공급 안정화를 위한 지능형 스마트그리드 구축 마스터플랜 수립",
+"closeDt":"2026-12-15 17:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859198&bidPbancOrd=000",
+"how":"name",
+"inPipeline":true,
+"foundOn":"2026-12-02"
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"금융·보험"
+},
+{
+"id":"R26BD00300891",
+"name":"「지역거점 AX 혁신 기술개발 사업」 AX 혁신 R&D센터 구축 설계 용역",
+"inst":"재단법인 대구디지털혁신진흥원(지역거점 AX혁신 기술개발 사업단)",
+"order":"재단법인 대구디지털혁신진흥원(지역거점 AX혁신 기술개발 사업단)",
+"amount":704000000,
+"rgst":"2026-11-16 14:44",
+"opnClse":"2026-11-19 23:59",
+"bidNos":[
+"R26BK01839783"
+],
+"sw":"N",
+"ofcl":"장지해",
+"tel":"053-219-3745",
+"dlvr":"",
+"dlvrDays":120,
+"div":"기술용역",
+"chg":"2026-11-16 14:44",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00300891",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300891&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300891&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 2"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":12,
+"keywords":[
+"AX"
+],
+"position":"단독 가능 — 실적요건 50% 기준이면 통과, 100%면 컨소 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-17",
+"bid":{
+"id":"R26BK01839783-000",
+"no":"R26BK01839783",
+"ord":"000",
+"name":"「지역거점 AX 혁신 기술개발 사업」 AX 혁신 R&D센터 구축 설계 용역",
+"closeDt":"2026-12-11 15:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839783&bidPbancOrd=000",
+"how":"api",
+"inPipeline":false,
+"foundOn":"2026-12-02"
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"기타"
+},
+{
+"id":"R26BD00307108",
+"name":"AI 콜봇 고도화 사업",
+"inst":"한국장학재단",
+"order":"한국장학재단",
+"amount":801000000,
+"rgst":"2026-11-26 13:32",
+"opnClse":"2026-12-01 23:59",
+"bidNos":[],
+"sw":"Y",
+"ofcl":"장인오",
+"tel":"053-238-2501",
+"dlvr":"",
+"dlvrDays":195,
+"div":"일반용역",
+"chg":"2026-11-26 13:32",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00307108",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00307108&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00307108&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 2"
+}
+],
+"bucket":"OPEN",
+"reason":"기존 구축사 존재 추정(F2)",
+"score":11,
+"keywords":[
+"콜봇",
+"AI"
+],
+"position":"단독 가능 — 실적요건 50% 기준이면 통과, 100%면 컨소 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-27",
+"bid":{
+"id":"R26BK01878193-000",
+"no":"R26BK01878193",
+"ord":"000",
+"name":"AI 콜봇 고도화 사업",
+"closeDt":"2027-01-13 11:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878193&bidPbancOrd=000",
+"how":"bfspec",
+"inPipeline":true,
+"foundOn":"2026-12-05"
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교육"
+},
+{
+"id":"R26BD00288778",
+"name":"AI기반 수중물체 탐지체계 개발을 위한 수중타겟 실해역 설치 및 측면주사소나를 이용한 학습용 수중음향 데이터 취득 용역",
+"inst":"한국해양과학기술원 부설 선박해양플랜트연구소",
+"order":"조달청",
+"amount":332818000,
+"rgst":"2026-10-22 12:28",
+"opnClse":"2026-10-27 23:59",
+"bidNos":[],
+"sw":"N",
+"ofcl":"정지혜",
+"tel":"070-4056-7426",
+"dlvr":"2027-12-30 00:00",
+"dlvrDays":0,
+"div":"일반용역",
+"chg":"2026-10-22 12:28",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00288778",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00288778&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 1"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00288778&fileType=BFDTL&fileSeq=3",
+"name":"사전규격 첨부 2"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-10-23",
+"bid":{
+"id":"R26BK01850957-000",
+"no":"R26BK01850957",
+"ord":"000",
+"name":"AI기반 수중물체 탐지체계 개발을 위한 수중타겟 실해역 설치 및 측면주사소나를 이용한 학습용 수중음향 데이터 취득 용역",
+"closeDt":"2026-12-08 10:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01850957&bidPbancOrd=000",
+"how":"name",
+"inPipeline":false,
+"foundOn":"2026-12-02"
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"농림·해양수산"
+},
+{
+"id":"R26BD00293288",
+"name":"국민인공지능서비스혁신추진단 온프레미스SW 개발 환경 구성 용역",
+"inst":"과학기술정보통신부",
+"order":"조달청 대전지방조달청",
+"amount":165712040,
+"rgst":"2026-11-02 09:59",
+"opnClse":"2026-11-07 23:59",
+"bidNos":[],
+"sw":"Y",
+"ofcl":"박수경",
+"tel":"070-4056-8383",
+"dlvr":"",
+"dlvrDays":30,
+"div":"일반용역",
+"chg":"2026-11-02 09:59",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00293288",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00293288&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"인공지능"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-03",
+"bid":{
+"id":"R26BK01855842-000",
+"no":"R26BK01855842",
+"ord":"000",
+"name":"국민인공지능서비스혁신추진단 온프레미스SW 개발 환경 구성 용역",
+"closeDt":"2026-12-16 10:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855842&bidPbancOrd=000",
+"how":"name",
+"inPipeline":true,
+"foundOn":"2026-12-02"
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"과학기술·ICT"
+},
+{
+"id":"R26BD00298774",
+"name":"방과후 AI 강사 인증·관리 기능 개발",
+"inst":"한국과학창의재단",
+"order":"한국과학창의재단",
+"amount":499000000,
+"rgst":"2026-11-11 18:40",
+"opnClse":"2026-11-14 23:59",
+"bidNos":[
+"R26BK01830825"
+],
+"sw":"Y",
+"ofcl":"이원표",
+"tel":"",
+"dlvr":"2027-05-31 00:00",
+"dlvrDays":0,
+"div":"일반용역",
+"chg":"2026-11-11 18:49",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00298774",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00298774&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00298774&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 2"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-12",
+"bid":{
+"id":"R26BK01830825-000",
+"no":"R26BK01830825",
+"ord":"000",
+"name":"",
+"closeDt":"",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01830825&bidPbancOrd=000",
+"how":"api",
+"inPipeline":false,
+"foundOn":"2026-12-05"
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교육"
+},
+{
+"id":"R26BD00299150",
+"name":"한림대학교 글로컬 사업 관련 AI 교수 시스템 구축 용역 업체 선정",
+"inst":"한림대학교",
+"order":"한림대학교",
+"amount":200000000,
+"rgst":"2026-11-12 14:10",
+"opnClse":"2026-11-17 23:59",
+"bidNos":[
+"R26BK01826708"
+],
+"sw":"N",
+"ofcl":"문희성",
+"tel":"033-248-1171",
+"dlvr":"",
+"dlvrDays":180,
+"div":"일반용역",
+"chg":"2026-11-12 14:10",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00299150",
+"files":[],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-05",
+"bid":{
+"id":"R26BK01826708-000",
+"no":"R26BK01826708",
+"ord":"000",
+"name":"",
+"closeDt":"",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01826708&bidPbancOrd=000",
+"how":"api",
+"inPipeline":false,
+"foundOn":"2026-12-05"
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
+},
+{
+"id":"R26BD00299198",
+"name":"한림대학교 글로컬 사업 관련 AI 네이티브 대학 학습관리플랫폼 구축 용역 업체 선정",
+"inst":"한림대학교",
+"order":"한림대학교",
+"amount":500000000,
+"rgst":"2026-11-12 14:35",
+"opnClse":"2026-11-17 23:59",
+"bidNos":[
+"R26BK01826851"
+],
+"sw":"N",
+"ofcl":"문희성",
+"tel":"033-248-1171",
+"dlvr":"",
+"dlvrDays":240,
+"div":"일반용역",
+"chg":"2026-11-12 14:35",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00299198",
+"files":[],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-05",
+"bid":{
+"id":"R26BK01826851-001",
+"no":"R26BK01826851",
+"ord":"001",
+"name":"한림대학교 글로컬 사업 관련 AI 네이티브 대학 학습관리플랫폼 구축 용역 업체 선정",
+"closeDt":"2027-01-11 10:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01826851&bidPbancOrd=001",
+"how":"api",
+"inPipeline":true,
+"foundOn":"2026-12-05"
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
+},
+{
+"id":"R26BD00300221",
+"name":"AI 기반 식품정보시스템 통합 구축(1차) 사업관리(PMO) 용역",
+"inst":"식품의약품안전처",
+"order":"조달청 충북지방조달청",
+"amount":170753840,
+"rgst":"2026-11-13 16:20",
+"opnClse":"2026-11-18 23:59",
+"bidNos":[
+"R26BK01873354"
+],
+"sw":"Y",
+"ofcl":"윤재용",
+"tel":"070-4056-8570",
+"dlvr":"2027-12-31 00:00",
+"dlvrDays":0,
+"div":"일반용역",
+"chg":"2026-11-13 16:20",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00300221",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300221&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-14",
+"bid":{
+"id":"R26BK01873354-000",
+"no":"R26BK01873354",
+"ord":"000",
+"name":"AI 기반 식품정보시스템 통합 구축(1차) 사업관리(PMO) 용역",
+"closeDt":"2026-12-15 10:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873354&bidPbancOrd=000",
+"how":"api",
+"inPipeline":true,
+"foundOn":"2026-12-05"
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"의료·보건·복지"
+},
+{
+"id":"R26BD00300370",
+"name":"AI 데이터 기반 R&D 정보 분석·매칭 및 산학연협력 체계 구축을 위한「개방형 산학연 공유플랫폼 OCEAN+」기능 개발",
+"inst":"한국해양대학교 산학협력단",
+"order":"한국해양대학교 산학협력단",
+"amount":104000000,
+"rgst":"2026-11-13 18:44",
+"opnClse":"2026-11-18 23:59",
+"bidNos":[
+"R26BK01867163"
+],
+"sw":"N",
+"ofcl":"오윤정",
+"tel":"051-410-5286",
+"dlvr":"",
+"dlvrDays":70,
+"div":"일반용역",
+"chg":"2026-11-13 18:44",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00300370",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300370&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300370&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 2"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300370&fileType=BFDTL&fileSeq=3",
+"name":"사전규격 첨부 3"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-14",
+"bid":{
+"id":"R26BK01867163-000",
+"no":"R26BK01867163",
+"ord":"000",
+"name":"",
+"closeDt":"",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867163&bidPbancOrd=000",
+"how":"api",
+"inPipeline":false,
+"foundOn":"2026-12-05"
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
+},
+{
+"id":"R26BD00300685",
+"name":"온디바이스 형태의 AI 의사결정체계 개발 실증 사업",
+"inst":"국방부 국군재정관리단",
+"order":"국방부 국군재정관리단",
+"amount":600000000,
+"rgst":"2026-11-16 10:56",
+"opnClse":"2026-11-18 00:00",
+"bidNos":[
+"R26BK01866360",
+"R26BK01851228"
+],
+"sw":"N",
+"ofcl":"",
+"tel":"",
+"dlvr":"",
+"dlvrDays":0,
+"div":"일반용역",
+"chg":"",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00300685",
+"files":[],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-17",
+"bid":{
+"id":"R26BK01851228-000",
+"no":"R26BK01851228",
+"ord":"000",
+"name":"",
+"closeDt":"",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01851228&bidPbancOrd=000",
+"how":"api",
+"inPipeline":false,
+"foundOn":"2026-12-05"
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"국방·치안·안전"
+},
+{
+"id":"R26BD00301333",
+"name":"국민인공지능서비스혁신추진단 온프레미스SW 개발 환경 구성 용역",
+"inst":"과학기술정보통신부",
+"order":"조달청 대전지방조달청",
+"amount":165712040,
+"rgst":"2026-11-17 09:34",
+"opnClse":"2026-11-22 23:59",
+"bidNos":[
+"R26BK01855842"
+],
+"sw":"Y",
+"ofcl":"박수경",
+"tel":"070-4056-8383",
+"dlvr":"",
+"dlvrDays":30,
+"div":"일반용역",
+"chg":"2026-11-17 09:34",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00301333",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00301333&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"인공지능"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-18",
+"bid":{
+"id":"R26BK01855842-000",
+"no":"R26BK01855842",
+"ord":"000",
+"name":"국민인공지능서비스혁신추진단 온프레미스SW 개발 환경 구성 용역",
+"closeDt":"2026-12-16 10:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855842&bidPbancOrd=000",
+"how":"api",
+"inPipeline":true,
+"foundOn":"2026-12-02"
+},
+"instGroup":"정부",
+"instType":"중앙행정기관",
+"sector":"과학기술·ICT"
+},
+{
+"id":"R26BD00302193",
+"name":"뿌리산업 AI 디지털 플랫폼 구축을 위한 멀티테넌트 산업데이터 운영 플랫폼 공급 및 통합 포털연동 규격 구축",
+"inst":"한국생산기술연구원",
+"order":"한국생산기술연구원",
+"amount":200000000,
+"rgst":"2026-11-18 10:38",
+"opnClse":"2026-11-23 23:59",
+"bidNos":[
+"R26BK01858677"
+],
+"sw":"N",
+"ofcl":"이승옥",
+"tel":"041-589-8547",
+"dlvr":"",
+"dlvrDays":90,
+"div":"일반용역",
+"chg":"2026-11-18 10:38",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00302193",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00302193&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-19",
+"bid":{
+"id":"R26BK01858677-000",
+"no":"R26BK01858677",
+"ord":"000",
+"name":"뿌리산업 AI 디지털 플랫폼 구축을 위한 멀티테넌트 산업데이터 운영 플랫폼 공급 및 통합 포털연동 규격 구축",
+"closeDt":"2026-12-07 12:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858677&bidPbancOrd=000",
+"how":"api",
+"inPipeline":false,
+"foundOn":"2026-12-02"
+},
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT"
+},
+{
+"id":"R26BD00303179",
+"name":"[K-Health 국민의료 AI서비스 사업] 거점병원 통합 CDW 구축을 위한 임상 데이터 마이그레이션",
+"inst":"조선대학교병원",
+"order":"조선대학교병원",
+"amount":300000000,
+"rgst":"2026-11-19 15:15",
+"opnClse":"2026-11-24 23:59",
+"bidNos":[
+"R26BK01859059"
+],
+"sw":"Y",
+"ofcl":"임강인",
+"tel":"062-220-3335",
+"dlvr":"",
+"dlvrDays":240,
+"div":"일반용역",
+"chg":"2026-11-19 15:15",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00303179",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00303179&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00303179&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 2"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00303179&fileType=BFDTL&fileSeq=3",
+"name":"사전규격 첨부 3"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-20",
+"bid":{
+"id":"R26BK01859059-000",
+"no":"R26BK01859059",
+"ord":"000",
+"name":"",
+"closeDt":"",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859059&bidPbancOrd=000",
+"how":"api",
+"inPipeline":false,
+"foundOn":"2026-12-05"
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
+},
+{
+"id":"R26BD00307514",
+"name":"공단형 AI 플랫폼 구축",
+"inst":"주택관리공단(주)",
+"order":"주택관리공단(주)",
+"amount":198000000,
+"rgst":"2026-11-26 18:02",
+"opnClse":"2026-12-01 23:59",
+"bidNos":[],
+"sw":"N",
+"ofcl":"고경만",
+"tel":"055-923-3053",
+"dlvr":"",
+"dlvrDays":30,
+"div":"일반용역",
+"chg":"2026-11-26 18:02",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00307514",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00307514&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00307514&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 2"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00307514&fileType=BFDTL&fileSeq=3",
+"name":"사전규격 첨부 3"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-27",
+"bid":{
+"id":"R26BK01880143-000",
+"no":"R26BK01880143",
+"ord":"000",
+"name":"공단형 AI 플랫폼 구축",
+"closeDt":"2026-12-16 17:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880143&bidPbancOrd=000",
+"how":"bfspec",
+"inPipeline":true,
+"foundOn":"2026-12-05"
+},
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 }
 ]

@@ -1,5 +1,58 @@
 [
 {
+"id":"R26BK01831328-000",
+"kind":"용역",
+"name":"2026년도 동계 인구문제 해결을 위한 BRIDGE Agent 글로벌 프로젝트 운영 용역",
+"inst":"성균관대학교 자연과학캠퍼스 부총장 산학협력단",
+"winner":"주식회사 차이나랩",
+"amount":96250000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":2,
+"score":13,
+"bucket":"DROP",
+"fit":"소액(0.96억 < 1억)",
+"date":"2026-12-04",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2026-12-05",
+"raw":{
+"bidwinnrNm":"주식회사 차이나랩",
+"sucsfbidAmt":"96250000"
+}
+},
+{
+"id":"R26BK01839724-000",
+"kind":"물품",
+"name":"AI 기반 특허 검색 서비스",
+"inst":"광주과학기술원",
+"winner":"주식회사 비투윈",
+"amount":28000000,
+"budget":0,
+"rate":96.18,
+"rateEst":null,
+"bidders":2,
+"score":11,
+"bucket":"DROP",
+"fit":"소액(0.28억 < 1억)",
+"date":"2026-12-04",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"fetchedOn":"2026-12-05",
+"raw":{
+"bidwinnrNm":"주식회사 비투윈",
+"sucsfbidAmt":"28000000",
+"sucsfbidRate":"96.176"
+}
+},
+{
 "id":"R26BK01831347-000",
 "kind":"용역",
 "name":"2026년 충남 지역주도형 AI대전환 사업 - 대시보드 구축 용역",
@@ -527,6 +580,32 @@
 "raw":{
 "bidwinnrNm":"(주)자이닉스",
 "sucsfbidAmt":"52000000"
+}
+},
+{
+"id":"R26BK01831599-000",
+"kind":"물품",
+"name":"(지역주도형 AI대전환)_무선 미터링 계측기",
+"inst":"주식회사 케이와이",
+"winner":"주식회사 라씨(LASEE)",
+"amount":28440000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":2,
+"score":9,
+"bucket":"DROP",
+"fit":"소액(0.28억 < 1억)",
+"date":"2026-11-27",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)",
+"fetchedOn":"2026-12-05",
+"raw":{
+"bidwinnrNm":"주식회사 라씨(LASEE)",
+"sucsfbidAmt":"28440000"
 }
 },
 {
@@ -1084,6 +1163,32 @@
 "raw":{
 "bidwinnrNm":"주식회사 키보코",
 "sucsfbidAmt":"168300000"
+}
+},
+{
+"id":"R26BK01800429-000",
+"kind":"용역",
+"name":"울산테크노파크 AI 경영지원시스템 구축 로드맵 용역",
+"inst":"(재)울산테크노파크",
+"winner":"사단법인한국스마트컨설팅협회",
+"amount":32000000,
+"budget":40909091,
+"rate":null,
+"rateEst":78.2,
+"bidders":2,
+"score":10,
+"bucket":"DROP",
+"fit":"소액(0.41억 < 1억)",
+"date":"2026-11-24",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"산업·기업지원",
+"fetchedOn":"2026-12-05",
+"raw":{
+"bidwinnrNm":"사단법인한국스마트컨설팅협회",
+"sucsfbidAmt":"32000000"
 }
 },
 {
