@@ -1,45 +1,5 @@
 [
 {
-"id":"R26BD00289130",
-"name":"(긴급) 2027년 챗봇 서울톡 시스템 유지관리 용역",
-"inst":"서울특별시",
-"order":"서울특별시",
-"amount":573630000,
-"rgst":"2026-10-22 17:16",
-"opnClse":"2026-10-25 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"장래현",
-"tel":"",
-"dlvr":"2027-12-31 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-22 17:16",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00289130",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00289130&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00289130&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"긴급(경쟁 참여율 하락)",
-"score":16,
-"keywords":[
-"챗봇"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-23",
-"bid":null,
-"instGroup":"지자체",
-"instType":"광역 지자체",
-"sector":"행정·민원"
-},
-{
 "id":"R26BD00289712",
 "name":"(긴급) 2027년 챗봇 서울톡 시스템 유지관리 용역",
 "inst":"서울특별시",
@@ -268,43 +228,6 @@
 ],
 "position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
 "fetchedOn":"2026-11-18",
-"bid":null,
-"instGroup":"교육",
-"instType":"대학·산학협력단",
-"sector":"교육"
-},
-{
-"id":"R26BD00305052",
-"name":"AI 기반 LMS 및 스마트자기관리시스템 통합플랫폼 구축 사업",
-"inst":"한성대학교",
-"order":"한성대학교",
-"amount":592000000,
-"rgst":"2026-11-23 17:14",
-"opnClse":"2026-11-28 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"임연정",
-"tel":"",
-"dlvr":"2027-08-31 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-11-24 16:14",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00305052",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00305052&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":13,
-"keywords":[
-"LMS",
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-24",
 "bid":null,
 "instGroup":"교육",
 "instType":"대학·산학협력단",
@@ -1097,7 +1020,7 @@
 "closeDt":"2026-12-14 12:00:00",
 "url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848574&bidPbancOrd=000",
 "how":"api",
-"inPipeline":true,
+"inPipeline":false,
 "foundOn":"2026-12-02"
 },
 "instGroup":"공공기관",
@@ -1112,7 +1035,10 @@
 "amount":554405000,
 "rgst":"2026-11-20 22:20",
 "opnClse":"2026-11-23 23:59",
-"bidNos":[],
+"bidNos":[
+"R26BK01853153",
+"R26BK01881611"
+],
 "sw":"N",
 "ofcl":"강민주",
 "tel":"",
@@ -1144,13 +1070,62 @@
 "name":"제주 넙치양식 AX전환을 위한 AI지능형 양식실증 및 레트로핏 RAS 거점조성사업 실시설계 용역(양식시스템)",
 "closeDt":"2026-12-14 17:00:00",
 "url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881611&bidPbancOrd=000",
-"how":"bfspec",
-"inPipeline":true,
+"how":"api",
+"inPipeline":false,
 "foundOn":"2026-12-05"
 },
 "instGroup":"민간",
 "instType":"민간기업",
 "sector":"민간(업종 미상)"
+},
+{
+"id":"R26BD00305052",
+"name":"AI 기반 LMS 및 스마트자기관리시스템 통합플랫폼 구축 사업",
+"inst":"한성대학교",
+"order":"한성대학교",
+"amount":592000000,
+"rgst":"2026-11-23 17:14",
+"opnClse":"2026-11-28 23:59",
+"bidNos":[
+"R26BK01862342"
+],
+"sw":"Y",
+"ofcl":"임연정",
+"tel":"",
+"dlvr":"2027-08-31 00:00",
+"dlvrDays":0,
+"div":"일반용역",
+"chg":"2026-11-24 16:14",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00305052",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00305052&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":13,
+"keywords":[
+"LMS",
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-24",
+"bid":{
+"id":"R26BK01862342-000",
+"no":"R26BK01862342",
+"ord":"000",
+"name":"한성대학교 AI 기반 LMS 및 스마트자기관리시스템 통합플랫폼 구축 사업",
+"closeDt":"2027-01-11 11:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862342&bidPbancOrd=000",
+"how":"api",
+"inPipeline":true,
+"foundOn":"2026-12-07"
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 },
 {
 "id":"R26BD00305363",
@@ -1308,56 +1283,6 @@
 "instGroup":"공공기관",
 "instType":"진흥원·재단·기타",
 "sector":"교육"
-},
-{
-"id":"R26BD00288778",
-"name":"AI기반 수중물체 탐지체계 개발을 위한 수중타겟 실해역 설치 및 측면주사소나를 이용한 학습용 수중음향 데이터 취득 용역",
-"inst":"한국해양과학기술원 부설 선박해양플랜트연구소",
-"order":"조달청",
-"amount":332818000,
-"rgst":"2026-10-22 12:28",
-"opnClse":"2026-10-27 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"정지혜",
-"tel":"070-4056-7426",
-"dlvr":"2027-12-30 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-22 12:28",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00288778",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00288778&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00288778&fileType=BFDTL&fileSeq=3",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-23",
-"bid":{
-"id":"R26BK01850957-000",
-"no":"R26BK01850957",
-"ord":"000",
-"name":"AI기반 수중물체 탐지체계 개발을 위한 수중타겟 실해역 설치 및 측면주사소나를 이용한 학습용 수중음향 데이터 취득 용역",
-"closeDt":"2026-12-08 10:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01850957&bidPbancOrd=000",
-"how":"name",
-"inPipeline":false,
-"foundOn":"2026-12-02"
-},
-"instGroup":"연구",
-"instType":"연구기관·과학기술원",
-"sector":"농림·해양수산"
 },
 {
 "id":"R26BD00293288",
