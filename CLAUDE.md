@@ -22,10 +22,23 @@ GitHub Pages 대시보드도 이 브랜치의 `/docs`를 본다. `main`은 코�
      - 3년 소급: 한 번 실행에 7일 구간 20개(약 460회 호출)씩 과거로 받아 나간다. 진행 위치는 `docs/data/backfill.json`(coveredFrom). 구간을 빠짐없이 받았을 때만 위치를 당기므로 중단·재실행해도 이어받고 중복이 없다. 출력의 `[소급]` 줄(어디까지·남은 구간·API 호출 수)을 보고에 그대로 적는다
    - `bidhist.py`: 낙찰정보서비스로 공고별 **전체 투찰자**(업체·사업자번호·투찰금액·순위·부적격 사유) 수집 → `docs/data/bidhist.json` (투찰 이력 페이지 `docs/history.html` 이 읽음. 공고명 AI·컨택센터 키워드 건, 개찰일 기준 3년). 목록은 **5년치**를 받아 `docs/data/precedents.json`(선행 사업 훑어보기용: 구축·ISP·감리·영향평가·PMO·연구, 개찰 1위만)에 쌓고, 투찰자 상세는 최근 3년 구축 건만 받는다. 진행 상태·당일 호출 수는 `docs/data/bidhist_state.json`. run_daily.sh 안에서는 2분만 돌고, **이어서 `python3 bidhist.py` 를 별도 명령으로 한 번 더 실행한다(최대 8.5분, 150건마다 중간 저장)** — 하루 한도(오퍼레이션별 950회)를 매일 채워 3년치를 쌓기 위해서다. 한도에 닿으면 스스로 멈추고 다음 날 이어받는다. 출력의 `[투찰 이력]` 마지막 줄을 보고에 그대로 적는다. 실패해도 무방
    - `prespec.py`: 사전규격정보서비스로 본공고 전 사전규격 수집 → `docs/data/prespec.json` (입찰공고 필터 OPEN 건만, 45일 보관). 본공고가 나온 건도 지우지 않고 `bid` 필드로 연결한다(사전규격 API의 공고번호 → 입찰공고의 사전규격등록번호 → 같은 기관·사업명 추정 순). 출력의 `본공고 연결 N건(확정·이름 추정)`을 보고에 적는다. 실패하면 run_daily.sh 가 `--probe` 결과를 출력하니 그 오류 문구를 보고에 그대로 적는다 (403·NOT_REGISTERED = 활용신청 필요, 404·NO_OPENAPI = 오퍼레이션명 확인 필요)
-   - `read_notice.py`: OPEN 건·사전규격의 공고서 첨부 + 제안요청서(e-발주 첨부, getBidPblancListInfoEorderAtchFileInfo)를 내려받아 5분 게이트 항목(공동수급·하도급·실적·배점[기술:가격·정성/정량·협상적격·차등점수제]·제출방식·대기업제한·과업내용·사업기간) 추출 → `docs/data/notices/` (Stage 1.5, 실패해도 무방)
+   - `read_notice.py`: OPEN 건·사전규격의 공고서 첨부 + 제안요청서(e-발주 첨부, getBidPblancListInfoEorderAtchFileInfo)를 내려받아 5분 게이트 항목(공동수급·하도급·실적·배점[기술:가격·정성/정량·협상적격·차등점수제]·제출방식·대기업제한·과업내용·사업기간) 추출 → `docs/data/notices/` (Stage 1.5, 실패해도 무방). 공고에 직접 붙은 제안요청서·과업지시서·규격서도 이름으로 가려 빠짐없이 읽는다(최대 4개)
+   - `hw_scope.py`: 위 텍스트에서 **HW 조달 범위**(GPU·서버를 사업자가 납품 / 발주처 제공 / 별도 발주 / 임차·클라우드 / 혼합, GPU 사양·수량, RFP 에 적힌 HW·상용SW 금액, HW 제외 실질 사업비)를 자동 추출 → `docs/data/hw.json`. 제안요청서를 못 읽은 건은 "RFP 미확보"로 둔다
 2-1. `python3 bidhist.py` 를 별도 명령으로 실행 (위 bidhist 항목 참고. 실패해도 다음 단계로 진행)
+2-2. **HW 조달 정독 검토** — AI 사업은 HW 비용이 커서 "공고 금액"이 아니라 "HW 를 뺀 우리 몫"이 실제 입찰 규모다. 자동 추출은 틀릴 수 있으므로 루틴이 발췌문을 읽고 확정한다
+   1. `python3 hw_scope.py --todo` → 검토 대상(검토 없음·원문 변경). 한 번 실행에 **최대 15건**, 본공고(R..BK) 먼저, 그다음 사전규격(R..BD)
+   2. 건마다 `python3 hw_scope.py --excerpt <ID>` 로 발췌문을 읽는다. 발췌만으로 판단이 안 서면 `docs/data/notices/text/<ID>.txt` 에서 해당 대목을 더 읽는다
+   3. `python3 hw_scope.py --set <ID> '<JSON>'` 으로 기록 (`docs/data/hw_review.json`). JSON 키:
+      - `who`: 사업자 조달 / 혼합 / 임차·클라우드 / 발주처 제공 / 별도 발주 / HW 없음 / 주체 불명
+      - `conf`: 높음·보통·낮음 — 원문에 주체가 명시돼 있으면 높음, 정황이면 보통, 추측이면 낮음(이때 who 는 주체 불명이 낫다)
+      - `summary`: 영업 담당이 한 번에 읽을 한두 문장(200자 이내). 무엇을 누가 조달하는지, 우리 몫에 어떤 영향인지
+      - `items`: `[{"구분","수량","사양","부담"}]` — 부담은 우리 / 발주처 / 별도 발주 / 임차(우리) / 임차(발주처) / 파트너 / 미정
+      - `base`(RFP 사업예산, 원), `hwAmount`, `swAmount`, `net`, `netBasis`: **RFP 에 적힌 금액만 쓴다.** HW 금액이 안 적혀 있으면 `net: null`, `netBasis: "금액 미기재"`. 시세·사양으로 추정한 금액은 적지 않는다. HW 부담이 전혀 없고 사업예산이 명시돼 있으면 `net = base`, `netBasis: "RFP 명시"`
+      - `quote`: 판정 근거가 된 원문 한 줄(200자 이내, 원문 그대로)
+   4. 끝나면 `python3 hw_scope.py` 를 한 번 더 실행해 `hw.json` 에 반영
+   - 이것은 **사실 추출**이다. 참여 여부·Go/No-Go 판단은 적지 않는다
 3. `git add docs/data && git commit -m "radar YYYY-MM-DD: 수집 N건 통과 M건" && git push origin claude/radar`
-4. 완료 보고: `docs/data/runs.json` 첫 항목(total·pass·buckets·drops) + OPEN 상위 5건(점수·D-day·금액·공고명·포지션) + 개찰결과 신규 건수(유찰 포함)·3년 소급 진행 상태(`[소급]` 줄, 미분류 기관 건수) + 투찰 이력 수집 현황(`[투찰 이력]` 줄: 투찰자 확보·대기 건수, 포지큐브 투찰 건수, 5년 선행 사업 목록 건수) + 사전규격 신규·보관 건수(실패 시 probe 오류 문구) + 공고서 확인 결과(`docs/data/notices/index.json`: ok/실패/첨부없음 건수, 공동수급 불허·차등제·방문제출로 잡힌 건 이름)
+4. 완료 보고: `docs/data/runs.json` 첫 항목(total·pass·buckets·drops) + OPEN 상위 5건(점수·D-day·금액·공고명·포지션) + 개찰결과 신규 건수(유찰 포함)·3년 소급 진행 상태(`[소급]` 줄, 미분류 기관 건수) + 투찰 이력 수집 현황(`[투찰 이력]` 줄: 투찰자 확보·대기 건수, 포지큐브 투찰 건수, 5년 선행 사업 목록 건수) + 사전규격 신규·보관 건수(실패 시 probe 오류 문구) + HW 조달(`[HW 조달]` 줄: 유형별 건수·정독 검토·대기 건수, 이번에 정독한 건 중 "사업자 조달·혼합·임차" 건의 이름과 한 줄 요약, RFP 미확보 건수) + 공고서 확인 결과(`docs/data/notices/index.json`: ok/실패/첨부없음 건수, 공동수급 불허·차등제·방문제출로 잡힌 건 이름)
 
 ## 환경 요구
 없음. HWP·PDF 텍스트 추출기는 저장소에 동봉(`vendor/olefile`, `vendor/pypdf`, `hwp_text.py`)돼 있어 pip·apt 설치가 필요 없다. `vendor/`는 수정하지 않는다.
@@ -38,7 +51,7 @@ GitHub Pages 대시보드도 이 브랜치의 `/docs`를 본다. `main`은 코�
 - 규칙 파일(`screen_g2b.py`)은 루틴에서 수정하지 않는다. 오탐이 보이면 보고에 적기만 한다
 
 ## 하지 않는 것
-- 공고서 열기, 참여 판단, Decision Card — 사람 영역
+- 참여 판단, Decision Card — 사람 영역. 공고서는 HW 조달 정독 검토(2-2)에 필요한 범위만 읽는다
 - `docs/index.html`·`docs/history.html` 수정 — 대시보드 변경은 별도 작업
 - 키·비밀값을 커밋하거나 로그에 출력
 - `main` 브랜치에 push
@@ -49,4 +62,5 @@ GitHub Pages 대시보드도 이 브랜치의 `/docs`를 본다. `main`은 코�
 - `docs/` GitHub Pages 대시보드 (`docs/data/*.json` 을 읽음)
 - `bidhist.py` 투찰 이력 수집기 / `docs/history.html` 투찰 이력 레이더(업체별 투찰 이력·경쟁사 패턴·투찰가 시뮬레이터)
 - `inst_class.py` 수요기관명 → 대분류·세부·산업 분류 규칙. 고치면 `test_filter.py` 의 기관 분류 회귀(32케이스)를 돌린다. 화면 필터 목록(`docs/index.html` 의 IGROUPS·ISECTORS)과 값이 같아야 한다
+- `hw_scope.py` HW 조달 판독(자동 추출 + 정독 검토 기록·검증). 규칙을 고치면 `test_filter.py` 의 HW 조달 회귀(11케이스)를 돌린다. 화면은 `docs/index.html` 의 hwChip·hwPanel
 - `rfp_brief.py` 제안요청서 → 영업용 요약(목적·주요 과업·요구사항·참가자격·우리 접점) → `docs/data/briefs.json` (read_notice 가 생성)

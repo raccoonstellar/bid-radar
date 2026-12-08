@@ -11,6 +11,8 @@ set +e
 command -v pdftotext >/dev/null 2>&1 || (apt-get install -y -qq poppler-utils >/dev/null 2>&1 || sudo apt-get install -y -qq poppler-utils >/dev/null 2>&1 || true)
 python3 prespec.py || { echo "  ! 사전규격 단계 실패 — 아래 probe 결과를 보고에 그대로 포함할 것"; python3 prespec.py --probe 2>&1 | tail -5; }
 python3 read_notice.py || echo "  ! 공고서 확인 단계 실패 — 수집·병합은 완료됨"
+# HW 조달 판독 — 공고서 텍스트에서 GPU·서버 조달 주체·사양·명시 금액 추출 (오프라인, API 호출 없음)
+python3 hw_scope.py || echo "  ! HW 조달 판독 실패 — 공고서 텍스트는 그대로 있음"
 python3 opening.py || echo "  ! 개찰결과 단계 실패 — 낙찰정보서비스 활용신청 확인"
 BIDHIST_BUDGET=120 python3 bidhist.py || echo "  ! 투찰 이력 단계 실패 — 수집·병합은 완료됨 (docs/history.html 데이터만 갱신 안 됨)"
 exit 0

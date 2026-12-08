@@ -288,6 +288,17 @@ details.fold .in b{color:var(--text)}
 .xbody p{margin:0 0 6px}
 .why,.bno,.cos{color:var(--muted)} .xbody .pos{color:var(--text);font-weight:400}
 .gate{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:8px 0}
+.hwbox{margin:10px 0;padding:10px 12px;border:1px solid var(--border);border-left:4px solid var(--border);border-radius:6px;background:var(--tile);font-size:13px}
+.hwbox[data-k="warn"]{border-left-color:var(--warn-tx)} .hwbox[data-k="ok"]{border-left-color:var(--ok-tx)}
+.hwbox .hwh{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin-bottom:6px}
+.hwbox .hwh b{font-size:13.5px} .hwbox .hwh span{color:var(--muted);font-size:12px}
+.hwbox .hws{margin:0 0 8px}
+.hwbox table{width:100%;border-collapse:collapse;margin:0 0 8px;font-size:12.5px}
+.hwbox th,.hwbox td{text-align:left;padding:4px 8px 4px 0;border-bottom:1px solid var(--border);vertical-align:top}
+.hwbox th{color:var(--muted);font-weight:600;white-space:nowrap}
+.hwbox .kv{margin:0 0 6px} .hwbox .kv dd b{font-weight:700}
+.hwbox .hwe{margin:0;padding-left:16px;color:var(--muted);font-size:12px} .hwbox .hwe li{margin:2px 0;overflow-wrap:anywhere}
+.hwbox .hwn{margin:6px 0 0;color:var(--muted);font-size:12px}
 .gate .more{display:inline;padding:2px 6px;cursor:pointer;color:var(--accent);font-weight:600;font-size:12.5px}
 .gate .more:hover{text-decoration:underline}
 .snips{margin:4px 0 8px}
@@ -614,6 +625,7 @@ tr.vdet .tw{background:var(--surface)}
       <label><input type="checkbox" id="hideDrop" checked> 드롭 숨기기 <span id="nDrop"></span></label>
     </div>
     <div class="ctl"><div class="seg" id="stf" role="group" aria-label="상태 필터"><button type="button" data-st="" aria-pressed="true">전체<span></span></button><button type="button" data-st="신규" aria-pressed="false">신규<span></span></button><button type="button" data-st="검토중" aria-pressed="false">검토중<span></span></button><button type="button" data-st="제안준비" aria-pressed="false">제안준비<span></span></button><button type="button" data-st="드롭" aria-pressed="false">드롭<span></span></button></div></div>
+    <div class="ctl"><span class="lbl">HW</span><div class="seg" id="hwf" role="group" aria-label="HW 조달"><button type="button" data-v="" aria-pressed="true">전체<span></span></button><button type="button" data-v="ours" aria-pressed="false" title="사업비 안에서 우리가 납품·임차 (일부 포함)">우리 부담<span></span></button><button type="button" data-v="free" aria-pressed="false" title="발주처 제공·별도 발주·HW 없음">우리 부담 없음<span></span></button><button type="button" data-v="unk" aria-pressed="false" title="주체 불명·제안요청서를 못 읽음">미확인<span></span></button></div></div>
     <div class="rows" id="openRows"></div>
     <details class="fold" id="ioFold"><summary>내 상태·메모 내보내기 / 가져오기<small>팀원끼리 수동 공유용</small></summary>
       <div class="in"><p>상태·메모·드롭 사유는 이 브라우저에만 저장됩니다. 파일로 내보내 팀원에게 보내고, 받은 파일을 가져오면 합쳐집니다. 같은 공고는 더 최근에 바꾼 쪽이 남습니다.</p>
@@ -797,6 +809,35 @@ function setStatus(id, from, to){
 let NEAR = 0, PRE = null, BRIEFS = {};
 let SORT = "dday", HIDE_DROP = true, QUERY = "";
 
+/* ── HW 조달 — data/hw.json (hw_scope.py). 정독 검토(by: review)가 있으면 그쪽이 우선 ── */
+let HW = {}, HWF = "";
+const HW_CLS = {"사업자 조달":"warn","혼합":"warn","임차·클라우드":"warn","발주처 제공":"ok","별도 발주":"ok","HW 없음":"ok","주체 불명":"none","RFP 미확보":"none"};
+const HW_TXT = {"사업자 조달":"HW 우리 조달","혼합":"HW 일부 우리 조달","임차·클라우드":"HW 임차·클라우드","발주처 제공":"HW 발주처 제공","별도 발주":"HW 별도 발주","HW 없음":"HW 없음","주체 불명":"HW 주체 불명","RFP 미확보":"HW 미확인"};
+const HW_EV = {"사업자 조달":["사업자"],"혼합":["사업자","발주처"],"임차·클라우드":["임차","사업자"],"발주처 제공":["발주처"],"별도 발주":["별도"],"주체 불명":["사업자","발주처","임차","별도"]};
+const hwGrp = id => { const h = HW[id]; if(!h) return "unk"; return ["사업자 조달","혼합","임차·클라우드"].includes(h.who) ? "ours" : ["발주처 제공","별도 발주","HW 없음"].includes(h.who) ? "free" : "unk"; };
+const eokTxt = n => n ? won(n).replace("원","") : "—";
+function hwChip(id){
+  const h = HW[id]; if(!h) return "";
+  const tip = h.who === "RFP 미확보" ? "공고문만 읽혔고 제안요청서·과업지시서를 못 읽었습니다 — 원문 확인" : (h.by === "review" ? "제안요청서 정독 검토 완료" : "자동 추출 — 정독 전") + ` · 확신 ${h.conf}`;
+  return `<span class="g ${HW_CLS[h.who] || "none"}" title="${esc(tip)}">${esc(HW_TXT[h.who] || h.who)}${h.by === "review" ? " ✓" : ""}${h.net != null ? ` · 실질 ${eokTxt(h.net)}` : ""}</span>`;
+}
+function hwPanel(id){
+  const h = HW[id]; if(!h) return "";
+  const src = h.by === "review" ? `제안요청서 정독 ${esc(h.reviewedOn || "")}${h.stale ? " · 이후 원문이 바뀜 — 재검토 대기" : ""}` : "자동 추출 — 정독 전, 근거 문장 확인";
+  if(h.who === "RFP 미확보") return `<div class="hwbox" data-k="none"><div class="hwh"><b>HW 조달 — 미확인</b><span>제안요청서·과업지시서를 아직 못 읽었습니다</span></div><p class="hwn">공고문만으로는 GPU·서버를 누가 조달하는지 알 수 없습니다. 첨부의 제안요청서를 직접 확인하세요.</p></div>`;
+  const items = (h.items || []).length ? `<table><thead><tr><th>구분</th><th>수량</th><th>사양</th><th>부담</th></tr></thead><tbody>${h.items.map(x => `<tr><td>${esc(x["구분"])}</td><td>${esc(x["수량"] || "")}</td><td>${esc(x["사양"] || "")}</td><td>${esc(x["부담"] || "")}</td></tr>`).join("")}</tbody></table>`
+    : (h.gpus || []).length ? `<table><thead><tr><th>GPU</th><th>수량</th><th>원문</th></tr></thead><tbody>${h.gpus.slice(0, 4).map(x => `<tr><td>${esc(x.model)}${x.mem ? " " + esc(x.mem) : ""}</td><td>${esc(x.qty || "미기재")}</td><td>${esc((x.line || "").slice(0, 90))}</td></tr>`).join("")}</tbody></table>` : "";
+  const kv = [["기준 예산", h.base ? `${eokTxt(h.base)} <small>(${esc(h.baseSrc || "")})</small>` : ""],
+    ["HW 금액", h.hwAmount ? eokTxt(h.hwAmount) + " <small>(RFP 명시)</small>" : (["사업자 조달","혼합","임차·클라우드"].includes(h.who) ? "RFP에 금액 미기재" : "")],
+    ["지정 상용SW", h.swAmount ? eokTxt(h.swAmount) + " <small>(RFP 명시)</small>" : ""],
+    ["HW 제외 실질 사업비", h.net != null ? `<b>${eokTxt(h.net)}</b>` : (h.netBasis && h.netBasis !== "금액 미기재" ? esc(h.netBasis) : "")]].filter(x => x[1]);
+  const ev = h.by === "review" ? (h.quote ? [h.quote] : []) : (HW_EV[h.who] || []).flatMap(k => (h.evid || {})[k] || []).slice(0, 3);
+  return `<div class="hwbox" data-k="${HW_CLS[h.who] || "none"}"><div class="hwh"><b>HW 조달 — ${esc((HW_TXT[h.who] || h.who).replace(/^HW /, ""))}</b><span>확신 ${esc(h.conf)} · ${src}</span></div>
+    ${h.summary ? `<p class="hws">${esc(h.summary)}</p>` : ""}${items}
+    ${kv.length ? `<dl class="kv">${kv.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>` : ""}
+    ${ev.length ? `<ul class="hwe">${ev.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+    ${h.by !== "review" && h.who !== "HW 없음" ? `<p class="hwn">금액은 RFP에 적힌 것만 씁니다. 사양으로 추정하지 않습니다.</p>` : ""}</div>`;
+}
 function gateChips(r){
   const g = GATE[r.id];
   if(!g) return "";
@@ -941,13 +982,14 @@ function bidRow(r, opt){
       ${line}
       <p class="memoline" data-id="${esc(r.id)}"${nt.memo ? "" : " hidden"}>메모: ${esc(nt.memo || "")}</p>
       <div class="dwslot" data-id="${esc(r.id)}"></div>
-      <div class="keys">${fromPre ? `<span class="g ok" title="사전규격 단계부터 잡혀 있던 사업">사전규격부터 추적</span>` : ""}${re ? `<span class="g" title="재공고">재공고</span>` : ""}${r.bucket === "WATCH" && typeof watchChips === "function" ? watchChips(r) : ""}${keyChips(r)}${st === "드롭" && nt.dropWhy ? `<span class="g warn dw">드롭 사유: ${esc(nt.dropWhy)}</span>` : ""}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
+      <div class="keys">${fromPre ? `<span class="g ok" title="사전규격 단계부터 잡혀 있던 사업">사전규격부터 추적</span>` : ""}${re ? `<span class="g" title="재공고">재공고</span>` : ""}${r.bucket === "WATCH" && typeof watchChips === "function" ? watchChips(r) : ""}${hwChip(r.id)}${keyChips(r)}${st === "드롭" && nt.dropWhy ? `<span class="g warn dw">드롭 사유: ${esc(nt.dropWhy)}</span>` : ""}<button type="button" class="xt" aria-expanded="false">자세히</button></div>
       <div class="xbody" hidden>
         ${r.bucket === "SIGNAL" ? "" : flowHtml(flowOfBid(r))}
         ${r.reason ? `<p class="why">${esc(r.reason)}</p>` : ""}
         ${r.position ? `<p class="pos">→ ${esc(r.position)}${(r.flags||[]).length ? " · ⚑ " + esc((r.flags||[]).join(" / ")) : ""}</p>` : ""}
         ${r.bidNo ? `<p class="bno">공고번호 ${esc(r.bidNo)}</p>` : ""}
         ${gateChips(r)}
+        ${hwPanel(r.id)}
         ${(r.keywords||[]).length ? `<div class="tags">${r.keywords.slice(0,6).map(k=>`<span class="tag">${esc(k)}</span>`).join("")}</div>` : ""}
         ${r.bucket === "SIGNAL" ? "" : instHistory(r.inst) + sectorTop(cSec(r))}
         <div class="memobox"><label>메모<input type="text" class="memo" data-id="${esc(r.id)}" maxlength="200" value="${esc(nt.memo || "")}" placeholder="한 줄 메모 — 입력하면 자동 저장"></label>${st === "드롭" ? `<div class="dwslot open">${dwPicker(r.id)}</div>` : ""}</div>
@@ -967,11 +1009,14 @@ function renderOpen(){
   const nDrop = cnt["드롭"] || 0;
   document.querySelectorAll("#stf button").forEach(b => { const v = b.dataset.st; b.querySelector("span").textContent = v ? (cnt[v] || 0) : all.length; b.setAttribute("aria-pressed", String(v === STF)); });
   let open = STF ? all.filter(r => stOf(r) === STF) : (HIDE_DROP ? all.filter(r => stOf(r) !== "드롭") : all);
+  const hc = {}; open.forEach(r => { const g = hwGrp(r.id); hc[g] = (hc[g] || 0) + 1; });
+  document.querySelectorAll("#hwf button").forEach(b => { const v = b.dataset.v; b.querySelector("span").textContent = v ? (hc[v] || 0) : open.length; b.setAttribute("aria-pressed", String(v === HWF)); });
+  if(HWF) open = open.filter(r => hwGrp(r.id) === HWF);
   open.sort((a,b) => SORT === "score" ? ((b.score||0)-(a.score||0) || ddaySort(a, b)) : ddaySort(a, b));
   const el = document.getElementById("openRows");
   el.dataset.total = open.length;
   document.getElementById("nDrop").textContent = nDrop ? `(${nDrop})` : "";
-  if(!open.length){ el.innerHTML = `<div class="empty">${q || STF ? "조건에 맞는 공고가 없습니다." : "판단할 공고가 없습니다."}</div>`; return; }
+  if(!open.length){ el.innerHTML = `<div class="empty">${q || STF || HWF ? "조건에 맞는 공고가 없습니다." : "판단할 공고가 없습니다."}</div>`; return; }
   const vis = open.slice(0, SHOW.open), more = moreBtn("open", vis.length, open.length);
   if(SORT !== "dday"){ el.innerHTML = vis.map(r => bidRow(r)).join("") + more; return; }
   const grp = d => d === null ? "일정 미정" : d <= 14 ? "이번 주 결정" : "그 이후";
@@ -1061,7 +1106,7 @@ function renderPre(){
     const req = B.reqCount ? Object.entries(B.reqCount).sort((a,b)=>b[1]-a[1]) : [];
     const reqTotal = req.reduce((a,x)=>a+x[1],0);
     const posi = (B.posi||[]).map(([k,n]) => `<span class="pk${n >= 10 ? " hi" : ""}">${esc(k)} <b>${n}</b></span>`).join("");
-    const warn = [B.hw && `<span class="g warn">HW 도입 포함 (GPU·서버 언급 ${B.hw}회)</span>`,
+    const warn = [hwChip(p.id) || (B.hw && `<span class="g warn">HW 도입 포함 (GPU·서버 언급 ${B.hw}회)</span>`),
                   B.closedInfo && `<span class="g">현행 시스템 비공개 — 방문 열람</span>`,
                   p.sw === "Y" && `<span class="g ok">SW사업</span>`].filter(Boolean).join("");
     const u = od === null || od < 0 ? "none" : od <= 2 ? "late" : od <= 5 ? "hot" : "ok";
@@ -1081,7 +1126,7 @@ function renderPre(){
           ${reqTotal ? `<div class="blk"><h4>요구사항 ${reqTotal}개 <small>${req.map(([k,n]) => `${k} ${n}`).join(" · ")}</small></h4>${(B.reqNames||[]).length ? `<div class="reqs">${B.reqNames.map(x => `<span>${esc(x)}</span>`).join("")}</div>` : ""}</div>` : ""}
           ${posi || (B.companies||[]).length ? `<div class="blk"><h4>우리 접점 <small>제안요청서 언급 횟수</small></h4><div class="posi">${posi || '<span class="pk">핵심 키워드 언급 없음</span>'}</div>${(B.companies||[]).length ? `<p class="cos">언급 업체(기존 사업자·제품 후보): ${B.companies.map(esc).join(", ")}</p>` : ""}</div>` : ""}
           ${!Object.keys(B).length ? `<p class="cos">첨부 문서 요약 없음 — ${(p.files||[]).length ? "첨부를 아직 읽지 못함(다음 수집 때 재시도)" : "첨부 없음, 제목을 눌러 원문 확인"}</p>` : ""}
-          ${GATE[p.id] ? gateChips(p) : ((p.files||[]).length ? `<div class="files">${fileLinks(p.files)}</div>` : "")}
+          ${GATE[p.id] ? gateChips(p) : ((p.files||[]).length ? `<div class="files">${fileLinks(p.files)}</div>` : "")}${hwPanel(p.id)}
         </div>
       </div>
       <div class="side">${p.score != null ? `<span class="score"><b>${p.score}</b>/20</span>` : ""}</div>
@@ -1479,6 +1524,7 @@ function render(rows, runs, comps){
   document.getElementById("strip").innerHTML = [
     ["검토 대상", open.length, "공고서 열어 판단", "primary"],
     ["이번 주 결정", hot, "D-14 이내 · 지금 정해야 함", hot > 0 ? "hot" : "dim"],
+    ["HW 우리 부담", open.filter(r => hwGrp(r.id) === "ours").length, `검토 대상 중 · 미확인 ${open.filter(r => hwGrp(r.id) === "unk").length}건`, ""],
     ["사전영업", sig.length, "본사업 예상 기관", ""],
     ["지켜볼 것", watch.length, "재공고·컨소 대기", ""],
     ["낙찰 기록", comps.length, "최근 3년", ""],
@@ -1957,6 +2003,7 @@ document.getElementById("q").addEventListener("input", e => { QUERY = e.target.v
 document.querySelectorAll("#sortSeg button").forEach(b => b.addEventListener("click", () => {
   SORT = b.dataset.sort; document.querySelectorAll("#sortSeg button").forEach(x => x.setAttribute("aria-pressed", x === b)); renderOpen();
 }));
+document.getElementById("hwf").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; HWF = b.dataset.v; renderOpen(); });
 document.getElementById("hideDrop").addEventListener("change", e => { HIDE_DROP = e.target.checked; renderOpen(); });
 document.getElementById("stf").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; STF = b.dataset.st; SHOW.open = STEP.open; renderOpen(); });
 document.getElementById("qPre").addEventListener("input", e => { QP = e.target.value; SHOW.pre = STEP.pre; renderPre(); });
@@ -2169,6 +2216,7 @@ document.getElementById("csvBtn").addEventListener("click", () => {
     try { GATE = await get("data/notices/index.json"); } catch { GATE = {}; }
     try { PRE = await get("data/prespec.json"); } catch { PRE = null; }
     try { BRIEFS = await get("data/briefs.json"); } catch { BRIEFS = {}; }
+    try { HW = await get("data/hw.json"); } catch { HW = {}; }
     try { BF = await get("data/backfill.json"); } catch { BF = null; }
     try { PREC = await get("data/precedents.json"); } catch { PREC = null; }
     RUNS.sort((a,b) => String(b.date||"").localeCompare(String(a.date||"")));

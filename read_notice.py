@@ -29,7 +29,10 @@ except Exception as _e:
 DATA = "docs/data"; OUT = f"{DATA}/notices"
 UA = {"User-Agent": "Mozilla/5.0 (bid-radar; +https://github.com/raccoonstellar/bid-radar)"}
 MAX_BYTES = 40 * 1024 * 1024
-PARSER = 4
+PARSER = 5   # 5 = 공고에 직접 붙은 제안요청서·과업지시서·규격서도 빠짐없이 읽는다 (HW 조달 판독용). 이전 기록은 한 번 다시 읽는다
+# 사업 내용이 적힌 문서 이름 — 공고문·서식과 달리 반드시 읽는다
+RFP_NAME = re.compile(r"제안\s*요청|과업\s*(지시|내용|설명)|규격서|사양서|시방서|RFP|요구\s*사항|구매\s*규격|기술\s*규격|사업\s*계획", re.I)
+MAX_RFP_DOCS = 4
 
 # ── 항목별 패턴: (라벨, 정규식, 앞뒤 문맥 길이) ──────────────────────────
 PATTERNS = {
@@ -274,7 +277,8 @@ def urls_for(bid):
     """첨부 목록 [(url, name, doc)] — 공고문 PDF 변환본, 제안요청서(배점표), 나머지 순으로 읽는다"""
     urls = [u for u in (bid.get("docUrls") or []) if u and str(u).startswith("http")]
     names = bid.get("docs") or []
-    items = [(u, n, "공고") for u, n in zip(urls, names + [""] * (len(urls) - len(names)))]
+    items = [(u, n, "제안요청서" if RFP_NAME.search(n or "") and not re.search(r"서식|양식|접수조서|변경\s*사항", n or "") else "공고")
+             for u, n in zip(urls, names + [""] * (len(urls) - len(names)))]
     for k in ("docUrl", "url1", "url2"):
         u = bid.get(k)
         if u and str(u).startswith("http") and all(u != p[0] for p in items): items.append((u, "", "공고"))
@@ -284,7 +288,7 @@ def urls_for(bid):
     def rank(p):
         u, n, d = p
         if d == "공고" and ext(n) == "pdf": return 0
-        if d != "공고" and re.search(r"제안요청|과업|RFP", d + n, re.I): return 1
+        if d != "공고": return 1 if ext(n) in ("hwpx", "pdf", "docx") else 1.5      # 사업 내용 문서 — 같은 문서면 읽기 쉬운 형식 먼저
         if ext(n) in ("pdf", "hwpx", "docx"): return 2
         return 3
     return sorted(items, key=rank)
@@ -305,21 +309,27 @@ def process(bid, force=False):
            "files": [], "gate": {}, "status": "no-attachment"}
     if not urls:
         json.dump(rec, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1); return "no-attachment"
-    texts, read_rfp = [], False
+    texts, read_rfp, n_rfp, stems = [], False, 0, set()
     has_rfp = any(p[2] != "공고" for p in items)
-    for u in urls[:7]:
-        # 충분히 읽었어도 제안요청서(배점표)는 꼭 읽는다
-        if sum(len(t) for t in texts) > 8000 and (read_rfp or not has_rfp): break
+    stem = lambda n: re.sub(r"\.[A-Za-z0-9]{2,5}$", "", re.sub(r"\s+", "", str(n or "")))
+    for u in urls[:12]:
         _, nm0, doc = meta[u]
-        if sum(len(t) for t in texts) > 8000 and doc == "공고": continue
+        size = sum(len(t) for t in texts)
+        if doc == "공고":
+            if size > 8000: continue                                   # 공고문은 8천자면 충분
+        else:
+            # 제안요청서·과업지시서·규격서는 분량과 무관하게 읽는다. 같은 문서의 다른 형식(.hwp/.pdf)과 상한만 건너뛴다
+            if n_rfp >= MAX_RFP_DOCS or size > 380_000 or (nm0 and stem(nm0) in stems): continue
         try:
             data, name = download(u); kind, text = extract_text(data, name or nm0)
             rec["files"].append({"url": u, "name": name or nm0, "doc": doc, "kind": kind, "bytes": len(data), "chars": len(text)})
             if text and not text.startswith("[추출 실패") and len(text.strip()) >= 200:
-                texts.append(f"\n\n##### {name or nm0} #####\n{text}"); read_rfp = read_rfp or doc != "공고"
+                texts.append(f"\n\n##### {name or nm0} #####\n{text}")
+                if doc != "공고": read_rfp = True; n_rfp += 1; stems.add(stem(name or nm0)); stems.add(stem(nm0))
             elif text: rec["files"][-1]["error"] = f"텍스트 {len(text.strip())}자 — 추출 불충분({kind})"
         except Exception as e:
             rec["files"].append({"url": u, "name": nm0, "doc": doc, "error": str(e)[:200]})
+    rec["rfpRead"] = n_rfp
     # 읽지 않은 첨부도 대시보드에서 내려받을 수 있게 목록에 남긴다
     done = {f["url"] for f in rec["files"]}
     for u in urls:

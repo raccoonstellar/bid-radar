@@ -254,3 +254,38 @@ for nm,g,t,sc in C12:
     print(("✓" if good else "✗")+f" {' > '.join(r[:2]):<26}{r[2]:<12} {nm[:30]}"+("" if good else f"   ← 기대 {g} > {t} / {sc}"))
 print(f"기관 분류 회귀 {ok12}/{len(C12)}")
 assert set(t for _,ts in ic.GROUPS for t in ts)>=set(c[2] for c in C12)
+
+print("\n── HW 조달 판독 (hw_scope.py) — 누가 GPU·서버를 사 오는가 ──")
+import hw_scope as hs
+PAD = "본 사업은 인공지능 기반 서비스를 구축하는 사업으로 다음과 같이 추진한다.\n" * 40
+C13=[("사업자 조달", "- AI/OCR 처리를 위한 GPU 서버, DB·문서 서버, 백업 서버 및 필요한 저장장치·네트워크·보안·전원장치 등 구매·납품·설치\n"
+                  "o 사업계획서 기준사양: CPU 32코어 이상, ECC 메모리 256GB이상, NVIDIA L4 24GB이상 GPU\n"
+                  "o 납품하는 모든 H/W 장비는 검수 완료일로부터 3년간 워런티를 보장한다.\nECR-002\nAI·OCR 분석용 GPU 서버 구매·설치\n"
+                  "제안사는 GPU 서버 2대를 납품하여야 한다.\n도입 장비 내역\n"),
+     ("발주처 제공", "o 실행 환경: AI-OS 인프라 구간(서버), GPU 자원, 내부망 및 로컬 언어모델 실행 자원은 발주기관이 제공함\n"
+                  "o 신규 하드웨어 구입과 GPU·내부망 자원의 조달은 본 사업 범위에 포함하지 아니함\n"
+                  "- 신규 하드웨어 구입비는 총사업비에 포함되지 아니하며 발주기관이 별도 부담·조달함\n"),
+     ("발주처 제공", "- 기 도입 물리 서버(GPU 학습서버, 개발·테스트 서버) 및 스토리지 연동 운영체제 설치·최적화\n"
+                  "○ 기존 온프레미스 서버를 대상으로 주요 SW 실행에 필요한 운영체제 설치·구성\n○ 기 도입된 물리 서버·GPU·스토리지 장비와의 드라이버 호환성 확보\n"),
+     ("별도 발주",  "※ 인프라 구간에 탑재할 서버 및 전용망 회선·보안장비는 발주기관이 별도 발주로 확보하여 제공한다\n인프라 구간: 발주기관 별도 발주 장비\nGPU 서버는 별도 사업으로 도입 예정\n"),
+     ("임차·클라우드", "- 테스트 환경은 정식 서비스 이관 시점까지 제공되어야 하며, 인프라 사용료 및 관련 제반 비용은 제안금액에 포함\n"
+                   "- GPU 클라우드 임차 비용은 사업자가 부담한다\n클라우드(IaaS) 이용료는 사업비에 포함하여 지급한다\n"),
+     ("HW 없음",   "챗봇 시나리오를 설계하고 상담 지식을 구축한다.\n민원 응대 품질을 개선한다.\n"),
+     ("주체 불명",  "GPU 자원 사용률을 모니터링한다.\nGPU 메모리 점유율을 대시보드에 표시한다.\nGPU 온도를 수집한다.\n")]
+ok13=0
+for exp,txt in C13:
+    r=hs.analyze(PAD+txt, 300_000_000); good=r["who"]==exp; ok13+=good
+    print(("✓" if good else "✗")+f" {r['who']:<8}{r['conf']:<3} {txt[:46].strip()}"+("" if good else f"   ← 기대 {exp} {r['score']}"))
+# 상투 문구(보안·반납·교육)는 조달 근거가 아니다
+r=hs.analyze(PAD+"발주기관으로부터 제공받은 제반 자료, 장비, 서류는 전량 발주기관에 반납하여야 한다.\n제안사는 교육에 필요한 교재, 기자재, 장소 등 제반 비용 일체를 자체 부담\n",0)
+g=r["who"]=="HW 없음"; ok13+=g; print(("✓" if g else "✗")+f" 상투 문구 무시 → {r['who']}")
+# GPU 모델·수량, RFP 명시 금액으로만 실질 사업비를 계산한다 (추정 금지)
+r=hs.analyze(PAD+"○ NVIDIA Blackwell B200 GPU 8개 또는 동등 이상\nGPU: L40S 48GB × 4\n○ 사업예산: 800,000,000원(부가세 포함)\n- 장비 도입비 300,000,000원\n- 상용SW 구매비 100,000,000원\n제안사는 서버를 납품하여야 한다.\n",0)
+g=[x["model"] for x in r["gpus"]][:2]==["B200","L40S"] and r["gpus"][1]["qty"]=="4" and r["net"]==400_000_000 and r["netBasis"]=="RFP 명시"; ok13+=g
+print(("✓" if g else "✗")+f" GPU {[(x['model'],x['qty']) for x in r['gpus']]} · 실질 {r['net']} ({r['netBasis']})")
+r=hs.analyze(PAD+"GPU: L40S 48GB × 4\n제안사는 서버를 납품하여야 한다.\n",500_000_000)
+g=r["net"] is None and r["netBasis"]=="금액 미기재"; ok13+=g; print(("✓" if g else "✗")+f" 금액이 없으면 계산하지 않음 → {r['netBasis']}")
+try: hs.validate_review({"who":"사업자 조달","conf":"높음","summary":"서버를 우리가 납품한다.","netBasis":"추정","quote":"x"}); g=False
+except ValueError: g=True
+ok13+=g; print(("✓" if g else "✗")+" 정독 기록에 추정 금액 기준은 거부")
+print(f"HW 조달 회귀 {ok13}/{len(C13)+4}")
