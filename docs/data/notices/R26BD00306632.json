@@ -1,8 +1,8 @@
 {
  "id": "R26BD00306632",
  "name": "2027년 전북AI 평가시스템 및 디지털 디딤돌반, 디지털역량강화 교원 연수 위탁용역(긴급)",
- "parser": 4,
- "checkedAt": "2026-11-26T23:41:10",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:42:42",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00306632&fileType=BFDTL&fileSeq=1",
@@ -114,5 +114,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 29868
 }

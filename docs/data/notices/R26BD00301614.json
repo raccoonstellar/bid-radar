@@ -1,8 +1,8 @@
 {
  "id": "R26BD00301614",
  "name": "제주대학교 생성형 AI 멀티 LLM 플랫폼 이용권 및 크래딧 구입",
- "parser": 4,
- "checkedAt": "2026-11-17T23:38:04",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:42:38",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00301614&fileType=BFDTL&fileSeq=1",
@@ -122,5 +122,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 66348
 }

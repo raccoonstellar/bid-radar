@@ -1,8 +1,8 @@
 {
  "id": "R26BD00300498",
  "name": "천안시 AI기반 화재대응 솔루션 개발 용역",
- "parser": 4,
- "checkedAt": "2026-11-17T23:38:10",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:43:09",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300498&fileType=BFDTL&fileSeq=2",
@@ -98,5 +98,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 19355
 }

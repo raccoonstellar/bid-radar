@@ -1,8 +1,8 @@
 {
  "id": "R26BD00309954",
  "name": "Physical AI기반 인실리코 플랫폼 개발 운영환경",
- "parser": 4,
- "checkedAt": "2026-12-01T23:39:14",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:43:38",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309954&fileType=BFDTL&fileSeq=1",
@@ -92,5 +92,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 14406
 }

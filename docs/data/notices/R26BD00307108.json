@@ -1,8 +1,8 @@
 {
  "id": "R26BD00307108",
  "name": "AI 콜봇 고도화 사업",
- "parser": 4,
- "checkedAt": "2026-11-26T23:41:12",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:43:32",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00307108&fileType=BFDTL&fileSeq=1",
@@ -117,5 +117,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 17880
 }

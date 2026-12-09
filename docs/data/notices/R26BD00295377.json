@@ -1,8 +1,8 @@
 {
  "id": "R26BD00295377",
  "name": "헬프데스크 AI 상담지원시스템 구축 사업",
- "parser": 4,
- "checkedAt": "2026-11-05T23:41:04",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:42:29",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00295377&fileType=BFDTL&fileSeq=1",
@@ -121,5 +121,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 51788
 }

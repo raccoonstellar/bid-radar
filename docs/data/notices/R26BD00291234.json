@@ -1,8 +1,8 @@
 {
  "id": "R26BD00291234",
  "name": "『텍스타일 트랜스포메이션(TX) 구현을 위한 섬유 명장 경험 데이터 기반 AI 모델 및 직물설계 지원 기술 개발』직물설계 암묵지 데이터 구조화 및 학습용 데이터셋 구축 용역",
- "parser": 4,
- "checkedAt": "2026-10-27T23:43:57",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:42:49",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00291234&fileType=BFDTL&fileSeq=1",
@@ -118,5 +118,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 21281
 }

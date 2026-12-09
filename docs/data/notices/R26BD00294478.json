@@ -1,8 +1,8 @@
 {
  "id": "R26BD00294478",
  "name": "AI 기반 완전자율형 스마트양식 제어 플랫폼 개발",
- "parser": 4,
- "checkedAt": "2026-11-03T23:38:03",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:43:02",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294478&fileType=BFDTL&fileSeq=1",
@@ -121,5 +121,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 59161
 }

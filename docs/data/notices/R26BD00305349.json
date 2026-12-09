@@ -1,8 +1,8 @@
 {
  "id": "R26BD00305349",
  "name": "AX 프라이버시 통합지원 운영",
- "parser": 4,
- "checkedAt": "2026-11-24T08:57:34",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:43:30",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00305349&fileType=BFDTL&fileSeq=1",
@@ -109,5 +109,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 29378
 }

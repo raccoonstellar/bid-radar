@@ -1,8 +1,8 @@
 {
  "id": "R26BD00305363",
  "name": "(2026/27 EIPP 카자흐스탄) 전력공급 안정화를 위한 지능형 스마트그리드 구축 마스터플랜 수립",
- "parser": 4,
- "checkedAt": "2026-11-24T08:57:31",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:43:25",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00305363&fileType=BFDTL&fileSeq=1",
@@ -128,5 +128,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 39046
 }

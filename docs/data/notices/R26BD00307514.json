@@ -1,8 +1,8 @@
 {
  "id": "R26BD00307514",
  "name": "공단형 AI 플랫폼 구축",
- "parser": 4,
- "checkedAt": "2026-11-26T23:41:13",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:43:35",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00307514&fileType=BFDTL&fileSeq=1",
@@ -132,5 +132,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 84387
 }

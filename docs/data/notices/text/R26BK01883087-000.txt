@@ -2338,3 +2338,145 @@ D
                     성         명 :               (인)
 
 영남이공대학교총장 귀하
+
+
+##### 붙임3 기자재 및 비품 물품사양서.hwp #####
+기자재 및 비품 물품사양서
+
+“학생 취업만족도 최우선 실현을 위한 대학 핵심역량 집중”
+
+2026. 11.
+
+영남이공대학교
+
+1. 물품 개요
+
+  가. 물품명: 대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버
+
+  나. 수량: 1대
+
+  다. 설치장소: 영남이공대학교 AI융합대학 1층 서버실
+
+  라. 도입 목적
+
+    1) 대학 자체 대규모 언어모델(Local LLM) 개발·학습·추론을 위한 연산 인프라 확보
+
+    2) 교육·행정 데이터의 교내 처리를 통한 보안성 확보 및 개인정보 보호
+
+    3) AI 융합교육과 대학 특화 AI 서비스의 안정적 운영 기반 마련
+
+  마. 주요 활용
+
+    1) 대학 자체 구축 sLLM/LLM 모델의 데이터 전처리, 파인튜닝(Fine-tuning), 사전학습 및
+
+       고속 추론
+
+    2) AI·DX 전공 교과목 실습, 캡스톤디자인, 현장문제 해결형 PBL 프로젝트의 동시 접속 
+
+       공용 교육장비 활용
+
+    3) AI Academy, 교원·직원 역량강화 프로그램 및 교육·행정 업무자동화 AI 서비스 운영
+
+2. 세부 사양
+
+  가. 물품명: 대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버
+
+항목
+
+요구사양
+
+GPU
+
+8x NVIDIA Blackwell GPUs
+
+GPU Memory
+
+1,440GB total, 64TB/s HBM3e bandwidth
+
+Performance
+
+72 petaFLOPS FP8 training and 144 petaFLOPS FP4 inference
+
+NVIDIA® NVSwitch™
+
+2x
+
+NVIDIA NVLink Bandwidth
+
+14.4 TB/s aggregate bandwidth
+
+System Power Usage
+
+~14.3kW max
+
+CPU
+
+2 Intel® Xeon® Platinum 8570 Processors
+
+112 Cores total, 2.1 GHz (Base),
+
+4 GHz (Max Boost)
+
+System Memory
+
+2TB, configurable to 4TB
+
+Networking
+
+4x OSFP ports serving 8x single-port NVIDIA ConnectX-7 VPI
+
+  >Up to 400Gb/s NVIDIA InfiniBand/Ethernet
+
+2x dual-port QSFP112 NVIDIA BlueField-3 DPU
+
+  >Up to 400Gb/s InfiniBand/Ethernet
+
+Management Network
+
+10Gb/s onboard NIC with RJ45
+
+100Gb/s dual-port ethernet NIC
+
+Host baseboard management controller (BMC) with RJ45
+
+Storage
+
+OS: 2x 1.9TB NVMe M.2
+
+Internal storage: 8x 3.84TB NVMe U.2
+
+Software
+
+NVIDIA AI Enterprise – Optimized AI Software
+
+NVIDIA Mission Control – AI Data Center Operations and Orchestration with  
+
+NVIDIA Run:ai Technology
+
+NVIDIA DGX OS / Ubuntu – Operating System
+
+Rack Units (RU)
+
+10 RU
+
+System Dimensions
+
+Height: 17.5in (444mm)
+
+Width: 19.0in (482.2mm)
+
+Length: 35.3in (897.1mm)
+
+Operating Temperature
+
+5–30°C (41–86°F)
+
+Enterprise Support
+
+Three-year Enterprise Business-Standard Support for hardware and software 
+
+24/7 Enterprise Support portal access
+
+Live agent support during local business hours
+
+  끝.

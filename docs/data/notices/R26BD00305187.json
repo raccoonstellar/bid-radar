@@ -1,8 +1,8 @@
 {
  "id": "R26BD00305187",
  "name": "AI 기반 서·논술형 평가 평가지원시스템 솔루션 도입 및 운영 용역",
- "parser": 4,
- "checkedAt": "2026-11-23T23:37:19",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:43:14",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00305187&fileType=BFDTL&fileSeq=1",
@@ -123,5 +123,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 116539
 }

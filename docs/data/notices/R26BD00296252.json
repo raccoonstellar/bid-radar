@@ -1,8 +1,8 @@
 {
  "id": "R26BD00296252",
  "name": "AI 실시간 경정 경주수면 수초 탐지시스템 구축 용역(긴급)",
- "parser": 4,
- "checkedAt": "2026-11-07T23:38:28",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:42:40",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296252&fileType=BFDTL&fileSeq=1",
@@ -120,5 +120,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 37418
 }

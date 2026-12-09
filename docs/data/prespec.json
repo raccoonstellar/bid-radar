@@ -592,42 +592,6 @@
 "sector":"교육"
 },
 {
-"id":"R26BD00309954",
-"name":"Physical AI기반 인실리코 플랫폼 개발 운영환경",
-"inst":"건양대학교 산학협력단",
-"order":"건양대학교 산학협력단",
-"amount":250000000,
-"rgst":"2026-12-01 22:17",
-"opnClse":"2026-12-06 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"김봉환",
-"tel":"041-730-5622",
-"dlvr":"",
-"dlvrDays":180,
-"div":"일반용역",
-"chg":"2026-12-01 22:17",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00309954",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309954&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-12-02",
-"bid":null,
-"instGroup":"교육",
-"instType":"대학·산학협력단",
-"sector":"교육"
-},
-{
 "id":"R26BD00299166",
 "name":"한림대학교 글로컬 사업 관련 전공 특화 H-LLM 기반 AI 교육서비스 연계 적용 구축 용역 업체 선정",
 "inst":"한림대학교",
@@ -1601,7 +1565,7 @@
 "closeDt":"2026-12-16 10:00:00",
 "url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855842&bidPbancOrd=000",
 "how":"api",
-"inPipeline":true,
+"inPipeline":false,
 "foundOn":"2026-12-02"
 },
 "instGroup":"정부",
@@ -1765,5 +1729,51 @@
 "instGroup":"민간",
 "instType":"민간기업",
 "sector":"민간(업종 미상)"
+},
+{
+"id":"R26BD00309954",
+"name":"Physical AI기반 인실리코 플랫폼 개발 운영환경",
+"inst":"건양대학교 산학협력단",
+"order":"건양대학교 산학협력단",
+"amount":250000000,
+"rgst":"2026-12-01 22:17",
+"opnClse":"2026-12-06 23:59",
+"bidNos":[],
+"sw":"Y",
+"ofcl":"김봉환",
+"tel":"041-730-5622",
+"dlvr":"",
+"dlvrDays":180,
+"div":"일반용역",
+"chg":"2026-12-01 22:17",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00309954",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309954&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-02",
+"bid":{
+"id":"R26BK01889676-000",
+"no":"R26BK01889676",
+"ord":"000",
+"name":"Physical AI 기반 인실리코 플랫폼 개발 운영 환경",
+"closeDt":"2026-12-21 10:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01889676&bidPbancOrd=000",
+"how":"bfspec",
+"inPipeline":true,
+"foundOn":"2026-12-09"
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
 }
 ]

@@ -1,8 +1,8 @@
 {
  "id": "R26BD00295037",
  "name": "2026학년도 AI 기반 차세대 학습경험플랫폼(LXP) 구축",
- "parser": 4,
- "checkedAt": "2026-11-04T23:41:38",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:43:07",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00295037&fileType=BFDTL&fileSeq=1",
@@ -114,5 +114,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 84834
 }

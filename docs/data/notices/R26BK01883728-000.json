@@ -1,8 +1,8 @@
 {
  "id": "R26BK01883728-000",
  "name": "2026년(2차년도) AI 기반의 학생역량관리(SCM)시스템 고도화 구축 계약 ",
- "parser": 4,
- "checkedAt": "2026-12-07T23:38:02",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:42:02",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883728&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
@@ -15,7 +15,7 @@
   {
    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883728&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
    "name": "신안산대학교_AI 기반의 학생역량관리(SCM)시스템 고도화 구축_제안요청서.pdf",
-   "doc": "공고",
+   "doc": "제안요청서",
    "kind": "pdf",
    "bytes": 430798,
    "chars": 54011
@@ -124,5 +124,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 1,
  "textChars": 58537
 }

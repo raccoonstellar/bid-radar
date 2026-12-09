@@ -1,8 +1,8 @@
 {
  "id": "R26BK01886216-000",
  "name": "온프레미스 기반 AI 인프라·데이터 허브 구축  및 임상 AI 서비스 실증 사업(재공고)",
- "parser": 4,
- "checkedAt": "2026-12-07T23:38:06",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:42:06",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886216&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
@@ -122,5 +122,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 15579
 }

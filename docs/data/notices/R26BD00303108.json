@@ -1,8 +1,8 @@
 {
  "id": "R26BD00303108",
  "name": "미래교원 역량 강화를 위한 ｢AI 마이크로티칭 랩｣ 1단계 구축 사업",
- "parser": 4,
- "checkedAt": "2026-11-19T23:39:37",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:43:12",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00303108&fileType=BFDTL&fileSeq=1",
@@ -122,5 +122,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 56297
 }

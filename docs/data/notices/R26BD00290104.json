@@ -1,8 +1,8 @@
 {
  "id": "R26BD00290104",
  "name": "2026년 중장년 정책 AI 시스템 도입 사업",
- "parser": 4,
- "checkedAt": "2026-10-26T23:38:03",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:42:44",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00290104&fileType=BFDTL&fileSeq=1",
@@ -129,5 +129,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 138594
 }

@@ -1,8 +1,8 @@
 {
  "id": "R26BK01883087-000",
  "name": "대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
- "parser": 4,
- "checkedAt": "2026-12-07T23:37:57",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:41:26",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883087&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
@@ -23,7 +23,7 @@
   {
    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883087&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
    "name": "붙임2 제안요청서(고성능 AI서버).hwp",
-   "doc": "공고",
+   "doc": "제안요청서",
    "kind": "hwp",
    "bytes": 88576,
    "chars": 22451
@@ -31,8 +31,10 @@
   {
    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883087&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
    "name": "붙임3 기자재 및 비품 물품사양서.hwp",
-   "doc": "공고",
-   "unread": true
+   "doc": "제안요청서",
+   "kind": "hwp",
+   "bytes": 58880,
+   "chars": 1992
   },
   {
    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883087&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03",
@@ -139,5 +141,6 @@
   }
  },
  "status": "ok",
- "textChars": 27779
+ "rfpRead": 2,
+ "textChars": 29808
 }

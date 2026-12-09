@@ -1,8 +1,8 @@
 {
  "id": "R26BD00293288",
  "name": "국민인공지능서비스혁신추진단 온프레미스SW 개발 환경 구성 용역",
- "parser": 4,
- "checkedAt": "2026-11-02T23:38:09",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:43:34",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00293288&fileType=BFDTL&fileSeq=1",
@@ -117,5 +117,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 44928
 }

@@ -1,8 +1,8 @@
 {
  "id": "R26BK01864440-000",
  "name": "한국인공지능고 기숙사 증축공사 설계공모",
- "parser": 4,
- "checkedAt": "2026-11-30T23:39:40",
+ "parser": 5,
+ "checkedAt": "2026-12-08T23:42:17",
  "files": [
   {
    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864440&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05",
@@ -113,5 +113,6 @@
   }
  },
  "status": "ok",
+ "rfpRead": 0,
  "textChars": 10076
 }
