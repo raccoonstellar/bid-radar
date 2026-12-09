@@ -26,6 +26,38 @@ _RFP_NAME = re.compile(r"제안\s*요청|과업\s*(지시|내용|설명)|규격�
 # 임차·클라우드 = 사는 게 아니라 빌림(비용 부담 주체는 근거 문장 확인) / 혼합 = 일부 제공 + 일부 납품
 # RFP 미확보 = 공고문만 읽혔고 제안요청서·과업지시서는 못 읽음 → "HW 없음"이라고 말할 수 없는 상태
 
+# 핵심 질문 — "이 과업을 하려면 HW 를 새로 사 들고 들어가야 하는가" 의 답. 화면 맨 앞에 이것을 보여준다
+BUY = {"사업자 조달": "필요", "혼합": "일부", "임차·클라우드": "임차", "발주처 제공": "불필요", "별도 발주": "불필요", "HW 없음": "불필요",
+       "주체 불명": "미확인", "RFP 미확보": "미확인"}
+OWN = ("기 보유", "신규 제공 예정", "외부 연계")           # 발주처 쪽 자원의 상태 — 이미 있는가, 새로 사서 줄 예정인가, 외부 공용 자원인가
+# 발주처 장비를 쓰더라도 "성능이 안 나오면 교체·증설은 사업자 비용" 조항이 있으면 결국 우리가 살 수 있다
+_EXPAND = re.compile(r"(?:교체|증설|추가\s*도입)[^.。\n]{0,40}(?:사업자|제안사|계약\s*상대자|수행사|낙찰자)[^.。\n]{0,15}(?:비용|부담|책임)|"
+                     r"(?:사업자|제안사|계약\s*상대자|수행사|낙찰자)[^.。\n]{0,30}(?:비용|부담|책임)[^.。\n]{0,20}(?:교체|증설)")
+
+# 발주처 스탠스 — RFP 단계라 확정은 아니지만 "모자라면 누가 사 오라는 태도인가"는 문장에 드러난다
+STANCE = ["사업자 전량 납품", "보유 자원 우선·부족분 사업자", "보유 자원 우선·추가는 협의", "발주처 전부 제공", "추가 HW 없이 수행", "언급 없음"]
+_STANCE_RX = [
+    ("보유 자원 우선·부족분 사업자", _EXPAND),
+    ("보유 자원 우선·부족분 사업자", re.compile(r"(?:부족|미달|미충족|필요)\s*(?:할\s*경우|시|한\s*경우)[^.。\n]{0,40}(?:사업자|제안사|계약\s*상대자|수행사)[^.。\n]{0,25}(?:부담|비용|도입|증설|추가)")),
+    ("보유 자원 우선·추가는 협의", re.compile(r"추가\s*(?:인프라|장비|H\s*/\s*W|하드웨어|서버|자원)[^.。\n]{0,40}(?:협의|협상|분담|제안)|(?:H\s*/\s*W|하드웨어|장비|서버)\s*구성[^.。\n]{0,30}변경[^.。\n]{0,30}(?:추가\s*제안|협의)|도입\s*범위[^.。\n]{0,12}비용\s*분담")),
+    ("추가 HW 없이 수행",         re.compile(r"(?:하드웨어|H\s*/\s*W|서버|장비)\s*(?:의\s*)?추가\s*(?:확장|도입|증설|구매)\s*없이|별도\s*(?:서버|장비|H\s*/\s*W)\s*(?:구축|도입|구매)\s*없이")),
+    ("발주처 전부 제공",           re.compile(r"하드웨어는\s*발주\s*기관\s*제공|(?:신규\s*)?(?:하드웨어|H\s*/\s*W)\s*(?:구입|구매|도입)(?:비)?[^.。\n]{0,40}(?:포함하지\s*아니|포함되지\s*아니|포함하지\s*않|제외)")),
+    ("보유 자원 우선·추가는 협의", re.compile(r"(?:보유|기존|기\s*구축)[^.。\n]{0,40}(?:최대한|우선)\s*(?:재?활용|검토|이용)")),
+]
+
+def stance_of(lines, who):
+    """→ (스탠스, 근거 줄). 못 찾으면 조달 주체에서 기본값"""
+    for name, rx in _STANCE_RX:
+        for l in lines:
+            if 12 <= len(l) <= 320 and rx.search(l) and not _NOISE.search(l): return name, l[:220]
+    return ("사업자 전량 납품" if who == "사업자 조달" else "언급 없음"), ""
+
+def buy_of(r):
+    """→ 필요 / 일부 / 임차 / 불필요 / 미확인. 발주처 제공이어도 '부족분은 사업자' 스탠스면 '일부'로 올린다"""
+    b = BUY.get(r.get("who"), "미확인")
+    if b == "불필요" and r.get("stance") == "보유 자원 우선·부족분 사업자": b = "일부"
+    return b
+
 _GPU_MODEL = r"(?:H100|H200|H20|A100|A40|L40S|L40|L4|T4|V100|B200|GB200|RTX\s?A?\d{4}(?:\s?Ada)?|RTX\s?PRO\s?\d{4}|A6000|A5000|[45]090|MI300X?|Gaudi\s?\d?)"
 _HW = re.compile(r"장비\s*(?:납품|설치)\s*및|장비\s*내역|GPU|그래픽\s*카드|" + _GPU_MODEL + r"\b|서버|스토리지|워크스테이션|하드웨어|H\s*/\s*W|\bHW\b|어플라이언스|NPU|전산\s*장비|인프라\s*장비|"
                  r"네트워크\s*장비|L[234]\s*스위치|백업\s*장비|장비\s*(도입|납품|구매|구성)|도입\s*장비|납품\s*장비", re.I)
@@ -163,6 +195,8 @@ def analyze(text, amount=0):
                 score[k] += w
                 break
     gpus = _gpus(L); money = _money(L)
+    own_auto = "기 보유" if any(re.search(r"기\s*(?:보유|구축|도입)|기존\s*(?:\S{1,8}\s*)?(?:장비|인프라|서버|GPU)", l) for l in ev["발주처"]) else \
+               "신규 제공 예정" if (ev["별도"] or any(re.search(r"예정|병렬|구축\s*중", l) for l in ev["발주처"])) else ""
     hw_mention = n["gpu"] + n["storage"] + n["ecr"] + sum(1 for l in L if re.search(r"서버\s*(도입|구매|납품|증설)|하드웨어\s*(도입|구매|납품)|H\s*/\s*W\s*(도입|구매|납품)|장비\s*(도입|납품)", l))
     s, c, sep, r = score["사업자"], score["발주처"], score["별도"], score["임차"]
     top = max(s, c, sep, r)
@@ -186,7 +220,9 @@ def analyze(text, amount=0):
     elif hw_amt or sw_amt: basis = "RFP 금액 불일치 — 원문 확인"
     out = {"v": VER, "who": who, "conf": conf, "by": "auto", "n": n, "score": score, "gpus": gpus,
            "evid": {k: v[:3] for k, v in ev.items() if v}, "money": {k: v for k, v in money.items() if v},
+           "stance": "", "stanceLine": "", "own": own_auto if who in ("발주처 제공", "별도 발주", "혼합") else "",
            "base": base, "baseSrc": base_src, "hwAmount": hw_amt, "swAmount": sw_amt, "net": net, "netBasis": basis}
+    out["stance"], out["stanceLine"] = stance_of(L, who) if who not in ("HW 없음",) else ("언급 없음", "")
     return out
 
 
@@ -196,7 +232,7 @@ def excerpt(text, limit=7000):
     for i, l in enumerate(L):
         hit = (_HW.search(l) and (any(rx.search(l) for pats in _RX.values() for rx, _ in pats) or re.search(_GPU_MODEL, l, re.I) or re.search(r"GPU", l))) \
               or (_AMT.search(l) and (_M_HW.search(l) or _M_SW.search(l) or _M_DEV.search(l) or _M_TOT.search(l)) and len(l) < 220) \
-              or re.search(r"ECR\s*-\s*\d", l)
+              or re.search(r"ECR\s*-\s*\d", l) or any(rx.search(l) for _, rx in _STANCE_RX)
         if hit and not (_NOISE.search(l) and not re.search(r"GPU", l)):
             keep.update(range(max(0, i - 1), min(len(L), i + 3)))
     out, last, size = [], -2, 0
@@ -244,6 +280,9 @@ def validate_review(r):
         if r.get(k) is not None and not isinstance(r[k], (int, float)): raise ValueError(f"{k} 는 숫자(원) 또는 null")
     if r.get("netBasis") not in ("RFP 명시", "금액 미기재"): raise ValueError("netBasis 는 'RFP 명시' 또는 '금액 미기재' — 추정 금액은 쓰지 않는다")
     if r.get("netBasis") == "금액 미기재" and r.get("net") is not None: raise ValueError("금액 미기재면 net 은 null")
+    if r.get("own") not in (None, "") + OWN: raise ValueError(f"own 은 {OWN} 중 하나 또는 생략")
+    if r.get("stance") not in STANCE: raise ValueError(f"stance(발주처 스탠스)는 {STANCE} 중 하나")
+    if r.get("stanceLine") and len(r["stanceLine"]) > 220: raise ValueError("stanceLine 은 220자 이내 원문")
     if not r.get("quote") or len(r["quote"]) > 200: raise ValueError("quote: 판정 근거가 된 원문 한 줄(200자 이내)")
 
 
@@ -274,11 +313,14 @@ def main():
             r = {**r, **{k: v for k, v in rv.items() if k != "textHash"}, "auto": {"who": r["who"], "conf": r["conf"]}, "stale": stale}
             if stale: todo.append((i, name, "원문 변경"))
         elif r["rfp"] and (r["who"] != "HW 없음" or r["n"]["gpu"]): todo.append((i, name, f"자동 {r['who']}({r['conf']})"))   # RFP 를 못 읽은 건은 검토할 원문이 없다
-        out[i] = r; stat[r["who"]] = stat.get(r["who"], 0) + 1
+        r["buy"] = buy_of(r)
+        out[i] = r; stat[r["who"]] = stat.get(r["who"], 0) + 1; bstat = stat.setdefault("_buy", {}); bstat[r["buy"]] = bstat.get(r["buy"], 0) + 1
     if a[:1] == ["--todo"]:
         for i, name, why in todo: print(f"{i}\t{why}\t{name[:50]}")
         print(f"# 정독 검토 대상 {len(todo)}건", file=sys.stderr); return
     json.dump(out, open(f"{DATA}/hw.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    bs = stat.pop("_buy", {})
+    print(f"[HW 구매] 필요 {bs.get('필요', 0)} · 일부 {bs.get('일부', 0)} · 임차 {bs.get('임차', 0)} · 불필요 {bs.get('불필요', 0)} · 미확인 {bs.get('미확인', 0)}")
     print(f"[HW 조달] {len(out)}건 → " + " · ".join(f"{k} {stat[k]}" for k in WHO if k in stat) + f" · 정독 검토 {sum(1 for r in out.values() if r.get('by') == 'review')}건 · 검토 대기 {len(todo)}건")
 
 

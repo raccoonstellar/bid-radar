@@ -304,6 +304,15 @@ def process(bid, force=False):
             new_rfp = any(f["url"] not in have for f in bid.get("rfp") or [])   # 제안요청서가 뒤늦게 올라온 경우 다시 읽는다
             if prev.get("status") in ("ok", "no-attachment") and prev.get("parser", 1) >= PARSER and not new_rfp: return "skip"
         except Exception: pass   # 깨진 기록이면 다시
+    # 제안요청서(e-발주 첨부) 목록은 그날 조회된 공고에만 붙는다. 다시 읽을 때 목록이 비어 있으면 지난번에 읽은 제안요청서 주소를 이어받는다
+    # (안 그러면 재판독이 제안요청서를 빼고 공고문만 남긴다 — 12-09 에 실제로 발생)
+    if os.path.exists(path):
+        try:
+            old = [f for f in json.load(open(path, encoding="utf-8")).get("files", []) if f.get("url") and f.get("doc") not in (None, "", "공고")]
+            got = {f["url"] for f in bid.get("rfp") or []} | set(bid.get("docUrls") or [])
+            keep = [{"url": f["url"], "name": f.get("name", ""), "doc": f.get("doc")} for f in old if f["url"] not in got]
+            if keep: bid = {**bid, "rfp": (bid.get("rfp") or []) + keep}
+        except Exception: pass
     items = urls_for(bid); urls = [p[0] for p in items]; meta = {p[0]: p for p in items}
     rec = {"id": bid["id"], "name": bid.get("name"), "parser": PARSER, "checkedAt": dt.datetime.now().isoformat(timespec="seconds"),
            "files": [], "gate": {}, "status": "no-attachment"}

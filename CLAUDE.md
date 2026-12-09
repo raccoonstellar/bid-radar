@@ -30,12 +30,15 @@ GitHub Pages 대시보드도 이 브랜치의 `/docs`를 본다. `main`은 코�
    2. 건마다 `python3 hw_scope.py --excerpt <ID>` 로 발췌문을 읽는다. 발췌만으로 판단이 안 서면 `docs/data/notices/text/<ID>.txt` 에서 해당 대목을 더 읽는다
    3. `python3 hw_scope.py --set <ID> '<JSON>'` 으로 기록 (`docs/data/hw_review.json`). JSON 키:
       - `who`: 사업자 조달 / 혼합 / 임차·클라우드 / 발주처 제공 / 별도 발주 / HW 없음 / 주체 불명
+      - `stance`(**필수**): 발주처 스탠스 — 사업자 전량 납품 / 보유 자원 우선·부족분 사업자 / 보유 자원 우선·추가는 협의 / 발주처 전부 제공 / 추가 HW 없이 수행 / 언급 없음. RFP 단계라 확정은 아니지만 "모자라면 누가 사 오라는 태도인가"를 문장에서 읽는다("성능 미달 시 교체·증설은 사업자 비용", "추가 인프라의 비용분담은 협상으로", "기존 하드웨어 추가 확장 없이" 등). `stanceLine` 에 그 원문 한 줄
+      - `own`(선택): 발주처 자원 상태 — 기 보유 / 신규 제공 예정 / 외부 연계
       - `conf`: 높음·보통·낮음 — 원문에 주체가 명시돼 있으면 높음, 정황이면 보통, 추측이면 낮음(이때 who 는 주체 불명이 낫다)
       - `summary`: 영업 담당이 한 번에 읽을 한두 문장(200자 이내). 무엇을 누가 조달하는지, 우리 몫에 어떤 영향인지
       - `items`: `[{"구분","수량","사양","부담"}]` — 부담은 우리 / 발주처 / 별도 발주 / 임차(우리) / 임차(발주처) / 파트너 / 미정
       - `base`(RFP 사업예산, 원), `hwAmount`, `swAmount`, `net`, `netBasis`: **RFP 에 적힌 금액만 쓴다.** HW 금액이 안 적혀 있으면 `net: null`, `netBasis: "금액 미기재"`. 시세·사양으로 추정한 금액은 적지 않는다. HW 부담이 전혀 없고 사업예산이 명시돼 있으면 `net = base`, `netBasis: "RFP 명시"`
       - `quote`: 판정 근거가 된 원문 한 줄(200자 이내, 원문 그대로)
    4. 끝나면 `python3 hw_scope.py` 를 한 번 더 실행해 `hw.json` 에 반영
+   - 화면 맨 앞에는 `who`·`stance` 에서 계산한 **HW 구매 필요 여부**(필요 / 일부 / 임차 / 불필요 / 미확인)가 나온다. 발주처 제공이어도 스탠스가 "부족분 사업자"면 "일부"가 된다
    - 이것은 **사실 추출**이다. 참여 여부·Go/No-Go 판단은 적지 않는다
 3. `git add docs/data && git commit -m "radar YYYY-MM-DD: 수집 N건 통과 M건" && git push origin claude/radar`
 4. 완료 보고: `docs/data/runs.json` 첫 항목(total·pass·buckets·drops) + OPEN 상위 5건(점수·D-day·금액·공고명·포지션) + 개찰결과 신규 건수(유찰 포함)·3년 소급 진행 상태(`[소급]` 줄, 미분류 기관 건수) + 투찰 이력 수집 현황(`[투찰 이력]` 줄: 투찰자 확보·대기 건수, 포지큐브 투찰 건수, 5년 선행 사업 목록 건수) + 사전규격 신규·보관 건수(실패 시 probe 오류 문구) + HW 조달(`[HW 조달]` 줄: 유형별 건수·정독 검토·대기 건수, 이번에 정독한 건 중 "사업자 조달·혼합·임차" 건의 이름과 한 줄 요약, RFP 미확보 건수) + 공고서 확인 결과(`docs/data/notices/index.json`: ok/실패/첨부없음 건수, 공동수급 불허·차등제·방문제출로 잡힌 건 이름)
@@ -62,5 +65,5 @@ GitHub Pages 대시보드도 이 브랜치의 `/docs`를 본다. `main`은 코�
 - `docs/` GitHub Pages 대시보드 (`docs/data/*.json` 을 읽음)
 - `bidhist.py` 투찰 이력 수집기 / `docs/history.html` 투찰 이력 레이더(업체별 투찰 이력·경쟁사 패턴·투찰가 시뮬레이터)
 - `inst_class.py` 수요기관명 → 대분류·세부·산업 분류 규칙. 고치면 `test_filter.py` 의 기관 분류 회귀(32케이스)를 돌린다. 화면 필터 목록(`docs/index.html` 의 IGROUPS·ISECTORS)과 값이 같아야 한다
-- `hw_scope.py` HW 조달 판독(자동 추출 + 정독 검토 기록·검증). 규칙을 고치면 `test_filter.py` 의 HW 조달 회귀(11케이스)를 돌린다. 화면은 `docs/index.html` 의 hwChip·hwPanel
+- `hw_scope.py` HW 조달 판독(자동 추출 + 정독 검토 기록·검증). 규칙을 고치면 `test_filter.py` 의 HW 조달 회귀(14케이스)를 돌린다. 화면은 `docs/index.html` 의 hwChip·hwPanel
 - `rfp_brief.py` 제안요청서 → 영업용 요약(목적·주요 과업·요구사항·참가자격·우리 접점) → `docs/data/briefs.json` (read_notice 가 생성)

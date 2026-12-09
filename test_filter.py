@@ -289,3 +289,11 @@ try: hs.validate_review({"who":"사업자 조달","conf":"높음","summary":"서
 except ValueError: g=True
 ok13+=g; print(("✓" if g else "✗")+" 정독 기록에 추정 금액 기준은 거부")
 print(f"HW 조달 회귀 {ok13}/{len(C13)+4}")
+# 발주처 스탠스·구매 필요 여부
+r=hs.analyze(PAD+"※ RAG+sLLM 은 재단에서 제공하는 GPU서버에 구축\nGPU 자원은 발주기관이 제공함\n기 보유 GPU 서버를 활용한다\n성능 미달 시 장비 교체 또는 증설은 사업자 비용으로 한다.\n",0); r["buy"]=hs.buy_of(r)
+g=r["who"]=="발주처 제공" and r["stance"]=="보유 자원 우선·부족분 사업자" and r["buy"]=="일부"; ok13+=g; print(("✓" if g else "✗")+f" 발주처 제공 + 부족분 사업자 → 구매 {r['buy']} ({r['stance']})")
+r=hs.analyze(PAD+"계약상대자는 발주기관의 기 구축 인프라(스토리지 및 GPU 서버 등) 환경 내에서 수행한다\n기존 GPU 서버를 활용한다\n다만 발주기관 제공자원 및 추가 인프라의 도입범위·비용분담은 협상결과에 따라 확정한다.\n",0); r["buy"]=hs.buy_of(r)
+g=r["stance"]=="보유 자원 우선·추가는 협의" and r["buy"]=="불필요"; ok13+=g; print(("✓" if g else "✗")+f" 추가는 협의 → 구매 {r['buy']} ({r['stance']})")
+r=hs.analyze(PAD+"업무자동화 솔루션을 활용하여 기존 운영 중인 하드웨어 추가 확장 없이 자동화 적용이 가능하도록 구축\n기존 서버를 활용한다\n",0)
+g=r["stance"]=="추가 HW 없이 수행"; ok13+=g; print(("✓" if g else "✗")+f" 추가 확장 없이 → {r['stance']}")
+print(f"HW 조달 회귀(스탠스 포함) {ok13}/{len(C13)+7}")
