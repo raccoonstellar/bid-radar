@@ -625,7 +625,7 @@ tr.vdet .tw{background:var(--surface)}
       <label><input type="checkbox" id="hideDrop" checked> 드롭 숨기기 <span id="nDrop"></span></label>
     </div>
     <div class="ctl"><div class="seg" id="stf" role="group" aria-label="상태 필터"><button type="button" data-st="" aria-pressed="true">전체<span></span></button><button type="button" data-st="신규" aria-pressed="false">신규<span></span></button><button type="button" data-st="검토중" aria-pressed="false">검토중<span></span></button><button type="button" data-st="제안준비" aria-pressed="false">제안준비<span></span></button><button type="button" data-st="드롭" aria-pressed="false">드롭<span></span></button></div></div>
-    <div class="ctl"><span class="lbl">HW</span><div class="seg" id="hwf" role="group" aria-label="HW 조달"><button type="button" data-v="" aria-pressed="true">전체<span></span></button><button type="button" data-v="ours" aria-pressed="false" title="사업비 안에서 우리가 납품·임차 (일부 포함)">우리 부담<span></span></button><button type="button" data-v="free" aria-pressed="false" title="발주처 제공·별도 발주·HW 없음">우리 부담 없음<span></span></button><button type="button" data-v="unk" aria-pressed="false" title="주체 불명·제안요청서를 못 읽음">미확인<span></span></button></div></div>
+    <div class="ctl"><span class="lbl">HW</span><div class="seg" id="hwf" role="group" aria-label="HW 조달"><button type="button" data-v="" aria-pressed="true">전체<span></span></button><button type="button" data-v="사업자 조달" aria-pressed="false" title="GPU·서버를 사업비 안에서 우리가 납품">우리 조달<span></span></button><button type="button" data-v="혼합" aria-pressed="false" title="일부는 발주처 제공·별도 발주, 일부는 우리가 납품·임차">일부 우리<span></span></button><button type="button" data-v="임차·클라우드" aria-pressed="false" title="사는 게 아니라 빌림 — 이용료 부담 주체는 상세 확인">임차·클라우드<span></span></button><button type="button" data-v="발주처 제공" aria-pressed="false" title="발주처가 보유·제공하는 장비를 사용 — HW 비용 없음">발주처 제공<span></span></button><button type="button" data-v="별도 발주" aria-pressed="false" title="HW는 다른 계약으로 발주 — 본 사업비에 없음">별도 발주<span></span></button><button type="button" data-v="HW 없음" aria-pressed="false" title="HW 조달 언급 없음">HW 없음<span></span></button><button type="button" data-v="미확인" aria-pressed="false" title="주체 불명 또는 제안요청서를 아직 못 읽음">미확인<span></span></button></div></div>
     <div class="rows" id="openRows"></div>
     <details class="fold" id="ioFold"><summary>내 상태·메모 내보내기 / 가져오기<small>팀원끼리 수동 공유용</small></summary>
       <div class="in"><p>상태·메모·드롭 사유는 이 브라우저에만 저장됩니다. 파일로 내보내 팀원에게 보내고, 받은 파일을 가져오면 합쳐집니다. 같은 공고는 더 최근에 바꾼 쪽이 남습니다.</p>
@@ -815,11 +815,14 @@ const HW_CLS = {"사업자 조달":"warn","혼합":"warn","임차·클라우드"
 const HW_TXT = {"사업자 조달":"HW 우리 조달","혼합":"HW 일부 우리 조달","임차·클라우드":"HW 임차·클라우드","발주처 제공":"HW 발주처 제공","별도 발주":"HW 별도 발주","HW 없음":"HW 없음","주체 불명":"HW 주체 불명","RFP 미확보":"HW 미확인"};
 const HW_EV = {"사업자 조달":["사업자"],"혼합":["사업자","발주처"],"임차·클라우드":["임차","사업자"],"발주처 제공":["발주처"],"별도 발주":["별도"],"주체 불명":["사업자","발주처","임차","별도"]};
 const hwGrp = id => { const h = HW[id]; if(!h) return "unk"; return ["사업자 조달","혼합","임차·클라우드"].includes(h.who) ? "ours" : ["발주처 제공","별도 발주","HW 없음"].includes(h.who) ? "free" : "unk"; };
+const hwKey = id => { const w = (HW[id] || {}).who; return !w || w === "주체 불명" || w === "RFP 미확보" ? "미확인" : w; };   // HW 필터 값
+// 실질 사업비 문구 — HW 부담이 없으면 예산 전액이 우리 몫이다. 금액은 RFP 사업예산(VAT 포함) 기준이라 카드의 추정가격(VAT 제외)과 다르다
+const hwNetTxt = h => h.net == null ? "" : (h.base && h.net === h.base ? `전액 SW 몫 ${eokTxt(h.net)}` : `HW 제외 ${eokTxt(h.net)}`) + " (VAT 포함)";
 const eokTxt = n => n ? won(n).replace("원","") : "—";
 function hwChip(id){
   const h = HW[id]; if(!h) return "";
   const tip = h.who === "RFP 미확보" ? "공고문만 읽혔고 제안요청서·과업지시서를 못 읽었습니다 — 원문 확인" : (h.by === "review" ? "제안요청서 정독 검토 완료" : "자동 추출 — 정독 전") + ` · 확신 ${h.conf}`;
-  return `<span class="g ${HW_CLS[h.who] || "none"}" title="${esc(tip)}">${esc(HW_TXT[h.who] || h.who)}${h.by === "review" ? " ✓" : ""}${h.net != null ? ` · 실질 ${eokTxt(h.net)}` : ""}</span>`;
+  return `<span class="g ${HW_CLS[h.who] || "none"}" title="${esc(tip)}">${esc(HW_TXT[h.who] || h.who)}${h.by === "review" ? " ✓" : ""}${h.net != null ? ` · ${hwNetTxt(h)}` : ""}</span>`;
 }
 function hwPanel(id){
   const h = HW[id]; if(!h) return "";
@@ -830,7 +833,7 @@ function hwPanel(id){
   const kv = [["기준 예산", h.base ? `${eokTxt(h.base)} <small>(${esc(h.baseSrc || "")})</small>` : ""],
     ["HW 금액", h.hwAmount ? eokTxt(h.hwAmount) + " <small>(RFP 명시)</small>" : (["사업자 조달","혼합","임차·클라우드"].includes(h.who) ? "RFP에 금액 미기재" : "")],
     ["지정 상용SW", h.swAmount ? eokTxt(h.swAmount) + " <small>(RFP 명시)</small>" : ""],
-    ["HW 제외 실질 사업비", h.net != null ? `<b>${eokTxt(h.net)}</b>` : (h.netBasis && h.netBasis !== "금액 미기재" ? esc(h.netBasis) : "")]].filter(x => x[1]);
+    ["HW 제외 실질 사업비", h.net != null ? `<b>${eokTxt(h.net)}</b> <small>(VAT 포함${h.base && h.net === h.base ? " · HW 부담이 없어 사업예산 전액" : ""})</small>` : (h.netBasis && h.netBasis !== "금액 미기재" ? esc(h.netBasis) : "")]].filter(x => x[1]);
   const ev = h.by === "review" ? (h.quote ? [h.quote] : []) : (HW_EV[h.who] || []).flatMap(k => (h.evid || {})[k] || []).slice(0, 3);
   return `<div class="hwbox" data-k="${HW_CLS[h.who] || "none"}"><div class="hwh"><b>HW 조달 — ${esc((HW_TXT[h.who] || h.who).replace(/^HW /, ""))}</b><span>확신 ${esc(h.conf)} · ${src}</span></div>
     ${h.summary ? `<p class="hws">${esc(h.summary)}</p>` : ""}${items}
@@ -1004,14 +1007,14 @@ function bidRow(r, opt){
 
 function renderOpen(){
   const q = QUERY.trim().toLowerCase();
-  const all = ROWS.filter(r => r.bucket === "OPEN" && has(q, r.name, r.inst));
+  const all = ROWS.filter(r => r.bucket === "OPEN" && has(q, r.name, r.inst, HW_TXT[(HW[r.id] || {}).who] || "", (HW[r.id] || {}).who || ""));   // "발주처 제공"·"GPU" 같은 HW 판정도 검색된다
   const cnt = {}; all.forEach(r => { cnt[stOf(r)] = (cnt[stOf(r)] || 0) + 1; });
   const nDrop = cnt["드롭"] || 0;
   document.querySelectorAll("#stf button").forEach(b => { const v = b.dataset.st; b.querySelector("span").textContent = v ? (cnt[v] || 0) : all.length; b.setAttribute("aria-pressed", String(v === STF)); });
   let open = STF ? all.filter(r => stOf(r) === STF) : (HIDE_DROP ? all.filter(r => stOf(r) !== "드롭") : all);
-  const hc = {}; open.forEach(r => { const g = hwGrp(r.id); hc[g] = (hc[g] || 0) + 1; });
+  const hc = {}; open.forEach(r => { const g = hwKey(r.id); hc[g] = (hc[g] || 0) + 1; });
   document.querySelectorAll("#hwf button").forEach(b => { const v = b.dataset.v; b.querySelector("span").textContent = v ? (hc[v] || 0) : open.length; b.setAttribute("aria-pressed", String(v === HWF)); });
-  if(HWF) open = open.filter(r => hwGrp(r.id) === HWF);
+  if(HWF) open = open.filter(r => hwKey(r.id) === HWF);
   open.sort((a,b) => SORT === "score" ? ((b.score||0)-(a.score||0) || ddaySort(a, b)) : ddaySort(a, b));
   const el = document.getElementById("openRows");
   el.dataset.total = open.length;
