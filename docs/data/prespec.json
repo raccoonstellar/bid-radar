@@ -189,82 +189,6 @@
 "sector":"문화·관광·체육"
 },
 {
-"id":"R26BD00306632",
-"name":"2027년 전북AI 평가시스템 및 디지털 디딤돌반, 디지털역량강화 교원 연수 위탁용역(긴급)",
-"inst":"전북특별자치도교육청",
-"order":"전북특별자치도교육청",
-"amount":169200000,
-"rgst":"2026-11-26 09:54",
-"opnClse":"2026-11-29 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"정향미",
-"tel":"063-239-3597",
-"dlvr":"2027-02-26 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-11-26 09:54",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00306632",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00306632&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"긴급(경쟁 참여율 하락)",
-"score":11,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-27",
-"bid":null,
-"instGroup":"교육",
-"instType":"교육청·학교",
-"sector":"교육"
-},
-{
-"id":"R26BD00291234",
-"name":"『텍스타일 트랜스포메이션(TX) 구현을 위한 섬유 명장 경험 데이터 기반 AI 모델 및 직물설계 지원 기술 개발』직물설계 암묵지 데이터 구조화 및 학습용 데이터셋 구축 용역",
-"inst":"한국섬유개발연구원",
-"order":"한국섬유개발연구원",
-"amount":100000000,
-"rgst":"2026-10-27 17:52",
-"opnClse":"2026-11-01 23:59",
-"bidNos":[],
-"sw":"N",
-"ofcl":"이민석",
-"tel":"",
-"dlvr":"2027-01-31 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-27 17:52",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00291234",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00291234&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00291234&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-28",
-"bid":null,
-"instGroup":"연구",
-"instType":"연구기관·과학기술원",
-"sector":"과학기술·ICT"
-},
-{
 "id":"R26BD00291912",
 "name":"(26G057-H)AI기반 문진,진료보조체계 개발 실증 용역",
 "inst":"국방부 국군재정관리단",
@@ -481,42 +405,6 @@
 "bid":null,
 "instGroup":"교육",
 "instType":"대학·산학협력단",
-"sector":"교육"
-},
-{
-"id":"R26BD00305187",
-"name":"AI 기반 서·논술형 평가 평가지원시스템 솔루션 도입 및 운영 용역",
-"inst":"세종특별자치시교육청",
-"order":"조달청",
-"amount":393274000,
-"rgst":"2026-11-23 18:38",
-"opnClse":"2026-11-28 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"정은희",
-"tel":"070-4056-7161",
-"dlvr":"2027-12-15 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-11-23 18:38",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00305187",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00305187&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-24",
-"bid":null,
-"instGroup":"교육",
-"instType":"교육청·학교",
 "sector":"교육"
 },
 {
@@ -1110,6 +998,54 @@
 "sector":"과학기술·ICT"
 },
 {
+"id":"R26BD00306632",
+"name":"2027년 전북AI 평가시스템 및 디지털 디딤돌반, 디지털역량강화 교원 연수 위탁용역(긴급)",
+"inst":"전북특별자치도교육청",
+"order":"전북특별자치도교육청",
+"amount":169200000,
+"rgst":"2026-11-26 09:54",
+"opnClse":"2026-11-29 23:59",
+"bidNos":[
+"R26BK01865134"
+],
+"sw":"N",
+"ofcl":"정향미",
+"tel":"063-239-3597",
+"dlvr":"2027-02-26 00:00",
+"dlvrDays":0,
+"div":"일반용역",
+"chg":"2026-11-26 09:54",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00306632",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00306632&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"긴급(경쟁 참여율 하락)",
+"score":11,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-27",
+"bid":{
+"id":"R26BK01865134-000",
+"no":"R26BK01865134",
+"ord":"000",
+"name":"",
+"closeDt":"",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865134&bidPbancOrd=000",
+"how":"api",
+"inPipeline":false,
+"foundOn":"2026-12-12"
+},
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육"
+},
+{
 "id":"R26BD00307108",
 "name":"AI 콜봇 고도화 사업",
 "inst":"한국장학재단",
@@ -1117,7 +1053,9 @@
 "amount":801000000,
 "rgst":"2026-11-26 13:32",
 "opnClse":"2026-12-01 23:59",
-"bidNos":[],
+"bidNos":[
+"R26BK01878193"
+],
 "sw":"Y",
 "ofcl":"장인오",
 "tel":"053-238-2501",
@@ -1152,7 +1090,7 @@
 "name":"AI 콜봇 고도화 사업",
 "closeDt":"2027-01-13 11:00:00",
 "url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878193&bidPbancOrd=000",
-"how":"bfspec",
+"how":"api",
 "inPipeline":true,
 "foundOn":"2026-12-05"
 },
@@ -1643,6 +1581,54 @@
 },
 "instGroup":"교육",
 "instType":"대학·산학협력단",
+"sector":"교육"
+},
+{
+"id":"R26BD00305187",
+"name":"AI 기반 서·논술형 평가 평가지원시스템 솔루션 도입 및 운영 용역",
+"inst":"세종특별자치시교육청",
+"order":"조달청",
+"amount":393274000,
+"rgst":"2026-11-23 18:38",
+"opnClse":"2026-11-28 23:59",
+"bidNos":[
+"R26BK01885514"
+],
+"sw":"Y",
+"ofcl":"정은희",
+"tel":"070-4056-7161",
+"dlvr":"2027-12-15 00:00",
+"dlvrDays":0,
+"div":"일반용역",
+"chg":"2026-11-23 18:38",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00305187",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00305187&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-11-24",
+"bid":{
+"id":"R26BK01885514-000",
+"no":"R26BK01885514",
+"ord":"000",
+"name":"AI 기반 서·논술형 평가 평가지원시스템 솔루션 도입 및 운영 용역",
+"closeDt":"2026-12-30 10:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01885514&bidPbancOrd=000",
+"how":"api",
+"inPipeline":true,
+"foundOn":"2026-12-12"
+},
+"instGroup":"교육",
+"instType":"교육청·학교",
 "sector":"교육"
 },
 {
