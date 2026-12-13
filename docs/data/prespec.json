@@ -70,51 +70,6 @@
 "sector":"에너지·환경"
 },
 {
-"id":"R26BD00291461",
-"name":"2027년 서울시 생성형 AI 서비스 운영 및 유지관리",
-"inst":"서울특별시",
-"order":"서울특별시",
-"amount":234622000,
-"rgst":"2026-10-28 11:01",
-"opnClse":"2026-11-01 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"이은혜",
-"tel":"02-2133-2964",
-"dlvr":"2027-12-31 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-28 11:01",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00291461",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00291461&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00291461&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00291461&fileType=BFDTL&fileSeq=3",
-"name":"사전규격 첨부 3"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":13,
-"keywords":[
-"생성형",
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-29",
-"bid":null,
-"instGroup":"지자체",
-"instType":"광역 지자체",
-"sector":"행정·민원"
-},
-{
 "id":"R26BD00301614",
 "name":"제주대학교 생성형 AI 멀티 LLM 플랫폼 이용권 및 크래딧 구입",
 "inst":"제주대학교 디지털정보처",
@@ -187,37 +142,6 @@
 "instGroup":"공공기관",
 "instType":"공기업·공단",
 "sector":"문화·관광·체육"
-},
-{
-"id":"R26BD00291912",
-"name":"(26G057-H)AI기반 문진,진료보조체계 개발 실증 용역",
-"inst":"국방부 국군재정관리단",
-"order":"국방부 국군재정관리단",
-"amount":453000000,
-"rgst":"2026-10-28 21:12",
-"opnClse":"2026-11-03 00:00",
-"bidNos":[],
-"sw":"N",
-"ofcl":"",
-"tel":"",
-"dlvr":"",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00291912",
-"files":[],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-29",
-"bid":null,
-"instGroup":"정부",
-"instType":"중앙행정기관",
-"sector":"국방·치안·안전"
 },
 {
 "id":"R26BD00292172",
@@ -1639,7 +1563,9 @@
 "amount":198000000,
 "rgst":"2026-11-26 18:02",
 "opnClse":"2026-12-01 23:59",
-"bidNos":[],
+"bidNos":[
+"R26BK01880143"
+],
 "sw":"N",
 "ofcl":"고경만",
 "tel":"055-923-3053",
@@ -1677,8 +1603,8 @@
 "name":"공단형 AI 플랫폼 구축",
 "closeDt":"2026-12-16 17:00:00",
 "url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880143&bidPbancOrd=000",
-"how":"bfspec",
-"inPipeline":true,
+"how":"api",
+"inPipeline":false,
 "foundOn":"2026-12-05"
 },
 "instGroup":"민간",
