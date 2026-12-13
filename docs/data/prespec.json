@@ -144,42 +144,6 @@
 "sector":"문화·관광·체육"
 },
 {
-"id":"R26BD00292172",
-"name":"AI 시제품 개발·제작 지원 플랫폼 구축 용역",
-"inst":"(재)원주의료기기산업진흥원",
-"order":"(재)원주의료기기산업진흥원",
-"amount":460000000,
-"rgst":"2026-10-29 13:24",
-"opnClse":"2026-11-01 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"정현정",
-"tel":"033-760-6105",
-"dlvr":"2027-06-30 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-10-29 13:24",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00292172",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00292172&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-10-30",
-"bid":null,
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"의료·보건·복지"
-},
-{
 "id":"R26BD00294478",
 "name":"AI 기반 완전자율형 스마트양식 제어 플랫폼 개발",
 "inst":"전북특별자치도",
@@ -419,7 +383,9 @@
 "amount":726000000,
 "rgst":"2026-11-30 14:09",
 "opnClse":"2026-12-05 23:59",
-"bidNos":[],
+"bidNos":[
+"R26BK01883087"
+],
 "sw":"N",
 "ofcl":"반병탁",
 "tel":"053-650-9163",
@@ -454,7 +420,7 @@
 "name":"대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
 "closeDt":"2027-01-18 12:00:00",
 "url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883087&bidPbancOrd=000",
-"how":"bfspec",
+"how":"api",
 "inPipeline":true,
 "foundOn":"2026-12-08"
 },
