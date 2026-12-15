@@ -896,7 +896,8 @@
 "rgst":"2026-11-26 09:54",
 "opnClse":"2026-11-29 23:59",
 "bidNos":[
-"R26BK01865134"
+"R26BK01865134",
+"R26BK01903739"
 ],
 "sw":"N",
 "ofcl":"정향미",
@@ -921,12 +922,12 @@
 "position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
 "fetchedOn":"2026-11-27",
 "bid":{
-"id":"R26BK01865134-000",
-"no":"R26BK01865134",
+"id":"R26BK01903739-000",
+"no":"R26BK01903739",
 "ord":"000",
-"name":"",
-"closeDt":"",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865134&bidPbancOrd=000",
+"name":"2027년 전북AI 평가시스템 및 디지털 디딤돌반, 디지털역량강화 교원 연수 위탁용역",
+"closeDt":"2026-12-28 10:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903739&bidPbancOrd=000",
 "how":"api",
 "inPipeline":false,
 "foundOn":"2026-12-12"
