@@ -1,5 +1,58 @@
 [
 {
+"id":"R26BK01915155-000",
+"kind":"용역",
+"name":"2027~2028년 AI 민원상담시스템 유지관리 용역",
+"inst":"서울특별시 서울아리수본부",
+"winner":"(주)이씨에스텔레콤",
+"amount":729036000,
+"budget":0,
+"rate":99.0,
+"rateEst":null,
+"bidders":1,
+"score":14,
+"bucket":"OPEN",
+"fit":"키워드 적합",
+"date":"2026-12-21",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원",
+"fetchedOn":"2026-12-22",
+"raw":{
+"bidwinnrNm":"(주)이씨에스텔레콤",
+"sucsfbidAmt":"729036000",
+"sucsfbidRate":"99"
+}
+},
+{
+"id":"R26BK01832101-000",
+"kind":"용역",
+"name":"AI 대응 실전적 의정 혁신 방법론 연구",
+"inst":"서울특별시 의회사무처",
+"winner":"재단법인 한국산업관계연구원",
+"amount":40949100,
+"budget":41362727,
+"rate":null,
+"rateEst":99.0,
+"bidders":4,
+"score":9,
+"bucket":"DROP",
+"fit":"소액(0.41억 < 1억)",
+"date":"2026-12-21",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원",
+"fetchedOn":"2026-12-22",
+"raw":{
+"bidwinnrNm":"재단법인 한국산업관계연구원",
+"sucsfbidAmt":"40949100"
+}
+},
+{
 "id":"R26BK01893507-000",
 "kind":"용역",
 "name":"[수의시담]서버보안Agent시스템 외 2종 SW 유지보수",
@@ -104,6 +157,32 @@
 "bidwinnrNm":"(주)아이티마야",
 "sucsfbidAmt":"26400000",
 "sucsfbidRate":"94.593"
+}
+},
+{
+"id":"R26BK01877279-000",
+"kind":"용역",
+"name":"[울산대학교 앵커사업단] 2026학년도 울산대학교-인천대학교 초광역 Physical AI 해커톤 용역",
+"inst":"울산대학교 산학협력단",
+"winner":"(주) 핸즈온테크놀러지",
+"amount":53724000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":2,
+"score":9,
+"bucket":"DROP",
+"fit":"소액(0.54억 < 1억)",
+"date":"2026-12-18",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2026-12-22",
+"raw":{
+"bidwinnrNm":"(주) 핸즈온테크놀러지",
+"sucsfbidAmt":"53724000"
 }
 },
 {
@@ -212,6 +291,33 @@
 "bidwinnrNm":"한국국토정보공사",
 "sucsfbidAmt":"1980000000",
 "sucsfbidRate":"100"
+}
+},
+{
+"id":"R26BK01889040-000",
+"kind":"물품",
+"name":"GNU 생성형 AI 기반 교육.연구 컴퓨팅 인프라 구매",
+"inst":"경상국립대학교",
+"winner":"주식회사 프람트",
+"amount":1224576000,
+"budget":0,
+"rate":82.5,
+"rateEst":null,
+"bidders":89,
+"score":12,
+"bucket":"OPEN",
+"fit":"키워드 적합",
+"date":"2026-12-16",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2026-12-22",
+"raw":{
+"bidwinnrNm":"주식회사 프람트",
+"sucsfbidAmt":"1224576000",
+"sucsfbidRate":"82.499"
 }
 },
 {
@@ -424,6 +530,32 @@
 "raw":{
 "bidwinnrNm":"주식회사 데이콘인피니티",
 "sucsfbidAmt":"89327242"
+}
+},
+{
+"id":"R26BK01803932-000",
+"kind":"용역",
+"name":"기관 문서중앙화 시스템 고도화 용역",
+"inst":"주식회사한국중소벤처기업유통원",
+"winner":"(주)사이버다임",
+"amount":144067000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":3,
+"score":6,
+"bucket":"WATCH",
+"fit":"AI 요소 미확인 — 과업에 AI·OCR·챗봇 요건 있으면 검토",
+"date":"2026-12-11",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)",
+"fetchedOn":"2026-12-22",
+"raw":{
+"bidwinnrNm":"(주)사이버다임",
+"sucsfbidAmt":"144067000"
 }
 },
 {
@@ -1007,6 +1139,32 @@
 "bidwinnrNm":"(주) 에이씨앤티시스템",
 "sucsfbidAmt":"181390000",
 "sucsfbidRate":"100"
+}
+},
+{
+"id":"R26BK01806913-000",
+"kind":"용역",
+"name":"2026년 중장년 정책 AI 시스템 도입 사업",
+"inst":"재단법인 서울특별시 50플러스재단",
+"winner":"주식회사 피씨엔",
+"amount":327800000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":7,
+"score":10,
+"bucket":"OPEN",
+"fit":"키워드 적합",
+"date":"2026-12-07",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"지자체",
+"instType":"지자체 출연·지방공기업",
+"sector":"기타",
+"fetchedOn":"2026-12-22",
+"raw":{
+"bidwinnrNm":"주식회사 피씨엔",
+"sucsfbidAmt":"327800000"
 }
 },
 {
@@ -2306,6 +2464,32 @@
 }
 },
 {
+"id":"R26BK01819765-000",
+"kind":"용역",
+"name":"AI 기반 완전자율형 스마트양식 제어 플랫폼 개발",
+"inst":"전북특별자치도",
+"winner":"(주)퍼블릭에이아이",
+"amount":275000000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":3,
+"score":10,
+"bucket":"OPEN",
+"fit":"키워드 적합",
+"date":"2026-11-26",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원",
+"fetchedOn":"2026-12-22",
+"raw":{
+"bidwinnrNm":"(주)퍼블릭에이아이",
+"sucsfbidAmt":"275000000"
+}
+},
+{
 "id":"R26BK01852200-000",
 "kind":"물품",
 "name":"RAG 기반 파이프라인 검증을 위한 모듈형 클러스터 시제품 제작",
@@ -2913,6 +3097,32 @@
 "raw":{
 "bidwinnrNm":"아주대학교 산학협력단",
 "sucsfbidAmt":"6523198648"
+}
+},
+{
+"id":"R26BK01803136-000",
+"kind":"용역",
+"name":"2027년 챗봇 ‘서울톡’ 시스템 유지관리 용역",
+"inst":"서울특별시",
+"winner":"(주)나라원시스템",
+"amount":462000000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":3,
+"score":15,
+"bucket":"OPEN",
+"fit":"키워드 적합",
+"date":"2026-11-20",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"지자체",
+"instType":"광역 지자체",
+"sector":"행정·민원",
+"fetchedOn":"2026-12-22",
+"raw":{
+"bidwinnrNm":"(주)나라원시스템",
+"sucsfbidAmt":"462000000"
 }
 },
 {
@@ -3571,6 +3781,32 @@
 "instGroup":"교육",
 "instType":"대학·산학협력단",
 "sector":"교육"
+},
+{
+"id":"R26BK01738961-000",
+"kind":"용역",
+"name":"스리랑카 미래인재 양성을 위한 AI 기반 한국어 및 한국문화 프로젝트봉사단 사업(26-29) PMC 용역",
+"inst":"한국국제협력단",
+"winner":"사단법인 코익스",
+"amount":1455703865,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":5,
+"score":7,
+"bucket":"DROP",
+"fit":"저점(7) Fit2",
+"date":"2026-11-13",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"기타",
+"fetchedOn":"2026-12-22",
+"raw":{
+"bidwinnrNm":"사단법인 코익스",
+"sucsfbidAmt":"1455703865"
+}
 },
 {
 "id":"R26BK01821370-000",
@@ -72167,86 +72403,6 @@
 "bidwinnrNm":"주식회사 원오믹스",
 "sucsfbidAmt":"80040520",
 "sucsfbidRate":"84.599"
-}
-},
-{
-"id":"20231141912-000",
-"kind":"용역",
-"name":"첨단분야 혁신융합대학 허브LMS 데이터포털 시스템 기능 개선 사업",
-"inst":"고려대학교 산학협력단",
-"winner":"(주) 메디오피아테크",
-"amount":100000000,
-"budget":0,
-"rate":100.0,
-"rateEst":null,
-"bidders":1,
-"score":6,
-"bucket":"WATCH",
-"fit":"AI 요소 미확인 — 과업에 AI·OCR·챗봇 요건 있으면 검토",
-"date":"2023-12-22",
-"result":"낙찰",
-"tag":"competitor",
-"instGroup":"교육",
-"instType":"대학·산학협력단",
-"sector":"교육",
-"fetchedOn":"2026-12-21",
-"raw":{
-"bidwinnrNm":"(주) 메디오피아테크",
-"sucsfbidAmt":"100000000",
-"sucsfbidRate":"100"
-}
-},
-{
-"id":"20231211377-000",
-"kind":"용역",
-"name":"2023학년도 월랑초등학교 AI 코스웨어 용역",
-"inst":"충청남도아산교육청 월랑초등학교",
-"winner":"(주)천재교과서",
-"amount":30100000,
-"budget":0,
-"rate":87.67,
-"rateEst":null,
-"bidders":5,
-"score":9,
-"bucket":"DROP",
-"fit":"소액(0.30억 < 1억)",
-"date":"2023-12-22",
-"result":"낙찰",
-"tag":"competitor",
-"instGroup":"교육",
-"instType":"교육청·학교",
-"sector":"교육",
-"fetchedOn":"2026-12-21",
-"raw":{
-"bidwinnrNm":"(주)천재교과서",
-"sucsfbidAmt":"30100000",
-"sucsfbidRate":"87.669"
-}
-},
-{
-"id":"20231204004-000",
-"kind":"용역",
-"name":"AI기반 항공무선통신사 자격검정 자동화 SW 구축",
-"inst":"한국방송통신전파진흥원",
-"winner":"주식회사 유클리드소프트",
-"amount":47400000,
-"budget":0,
-"rate":null,
-"rateEst":null,
-"bidders":2,
-"score":10,
-"bucket":"DROP",
-"fit":"소액(0.47억 < 1억)",
-"date":"2023-12-22",
-"result":"낙찰",
-"tag":"competitor",
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"문화·관광·체육",
-"fetchedOn":"2026-12-21",
-"raw":{
-"bidwinnrNm":"주식회사 유클리드소프트",
-"sucsfbidAmt":"47400000"
 }
 }
 ]
