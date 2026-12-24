@@ -20,6 +20,7 @@ GitHub Pages 대시보드도 이 브랜치의 `/docs`를 본다. `main`은 코�
    - `build_data.py`: `docs/data/{bids,runs,latest}.json` 병합 (기관 분류 `instGroup·instType·sector`, 사전영업 건의 선행 사업 유형 `sigType·sigStage` 포함)
    - `opening.py`: 낙찰정보서비스로 개찰결과 수집 → `docs/data/competitors.json` (Core 키워드 건만, 유찰·AICC 접점 태그, 적합도 점수·참가사 수, 수요기관 분류[대분류·세부·산업, `inst_class.py`], 개찰일 기준 3년 보관). 투찰 이력·5년 목록에 있는 공고는 필터와 무관하게 최종 낙찰 결과(낙찰사·금액·낙찰률·일자)를 `docs/data/awards.json` 에 남긴다(history.html 의 '낙찰 결과' 열). 활용신청 미승인이면 실패해도 무방
      - 3년 소급: 한 번 실행에 7일 구간 20개(약 460회 호출)씩 과거로 받아 나간다. 진행 위치는 `docs/data/backfill.json`(coveredFrom). 구간을 빠짐없이 받았을 때만 위치를 당기므로 중단·재실행해도 이어받고 중복이 없다. 출력의 `[소급]` 줄(어디까지·남은 구간·API 호출 수)을 보고에 그대로 적는다
+     - 누락 구간: 페이지 실패·연결 실패로 못 받은 구간은 `backfill.json` 의 `gaps` 에 남고 다음 실행이 다시 받는다. 7일 5,000건 상한을 넘는 구간은 자동으로 나눠 받는다. 예전에 상한에 걸려 잘린 주가 있는지는 하루 40주씩 총건수로 한 번 점검한다(`audit`). 출력의 `[누락]` 줄과 구간 목록을 보고에 그대로 적는다
    - `bidhist.py`: 낙찰정보서비스로 공고별 **전체 투찰자**(업체·사업자번호·투찰금액·순위·부적격 사유) 수집 → `docs/data/bidhist.json` (투찰 이력 페이지 `docs/history.html` 이 읽음. 공고명 AI·컨택센터 키워드 건, 개찰일 기준 3년). 목록은 **5년치**를 받아 `docs/data/precedents.json`(선행 사업 훑어보기용: 구축·ISP·감리·영향평가·PMO·연구, 개찰 1위만)에 쌓고, 투찰자 상세는 최근 3년 구축 건만 받는다. 진행 상태·당일 호출 수는 `docs/data/bidhist_state.json`. run_daily.sh 안에서는 2분만 돌고, **이어서 `python3 bidhist.py` 를 별도 명령으로 한 번 더 실행한다(최대 8.5분, 150건마다 중간 저장)** — 하루 한도(오퍼레이션별 950회)를 매일 채워 3년치를 쌓기 위해서다. 한도에 닿으면 스스로 멈추고 다음 날 이어받는다. 출력의 `[투찰 이력]` 마지막 줄을 보고에 그대로 적는다. 실패해도 무방
    - `prespec.py`: 사전규격정보서비스로 본공고 전 사전규격 수집 → `docs/data/prespec.json` (입찰공고 필터 OPEN 건만, 45일 보관). 본공고가 나온 건도 지우지 않고 `bid` 필드로 연결한다(사전규격 API의 공고번호 → 입찰공고의 사전규격등록번호 → 같은 기관·사업명 추정 순). 출력의 `본공고 연결 N건(확정·이름 추정)`을 보고에 적는다. 실패하면 run_daily.sh 가 `--probe` 결과를 출력하니 그 오류 문구를 보고에 그대로 적는다 (403·NOT_REGISTERED = 활용신청 필요, 404·NO_OPENAPI = 오퍼레이션명 확인 필요)
    - `read_notice.py`: OPEN 건·사전규격의 공고서 첨부 + 제안요청서(e-발주 첨부, getBidPblancListInfoEorderAtchFileInfo)를 내려받아 5분 게이트 항목(공동수급·하도급·실적·배점[기술:가격·정성/정량·협상적격·차등점수제]·제출방식·대기업제한·과업내용·사업기간) 추출 → `docs/data/notices/` (Stage 1.5, 실패해도 무방). 공고에 직접 붙은 제안요청서·과업지시서·규격서도 이름으로 가려 빠짐없이 읽는다(최대 4개)
@@ -62,6 +63,8 @@ GitHub Pages 대시보드도 이 브랜치의 `/docs`를 본다. `main`은 코�
 ## 파일
 - `screen_g2b.py` 필터 v0.8 — 포지큐브 Core 정의 기준 (기준 문서 `조달청_공고_1차스크리닝_기준_v0.2.md` 기반)
 - `test_filter.py` 회귀 67케이스 — 규칙 수정 시 반드시 실행
+- `test_opening.py` 개찰결과 수집 누락·낙찰 통계 회귀(가짜 API, 키 불필요) — `opening.py`·`award_summary.py` 수정 시 실행
+- `award_summary.py` 유사 사업 유형별 낙찰금액·업체별 수주액·누락 후보 → `docs/award_summary.md`, `docs/data/award_summary.json`. 루틴에는 포함하지 않으며 필요할 때 실행한다
 - `docs/` GitHub Pages 대시보드 (`docs/data/*.json` 을 읽음)
 - `bidhist.py` 투찰 이력 수집기 / `docs/history.html` 투찰 이력 레이더(업체별 투찰 이력·경쟁사 패턴·투찰가 시뮬레이터)
 - `inst_class.py` 수요기관명 → 대분류·세부·산업 분류 규칙. 고치면 `test_filter.py` 의 기관 분류 회귀(32케이스)를 돌린다. 화면 필터 목록(`docs/index.html` 의 IGROUPS·ISECTORS)과 값이 같아야 한다
