@@ -40,47 +40,6 @@
 "sector":"교통·국토·건설"
 },
 {
-"id":"R26BD00316875",
-"name":"외국인 유학생 상담 AI 플랫폼 통합 데이터 인프라 확장 구축(대학원 학사 연계)",
-"inst":"대신대학교",
-"order":"대신대학교",
-"amount":250000000,
-"rgst":"2026-12-16 16:55",
-"opnClse":"2026-12-21 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"김태윤",
-"tel":"***********",
-"dlvr":"2027-02-15 00:00",
-"dlvrDays":0,
-"div":"기술용역",
-"chg":"2026-12-16 16:55",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00316875",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316875&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316875&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":15,
-"keywords":[
-"상담",
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-12-22",
-"bid":null,
-"instGroup":"교육",
-"instType":"대학·산학협력단",
-"sector":"교육"
-},
-{
 "id":"R26BD00307684",
 "name":"외부 상용 AI 연계 및 AI Agent 구축을 위한 생성형 AI 플랫폼 고도화 사업 용역",
 "inst":"(주)한국가스기술공사",
@@ -228,42 +187,6 @@
 "sector":"행정·민원"
 },
 {
-"id":"R26BD00314950",
-"name":"서논술형 평가 채점시스템 운영 및 AI 학습용 데이터 구축 품질관리",
-"inst":"한국교육과정평가원",
-"order":"한국교육과정평가원",
-"amount":363000000,
-"rgst":"2026-12-11 09:07",
-"opnClse":"2026-12-16 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"김상현",
-"tel":"",
-"dlvr":"2027-04-30 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-12-11 09:07",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00314950",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314950&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-12-22",
-"bid":null,
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"교육"
-},
-{
 "id":"R26BD00316874",
 "name":"AI데이터센터 구축을 위한 하중 안정성 보수 용역",
 "inst":"조선대학교",
@@ -294,6 +217,42 @@
 ],
 "position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
 "fetchedOn":"2026-12-22",
+"bid":null,
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
+},
+{
+"id":"R26BD00319768",
+"name":"(혁신) 신라대학교 AI 기반 미래형 학습플랫폼(LXP) 전환 사업(긴급)",
+"inst":"신라대학교",
+"order":"신라대학교",
+"amount":616000000,
+"rgst":"2026-12-24 13:42",
+"opnClse":"2026-12-29 23:59",
+"bidNos":[],
+"sw":"Y",
+"ofcl":"강성원",
+"tel":"051-999-5886",
+"dlvr":"2027-07-30 00:00",
+"dlvrDays":0,
+"div":"기술용역",
+"chg":"2026-12-24 13:43",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00319768",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00319768&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"긴급(경쟁 참여율 하락)",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-25",
 "bid":null,
 "instGroup":"교육",
 "instType":"대학·산학협력단",
@@ -435,6 +394,59 @@
 "how":"api",
 "inPipeline":true,
 "foundOn":"2026-12-22"
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
+},
+{
+"id":"R26BD00316875",
+"name":"외국인 유학생 상담 AI 플랫폼 통합 데이터 인프라 확장 구축(대학원 학사 연계)",
+"inst":"대신대학교",
+"order":"대신대학교",
+"amount":250000000,
+"rgst":"2026-12-16 16:55",
+"opnClse":"2026-12-21 23:59",
+"bidNos":[
+"R26BK01920424"
+],
+"sw":"Y",
+"ofcl":"김태윤",
+"tel":"***********",
+"dlvr":"2027-02-15 00:00",
+"dlvrDays":0,
+"div":"기술용역",
+"chg":"2026-12-16 16:55",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00316875",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316875&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316875&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 2"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":15,
+"keywords":[
+"상담",
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-22",
+"bid":{
+"id":"R26BK01920424-000",
+"no":"R26BK01920424",
+"ord":"000",
+"name":"외국인 유학생 상담 AI 플랫폼 통합 데이터 인프라 확장 구축(대학원 학사 연계)",
+"closeDt":"2027-01-07 15:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920424&bidPbancOrd=000",
+"how":"api",
+"inPipeline":true,
+"foundOn":"2026-12-25"
 },
 "instGroup":"교육",
 "instType":"대학·산학협력단",
@@ -947,52 +959,6 @@
 "sector":"기타"
 },
 {
-"id":"R26BD00296252",
-"name":"AI 실시간 경정 경주수면 수초 탐지시스템 구축 용역(긴급)",
-"inst":"서울올림픽기념국민체육진흥공단 경륜경정총괄본부",
-"order":"서울올림픽기념국민체육진흥공단 경륜경정총괄본부",
-"amount":174000000,
-"rgst":"2026-11-07 09:42",
-"opnClse":"2026-11-10 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"이대승",
-"tel":"02-2067-5411",
-"dlvr":"",
-"dlvrDays":90,
-"div":"일반용역",
-"chg":"2026-11-07 09:42",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00296252",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296252&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"긴급(경쟁 참여율 하락)",
-"score":11,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-08",
-"bid":{
-"id":"R26BK01909924-000",
-"no":"R26BK01909924",
-"ord":"000",
-"name":"경정 경주수면 AI 실시간 수초 탐지시스템 구축 사업(긴급)",
-"closeDt":"2026-12-28 10:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909924&bidPbancOrd=000",
-"how":"bfspec",
-"inPipeline":false,
-"foundOn":"2026-12-19"
-},
-"instGroup":"공공기관",
-"instType":"공기업·공단",
-"sector":"문화·관광·체육"
-},
-{
 "id":"R26BD00305349",
 "name":"AX 프라이버시 통합지원 운영",
 "inst":"한국인터넷진흥원",
@@ -1176,12 +1142,12 @@
 "position":"대형사 컨소 구성사 — 대표사 수배 필요 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
 "fetchedOn":"2026-12-19",
 "bid":{
-"id":"R26BK01903098-000",
+"id":"R26BK01903098-001",
 "no":"R26BK01903098",
-"ord":"000",
+"ord":"001",
 "name":"중진공 대민서비스 통합 및 AX플랫폼 구축",
-"closeDt":"2027-01-26 10:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903098&bidPbancOrd=000",
+"closeDt":"2027-02-02 10:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903098&bidPbancOrd=001",
 "how":"api",
 "inPipeline":true,
 "foundOn":"2026-12-19"
@@ -1830,7 +1796,8 @@
 "rgst":"2026-11-26 18:02",
 "opnClse":"2026-12-01 23:59",
 "bidNos":[
-"R26BK01880143"
+"R26BK01880143",
+"R26BK01919590"
 ],
 "sw":"N",
 "ofcl":"고경만",
@@ -1863,12 +1830,12 @@
 "position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
 "fetchedOn":"2026-11-27",
 "bid":{
-"id":"R26BK01880143-000",
-"no":"R26BK01880143",
+"id":"R26BK01919590-000",
+"no":"R26BK01919590",
 "ord":"000",
 "name":"공단형 AI 플랫폼 구축",
-"closeDt":"2026-12-16 17:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880143&bidPbancOrd=000",
+"closeDt":"2027-01-04 10:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919590&bidPbancOrd=000",
 "how":"api",
 "inPipeline":false,
 "foundOn":"2026-12-05"
@@ -1918,7 +1885,7 @@
 "closeDt":"2026-12-31 10:00:00",
 "url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864228&bidPbancOrd=000",
 "how":"api",
-"inPipeline":true,
+"inPipeline":false,
 "foundOn":"2026-12-16"
 },
 "instGroup":"교육",
@@ -2224,5 +2191,51 @@
 "instGroup":"공공기관",
 "instType":"진흥원·재단·기타",
 "sector":"의료·보건·복지"
+},
+{
+"id":"R26BD00314950",
+"name":"서논술형 평가 채점시스템 운영 및 AI 학습용 데이터 구축 품질관리",
+"inst":"한국교육과정평가원",
+"order":"한국교육과정평가원",
+"amount":363000000,
+"rgst":"2026-12-11 09:07",
+"opnClse":"2026-12-16 23:59",
+"bidNos":[],
+"sw":"Y",
+"ofcl":"김상현",
+"tel":"",
+"dlvr":"2027-04-30 00:00",
+"dlvrDays":0,
+"div":"일반용역",
+"chg":"2026-12-11 09:07",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00314950",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314950&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-22",
+"bid":{
+"id":"R26BK01919772-000",
+"no":"R26BK01919772",
+"ord":"000",
+"name":"서논술형 평가 채점시스템 운영 및 AI 학습용 데이터 구축 품질관리",
+"closeDt":"2027-02-01 11:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919772&bidPbancOrd=000",
+"how":"bfspec",
+"inPipeline":true,
+"foundOn":"2026-12-25"
+},
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교육"
 }
 ]
