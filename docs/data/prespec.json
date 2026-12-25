@@ -2200,7 +2200,9 @@
 "amount":363000000,
 "rgst":"2026-12-11 09:07",
 "opnClse":"2026-12-16 23:59",
-"bidNos":[],
+"bidNos":[
+"R26BK01919772"
+],
 "sw":"Y",
 "ofcl":"김상현",
 "tel":"",
@@ -2230,7 +2232,7 @@
 "name":"서논술형 평가 채점시스템 운영 및 AI 학습용 데이터 구축 품질관리",
 "closeDt":"2027-02-01 11:00:00",
 "url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919772&bidPbancOrd=000",
-"how":"bfspec",
+"how":"api",
 "inPipeline":true,
 "foundOn":"2026-12-25"
 },
