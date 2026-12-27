@@ -1,5 +1,31 @@
 [
 {
+"id":"R26BK01849452-000",
+"kind":"용역",
+"name":"DSU-AX 플랫품 구축 용역",
+"inst":"동서대학교",
+"winner":"라이프멘토스 주식회사",
+"amount":790000000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":3,
+"score":12,
+"bucket":"OPEN",
+"fit":"키워드 적합",
+"date":"2026-12-28",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2026-12-28",
+"raw":{
+"bidwinnrNm":"라이프멘토스 주식회사",
+"sucsfbidAmt":"790000000"
+}
+},
+{
 "id":"R26BK01914241-000",
 "kind":"용역",
 "name":"2026학년도 1학년 전공 연계 AI 활용 프로젝트 위탁 수업 용역 수의계약 안내 공고",
@@ -615,6 +641,33 @@
 }
 },
 {
+"id":"R26BK01912745-000",
+"kind":"용역",
+"name":"청주시 AI 업무비서 서비스 이용",
+"inst":"충청북도 청주시",
+"winner":"주식회사 에이아이쓰리",
+"amount":108000000,
+"budget":0,
+"rate":90.0,
+"rateEst":null,
+"bidders":1,
+"score":9,
+"bucket":"DROP",
+"fit":"저점(9) Fit2",
+"date":"2026-12-18",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원",
+"fetchedOn":"2026-12-28",
+"raw":{
+"bidwinnrNm":"주식회사 에이아이쓰리",
+"sucsfbidAmt":"108000000",
+"sucsfbidRate":"90"
+}
+},
+{
 "id":"R26BK01910594-000",
 "kind":"용역",
 "name":"2027년 초고속 OCR 스캐너 유지관리 용역",
@@ -746,6 +799,32 @@
 "bidwinnrNm":"세일정밀공업 주식회사",
 "sucsfbidAmt":"184444500",
 "sucsfbidRate":"90.028"
+}
+},
+{
+"id":"R26BK01787327-000",
+"kind":"용역",
+"name":"2027년 과학기술정보 AI 학습데이터 및 학술정보 DB구축",
+"inst":"한국과학기술정보연구원",
+"winner":"(주)지플러스",
+"amount":1149940000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":3,
+"score":12,
+"bucket":"OPEN",
+"fit":"키워드 적합",
+"date":"2026-12-17",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"fetchedOn":"2026-12-28",
+"raw":{
+"bidwinnrNm":"(주)지플러스",
+"sucsfbidAmt":"1149940000"
 }
 },
 {
@@ -73016,33 +73095,6 @@
 "bidwinnrNm":"재단법인 행복커넥트",
 "sucsfbidAmt":"25440000",
 "sucsfbidRate":"87.603"
-}
-},
-{
-"id":"20231231397-000",
-"kind":"용역",
-"name":"16S rRNA 분석 및 공공데이터 인공지능 기반 메타분석",
-"inst":"국립암센터국제암대학원대학교 산학협력단",
-"winner":"주식회사 원오믹스",
-"amount":80040520,
-"budget":0,
-"rate":84.6,
-"rateEst":null,
-"bidders":3,
-"score":9,
-"bucket":"DROP",
-"fit":"소액(0.80억 < 1억)",
-"date":"2023-12-28",
-"result":"낙찰",
-"tag":"competitor",
-"instGroup":"교육",
-"instType":"대학·산학협력단",
-"sector":"교육",
-"fetchedOn":"2026-12-21",
-"raw":{
-"bidwinnrNm":"주식회사 원오믹스",
-"sucsfbidAmt":"80040520",
-"sucsfbidRate":"84.599"
 }
 }
 ]
