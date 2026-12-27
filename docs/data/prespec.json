@@ -1205,58 +1205,6 @@
 "sector":"교육"
 },
 {
-"id":"R26BD00298774",
-"name":"방과후 AI 강사 인증·관리 기능 개발",
-"inst":"한국과학창의재단",
-"order":"한국과학창의재단",
-"amount":499000000,
-"rgst":"2026-11-11 18:40",
-"opnClse":"2026-11-14 23:59",
-"bidNos":[
-"R26BK01830825"
-],
-"sw":"Y",
-"ofcl":"이원표",
-"tel":"",
-"dlvr":"2027-05-31 00:00",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"2026-11-11 18:49",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00298774",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00298774&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00298774&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-12",
-"bid":{
-"id":"R26BK01830825-000",
-"no":"R26BK01830825",
-"ord":"000",
-"name":"",
-"closeDt":"",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01830825&bidPbancOrd=000",
-"how":"api",
-"inPipeline":false,
-"foundOn":"2026-12-05"
-},
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"교육"
-},
-{
 "id":"R26BD00299150",
 "name":"한림대학교 글로컬 사업 관련 AI 교수 시스템 구축 용역 업체 선정",
 "inst":"한림대학교",
