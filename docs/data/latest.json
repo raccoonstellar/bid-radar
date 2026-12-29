@@ -1,14 +1,133 @@
 {
-"date":"2026-12-28",
+"date":"2026-12-29",
 "range":[
-"202612250000",
-"202612282359"
+"202612260000",
+"202612292359"
 ],
 "stats":{
 "OPEN":0,
-"SIGNAL":0,
-"WATCH":0,
-"DROP":81
+"SIGNAL":1,
+"WATCH":2,
+"DROP":1307
 },
-"rows":[]
+"rows":[
+{
+"id":"R26BK01926209-000",
+"bidNo":"R26BK01926209",
+"kind":"용역",
+"name":"AI 스마트돈사 운영 용역",
+"inst":"제주대학교 산학협력단",
+"amount":84000000,
+"closeDt":"2026-12-29 14:00:00",
+"dday":0,
+"bucket":"SIGNAL",
+"reason":"C2 연구조사 분류 = 본사업 선행 신호",
+"score":0,
+"keywords":[
+"AI"
+],
+"position":"단독 — 실적경쟁 아님(실적 벽 없음) · 공동수급 불허 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"flags":[],
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926209&bidPbancOrd=000",
+"bfSpec":"R26BD00289454",
+"collectedOn":"2026-12-29",
+"tech":"",
+"method":"수의시담-수의시담",
+"compete":"수의계약",
+"joint":"(없음)공동수급불허",
+"reNotice":"Y",
+"briefing":"",
+"qualDt":"2026-12-29 14:00",
+"contact":"064-754-3972",
+"docs":[],
+"docUrl":"",
+"docUrls":[],
+"clsfc":"기타연구조사서비스",
+"clsLrg":"연구조사서비스",
+"arslt":"N",
+"infoBiz":""
+},
+{
+"id":"R26BK01926268-000",
+"bidNo":"R26BK01926268",
+"kind":"용역",
+"name":"2027년 e하늘 장사정보시스템 차세대 구축(2차) 인프라 구축 사업",
+"inst":"재단법인 한국장례문화진흥원",
+"amount":1771818182,
+"closeDt":"2027-01-08 14:00:00",
+"dday":10,
+"bucket":"WATCH",
+"reason":"일반 SI 구축·개발 — 과업 내 AI·비정형 요건 확인",
+"score":6,
+"keywords":[],
+"position":"단독 — 실적경쟁 아님(실적 벽 없음) · 공동수급 허용·공동이행 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"flags":[],
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926268&bidPbancOrd=000",
+"bfSpec":"R26BD00314047",
+"collectedOn":"2026-12-29",
+"tech":"90",
+"method":"협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+"compete":"제한경쟁",
+"joint":"(수기)공동이행",
+"reNotice":"Y",
+"briefing":"",
+"qualDt":"",
+"contact":"02-6930-9316",
+"docs":[
+"[붙임]_입찰설명서(2027년 e하늘 장사정보시스템 차세대 구축(2차) 인프라 구축 사업)_재공고.hwpx",
+"[붙임]_제안요청서(2027년 e하늘 장사정보시스템 차세대 구축(2차) 인프라 구축 사업)_재공고.hwpx",
+"[붙임]_입찰설명서(2027년 e하늘 장사정보시스템 차세대 구축(2차) 인프라 구축 사업)_재공고.pdf"
+],
+"docUrl":"https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926268&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+"docUrls":[
+"https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926268&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+"https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926268&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+"https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926268&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+],
+"clsfc":"정보인프라구축서비스",
+"clsLrg":"ICT 서비스",
+"arslt":"N",
+"infoBiz":""
+},
+{
+"id":"R26BK01925468-000",
+"bidNo":"R26BK01925468",
+"kind":"용역",
+"name":"2027년 문화예술자료 디지털화 및 지식정보자원 공유기반 구축 사업",
+"inst":"문화체육관광부 국립중앙도서관",
+"amount":727272727,
+"closeDt":"2027-01-12 10:00:00",
+"dday":14,
+"bucket":"WATCH",
+"reason":"일반 SI 구축·개발 — 과업 내 AI·비정형 요건 확인",
+"score":6,
+"keywords":[],
+"position":"단독 — 실적경쟁 아님(실적 벽 없음) · 공동수급 허용·공동이행 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"flags":[],
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925468&bidPbancOrd=000",
+"bfSpec":"R26BD00317809",
+"collectedOn":"2026-12-29",
+"tech":"90",
+"method":"협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+"compete":"제한경쟁",
+"joint":"(전자)공동이행",
+"reNotice":"N",
+"briefing":"",
+"qualDt":"2027-01-11 18:00",
+"contact":"02-590-8879",
+"docs":[
+"입찰공고서(국가_협상_1470_직생(데이터처리)_차등점수(3점)_온라인발표_공동허용).hwpx",
+"입찰공고서(국가_협상_1470_직생(데이터처리)_차등점수(3점)_온라인발표_공동허용).pdf"
+],
+"docUrl":"https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925468&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+"docUrls":[
+"https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925468&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+"https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925468&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+],
+"clsfc":"데이터서비스",
+"clsLrg":"ICT 서비스",
+"arslt":"N",
+"infoBiz":"Y"
+}
+]
 }

@@ -2108,6 +2108,25 @@
 "files": 1,
 "period": "요 / 가. 사 업 명 : 인공지능 학습용 데이터 구축을 위한 도로 포장 / 데이터 수집/가공 플랫폼 용역 / 나. 사업기간 : 계약체결일 ~ 2026.12.31. / 다. 사업금액 : ￦160,000,000원/VAT별도 / 2. 사"
 },
+"R26BD00320453": {
+"status": "extract-failed",
+"checkedAt": "2026-12-29T09:04:55",
+"joint": "",
+"sub": "",
+"ratio": "",
+"diff": false,
+"qual": "",
+"quant": "",
+"cutoff": "",
+"method": "",
+"rfp": 0,
+"submit": "",
+"big": "",
+"region": false,
+"perf": false,
+"files": 2,
+"period": ""
+},
 "R26BK01826708-001": {
 "status": "ok",
 "checkedAt": "2026-11-12T23:39:10",
