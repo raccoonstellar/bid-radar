@@ -147,6 +147,43 @@
 "sector":"기타"
 },
 {
+"id":"R26BD00320938",
+"name":"경북대학교 Agentic AI 기반 학습설계 및 진로성장 지원 플랫폼(KNUWAY) 고도화 사업",
+"inst":"경북대학교 정보화본부",
+"order":"조달청 대구지방조달청",
+"amount":403350000,
+"rgst":"2026-12-30 08:46",
+"opnClse":"2027-01-04 23:59",
+"bidNos":[],
+"sw":"Y",
+"ofcl":"강태희",
+"tel":"070-4056-7989",
+"dlvr":"",
+"dlvrDays":150,
+"div":"일반용역",
+"chg":"2026-12-30 08:46",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00320938",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320938&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"기존 구축사 존재 추정(F2)",
+"score":12,
+"keywords":[
+"Agent",
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-30",
+"bid":null,
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
+},
+{
 "id":"R26BD00312984",
 "name":"2027년 Easy 특허정보 Agent 고도화 사업",
 "inst":"지식재산처",
@@ -227,40 +264,44 @@
 "sector":"민간(업종 미상)"
 },
 {
-"id":"R26BD00316874",
-"name":"AI데이터센터 구축을 위한 하중 안정성 보수 용역",
-"inst":"조선대학교",
-"order":"조선대학교",
-"amount":131450000,
-"rgst":"2026-12-16 16:54",
-"opnClse":"2026-12-21 23:59",
+"id":"R26BD00320736",
+"name":"AX-Sprint 300 SLEEP FOUNDATION MODEL 임상적성능시험 CRO 위탁용역",
+"inst":"(주)허니냅스",
+"order":"(주)허니냅스",
+"amount":115500000,
+"rgst":"2026-12-29 15:06",
+"opnClse":"2027-01-03 23:59",
 "bidNos":[],
-"sw":"Y",
-"ofcl":"김도희",
-"tel":"062-230-6312",
-"dlvr":"2027-01-31 00:00",
+"sw":"N",
+"ofcl":"차진승",
+"tel":"",
+"dlvr":"2027-04-30 00:00",
 "dlvrDays":0,
 "div":"일반용역",
-"chg":"2026-12-16 16:54",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00316874",
+"chg":"2026-12-29 16:46",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00320736",
 "files":[
 {
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316874&fileType=BFDTL&fileSeq=1",
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320736&fileType=BFDTL&fileSeq=1",
 "name":"사전규격 첨부 1"
+},
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320736&fileType=BFDTL&fileSeq=2",
+"name":"사전규격 첨부 2"
 }
 ],
 "bucket":"OPEN",
 "reason":"키워드 적합",
-"score":10,
+"score":11,
 "keywords":[
-"AI"
+"AX"
 ],
 "position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-12-22",
+"fetchedOn":"2026-12-30",
 "bid":null,
-"instGroup":"교육",
-"instType":"대학·산학협력단",
-"sector":"교육"
+"instGroup":"민간",
+"instType":"민간기업",
+"sector":"민간(업종 미상)"
 },
 {
 "id":"R26BD00319768",
@@ -441,7 +482,7 @@
 "closeDt":"2027-01-07 15:00:00",
 "url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920424&bidPbancOrd=000",
 "how":"api",
-"inPipeline":true,
+"inPipeline":false,
 "foundOn":"2026-12-25"
 },
 "instGroup":"교육",
@@ -1992,6 +2033,52 @@
 },
 "instGroup":"공공기관",
 "instType":"진흥원·재단·기타",
+"sector":"교육"
+},
+{
+"id":"R26BD00316874",
+"name":"AI데이터센터 구축을 위한 하중 안정성 보수 용역",
+"inst":"조선대학교",
+"order":"조선대학교",
+"amount":131450000,
+"rgst":"2026-12-16 16:54",
+"opnClse":"2026-12-21 23:59",
+"bidNos":[],
+"sw":"Y",
+"ofcl":"김도희",
+"tel":"062-230-6312",
+"dlvr":"2027-01-31 00:00",
+"dlvrDays":0,
+"div":"일반용역",
+"chg":"2026-12-16 16:54",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00316874",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316874&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-22",
+"bid":{
+"id":"R26BK01929335-000",
+"no":"R26BK01929335",
+"ord":"000",
+"name":"AI데이터센터 구축을 위한 하중 안정성 보수 용역",
+"closeDt":"2027-01-06 11:30:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929335&bidPbancOrd=000",
+"how":"bfspec",
+"inPipeline":false,
+"foundOn":"2026-12-30"
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
 "sector":"교육"
 }
 ]
