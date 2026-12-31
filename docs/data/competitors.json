@@ -1,5 +1,58 @@
 [
 {
+"id":"R26BK01927925-000",
+"kind":"용역",
+"name":"2027년 전북 AI 평가시스템, 디지털디딤돌반 및 디지털 역량강화 연수 위탁용역(수의시담)",
+"inst":"전북특별자치도교육청",
+"winner":"(주)에스넷",
+"amount":162432000,
+"budget":0,
+"rate":96.04,
+"rateEst":null,
+"bidders":1,
+"score":10,
+"bucket":"OPEN",
+"fit":"키워드 적합",
+"date":"2026-12-30",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"교육청·학교",
+"sector":"교육",
+"fetchedOn":"2026-12-31",
+"raw":{
+"bidwinnrNm":"(주)에스넷",
+"sucsfbidAmt":"162432000",
+"sucsfbidRate":"96.039"
+}
+},
+{
+"id":"R26BK01868431-001",
+"kind":"용역",
+"name":"피지컬AI 데이터 공동활용 플랫폼 구축 용역",
+"inst":"서울대학교 로보틱스연구소",
+"winner":"(주)모빌씨앤씨",
+"amount":75000000,
+"budget":85000000,
+"rate":null,
+"rateEst":88.2,
+"bidders":12,
+"score":10,
+"bucket":"DROP",
+"fit":"소액(0.85억 < 1억)",
+"date":"2026-12-30",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2026-12-31",
+"raw":{
+"bidwinnrNm":"(주)모빌씨앤씨",
+"sucsfbidAmt":"75000000"
+}
+},
+{
 "id":"R26BK01878388-000",
 "kind":"용역",
 "name":"전남광주 지역 데이터 생성형 AI 문제해결 챌린지 프로그램 운영",
@@ -184,6 +237,32 @@
 "bidwinnrNm":"주식회사 수산아이앤티",
 "sucsfbidAmt":"90277000",
 "sucsfbidRate":"100"
+}
+},
+{
+"id":"R26BK01904387-000",
+"kind":"용역",
+"name":"2026학년도 GNI공유대학 학습관리시스템(LMS) 고도화 용역",
+"inst":"경상국립대학교",
+"winner":"(주)자이닉스",
+"amount":150000000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":3,
+"score":6,
+"bucket":"WATCH",
+"fit":"AI 요소 미확인 — 과업에 AI·OCR·챗봇 요건 있으면 검토",
+"date":"2026-12-29",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2026-12-31",
+"raw":{
+"bidwinnrNm":"(주)자이닉스",
+"sucsfbidAmt":"150000000"
 }
 },
 {
@@ -374,6 +453,32 @@
 }
 },
 {
+"id":"R26BK01845527-000",
+"kind":"용역",
+"name":"과학연구자 대상 AI운영환경(AI-OS) 시범 서비스 개발 용역",
+"inst":"국가과학기술연구회",
+"winner":"주식회사 심플랫폼",
+"amount":720964500,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":4,
+"score":9,
+"bucket":"DROP",
+"fit":"저점(9) Fit3",
+"date":"2026-12-26",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"과학기술·ICT",
+"fetchedOn":"2026-12-31",
+"raw":{
+"bidwinnrNm":"주식회사 심플랫폼",
+"sucsfbidAmt":"720964500"
+}
+},
+{
 "id":"R26BK01914241-000",
 "kind":"용역",
 "name":"2026학년도 1학년 전공 연계 AI 활용 프로젝트 위탁 수업 용역 수의계약 안내 공고",
@@ -505,6 +610,32 @@
 "bidwinnrNm":"주식회사 브로드밴드아이디씨",
 "sucsfbidAmt":"1341800000",
 "sucsfbidRate":"100"
+}
+},
+{
+"id":"R26BK01882778-000",
+"kind":"용역",
+"name":"디자인융합스쿨 AI 첨단강의실 융합시스템 구축 용역",
+"inst":"한서대학교 산학협력단",
+"winner":"(주)근림종합건설",
+"amount":1495000000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":2,
+"score":8,
+"bucket":"DROP",
+"fit":"저점(8) Fit3",
+"date":"2026-12-24",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2026-12-31",
+"raw":{
+"bidwinnrNm":"(주)근림종합건설",
+"sucsfbidAmt":"1495000000"
 }
 },
 {
@@ -723,6 +854,32 @@
 }
 },
 {
+"id":"R26BK01857421-000",
+"kind":"용역",
+"name":"충남대학교 인재개발원 2027 글로벌 AI 기업탐방(중국) 프로그램",
+"inst":"충남대학교 인재개발원",
+"winner":"주식회사 어빌리티랩",
+"amount":126000000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":8,
+"score":10,
+"bucket":"OPEN",
+"fit":"키워드 적합",
+"date":"2026-12-22",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2026-12-31",
+"raw":{
+"bidwinnrNm":"주식회사 어빌리티랩",
+"sucsfbidAmt":"126000000"
+}
+},
+{
 "id":"R26BK01915155-000",
 "kind":"용역",
 "name":"2027~2028년 AI 민원상담시스템 유지관리 용역",
@@ -877,6 +1034,32 @@
 "raw":{
 "bidwinnrNm":"주식회사 시대의영웅",
 "sucsfbidAmt":"63000000"
+}
+},
+{
+"id":"R26BK01878693-000",
+"kind":"용역",
+"name":"[경쟁입찰] AI기반 전기안전관리 서비스 개발",
+"inst":"한전KDN(주)",
+"winner":"주식회사 위드퍼스트",
+"amount":83000000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":3,
+"score":10,
+"bucket":"DROP",
+"fit":"소액(0.83억 < 1억)",
+"date":"2026-12-21",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"공공기관",
+"instType":"공기업·공단",
+"sector":"기타",
+"fetchedOn":"2026-12-31",
+"raw":{
+"bidwinnrNm":"주식회사 위드퍼스트",
+"sucsfbidAmt":"83000000"
 }
 },
 {
@@ -1121,6 +1304,58 @@
 }
 },
 {
+"id":"R26BK01875548-000",
+"kind":"용역",
+"name":"[울산대학교 앵커사업단] 교수자 생성형 AI 실무활용 기초-심화과정 교육 프로그램",
+"inst":"울산대학교 산학협력단",
+"winner":"(주)저스트러닝",
+"amount":22800000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":13,
+"score":13,
+"bucket":"DROP",
+"fit":"소액(0.23억 < 1억)",
+"date":"2026-12-18",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2026-12-31",
+"raw":{
+"bidwinnrNm":"(주)저스트러닝",
+"sucsfbidAmt":"22800000"
+}
+},
+{
+"id":"R26BK01867002-000",
+"kind":"용역",
+"name":"AI학습분석실 구축 설치 및 시운전",
+"inst":"한국기술교육대학교",
+"winner":"(주)다비전",
+"amount":97350000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":3,
+"score":10,
+"bucket":"DROP",
+"fit":"소액(0.97억 < 1억)",
+"date":"2026-12-18",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2026-12-31",
+"raw":{
+"bidwinnrNm":"(주)다비전",
+"sucsfbidAmt":"97350000"
+}
+},
+{
 "id":"R26BK01910594-000",
 "kind":"용역",
 "name":"2027년 초고속 OCR 스캐너 유지관리 용역",
@@ -1358,6 +1593,59 @@
 "raw":{
 "bidwinnrNm":"주식회사 디자인그룹채움",
 "sucsfbidAmt":"540000000"
+}
+},
+{
+"id":"R26BK01867044-000",
+"kind":"용역",
+"name":"전주시  AI 스마트빌리지(한옥마을) 구축 사업 입찰 공고(협상에의한계약)",
+"inst":"전북특별자치도 전주시",
+"winner":"주식회사 케이티",
+"amount":2020047216,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":5,
+"score":8,
+"bucket":"DROP",
+"fit":"저점(8) Fit3",
+"date":"2026-12-16",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원",
+"fetchedOn":"2026-12-31",
+"raw":{
+"bidwinnrNm":"주식회사 케이티",
+"sucsfbidAmt":"2020047216"
+}
+},
+{
+"id":"R26BK01885799-001",
+"kind":"용역",
+"name":"2027년 서울 AI 허브 건물(시설·미화)관리 용역 입찰_PA202602942",
+"inst":"서울대학교산학협력단",
+"winner":"(주)벨 에스엠",
+"amount":963132500,
+"budget":0,
+"rate":87.75,
+"rateEst":null,
+"bidders":235,
+"score":8,
+"bucket":"DROP",
+"fit":"저점(8) Fit2",
+"date":"2026-12-16",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2026-12-31",
+"raw":{
+"bidwinnrNm":"(주)벨 에스엠",
+"sucsfbidAmt":"963132500",
+"sucsfbidRate":"87.753"
 }
 },
 {
