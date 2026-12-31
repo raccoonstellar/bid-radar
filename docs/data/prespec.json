@@ -111,42 +111,6 @@
 "sector":"교육"
 },
 {
-"id":"R26BD00311688",
-"name":"AICC 도입방안 수립 컨설팅",
-"inst":"국민연금공단",
-"order":"조달청 전북지방조달청",
-"amount":253439360,
-"rgst":"2026-12-04 10:38",
-"opnClse":"2026-12-09 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"김은중",
-"tel":"070-4056-8965",
-"dlvr":"",
-"dlvrDays":120,
-"div":"일반용역",
-"chg":"2026-12-04 10:38",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00311688",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311688&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":13,
-"keywords":[
-"AICC"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-12-20",
-"bid":null,
-"instGroup":"공공기관",
-"instType":"공기업·공단",
-"sector":"기타"
-},
-{
 "id":"R26BD00320938",
 "name":"경북대학교 Agentic AI 기반 학습설계 및 진로성장 지원 플랫폼(KNUWAY) 고도화 사업",
 "inst":"경북대학교 정보화본부",
@@ -422,12 +386,12 @@
 "position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
 "fetchedOn":"2026-12-22",
 "bid":{
-"id":"R26BK01916879-000",
+"id":"R26BK01916879-001",
 "no":"R26BK01916879",
-"ord":"000",
+"ord":"001",
 "name":"[AID] AI를 활용한 RPA 및 Agent 프로젝트 개발 사업",
 "closeDt":"2027-01-06 12:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916879&bidPbancOrd=000",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916879&bidPbancOrd=001",
 "how":"api",
 "inPipeline":false,
 "foundOn":"2026-12-22"
@@ -849,6 +813,54 @@
 },
 "instGroup":"민간",
 "instType":"협회·조합",
+"sector":"기타"
+},
+{
+"id":"R26BD00311688",
+"name":"AICC 도입방안 수립 컨설팅",
+"inst":"국민연금공단",
+"order":"조달청 전북지방조달청",
+"amount":253439360,
+"rgst":"2026-12-04 10:38",
+"opnClse":"2026-12-09 23:59",
+"bidNos":[
+"R26BK01927305"
+],
+"sw":"Y",
+"ofcl":"김은중",
+"tel":"070-4056-8965",
+"dlvr":"",
+"dlvrDays":120,
+"div":"일반용역",
+"chg":"2026-12-04 10:38",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00311688",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311688&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"키워드 적합",
+"score":13,
+"keywords":[
+"AICC"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-20",
+"bid":{
+"id":"R26BK01927305-000",
+"no":"R26BK01927305",
+"ord":"000",
+"name":"AICC 도입방안 수립 컨설팅",
+"closeDt":"2027-01-20 10:00:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927305&bidPbancOrd=000",
+"how":"api",
+"inPipeline":true,
+"foundOn":"2026-12-31"
+},
+"instGroup":"공공기관",
+"instType":"공기업·공단",
 "sector":"기타"
 },
 {
@@ -2043,7 +2055,9 @@
 "amount":131450000,
 "rgst":"2026-12-16 16:54",
 "opnClse":"2026-12-21 23:59",
-"bidNos":[],
+"bidNos":[
+"R26BK01929335"
+],
 "sw":"Y",
 "ofcl":"김도희",
 "tel":"062-230-6312",
@@ -2073,7 +2087,7 @@
 "name":"AI데이터센터 구축을 위한 하중 안정성 보수 용역",
 "closeDt":"2027-01-06 11:30:00",
 "url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929335&bidPbancOrd=000",
-"how":"bfspec",
+"how":"api",
 "inPipeline":false,
 "foundOn":"2026-12-30"
 },
