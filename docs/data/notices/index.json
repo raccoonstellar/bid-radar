@@ -6839,6 +6839,25 @@
 "files": 0,
 "period": ""
 },
+"R26BK01931569-000": {
+"status": "ok",
+"checkedAt": "2026-12-31T23:56:38",
+"joint": "허용",
+"sub": "금지",
+"ratio": "90:10",
+"diff": false,
+"qual": "",
+"quant": "",
+"cutoff": "",
+"method": "협상",
+"rfp": 1,
+"submit": "방문",
+"big": "제한",
+"region": false,
+"perf": true,
+"files": 3,
+"period": "개요 / 1. 사업 개요 / ❍ 사 업 명 : 신라대학교 AI 기반 미래형 학습플랫폼(LXP) 전환 사업 / ❍ 사업기간 : 계약일 ~ 2027년 7월 30일 / 과업 일정 / 내용 / 대금 지급 / 비고 / 1단계 / 계약일로부터 30일"
+},
 "R26BK01762605-000": {
 "status": "ok",
 "checkedAt": "2026-10-08T23:47:41",

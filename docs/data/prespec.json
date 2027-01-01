@@ -306,42 +306,6 @@
 "sector":"민간(업종 미상)"
 },
 {
-"id":"R26BD00319768",
-"name":"(혁신) 신라대학교 AI 기반 미래형 학습플랫폼(LXP) 전환 사업(긴급)",
-"inst":"신라대학교",
-"order":"신라대학교",
-"amount":616000000,
-"rgst":"2026-12-24 13:42",
-"opnClse":"2026-12-29 23:59",
-"bidNos":[],
-"sw":"Y",
-"ofcl":"강성원",
-"tel":"051-999-5886",
-"dlvr":"2027-07-30 00:00",
-"dlvrDays":0,
-"div":"기술용역",
-"chg":"2026-12-24 13:43",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00319768",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00319768&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-}
-],
-"bucket":"OPEN",
-"reason":"긴급(경쟁 참여율 하락)",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-12-25",
-"bid":null,
-"instGroup":"교육",
-"instType":"대학·산학협력단",
-"sector":"교육"
-},
-{
 "id":"R26BD00311282",
 "name":"앵커사업 Local LLM 기반 구축 및 활용",
 "inst":"조선대학교",
@@ -477,12 +441,12 @@
 "position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
 "fetchedOn":"2026-12-22",
 "bid":{
-"id":"R26BK01920424-000",
+"id":"R26BK01920424-001",
 "no":"R26BK01920424",
-"ord":"000",
+"ord":"001",
 "name":"외국인 유학생 상담 AI 플랫폼 통합 데이터 인프라 확장 구축(대학원 학사 연계)",
 "closeDt":"2027-01-07 15:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920424&bidPbancOrd=000",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920424&bidPbancOrd=001",
 "how":"api",
 "inPipeline":false,
 "foundOn":"2026-12-25"
@@ -590,49 +554,6 @@
 "instGroup":"교육",
 "instType":"대학·산학협력단",
 "sector":"교육"
-},
-{
-"id":"R26BD00300986",
-"name":"레미콘 D-MES 구축 및 AX 품질정보 Platform 개발",
-"inst":"한국표준협회",
-"order":"한국표준협회",
-"amount":300000000,
-"rgst":"2026-11-16 15:52",
-"opnClse":"2026-11-21 23:59",
-"bidNos":[
-"R26BK01833281"
-],
-"sw":"N",
-"ofcl":"홍종은",
-"tel":"",
-"dlvr":"",
-"dlvrDays":150,
-"div":"일반용역",
-"chg":"2026-11-16 15:52",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00300986",
-"files":[],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":13,
-"keywords":[
-"AX"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-12-05",
-"bid":{
-"id":"R26BK01833281-000",
-"no":"R26BK01833281",
-"ord":"000",
-"name":"",
-"closeDt":"",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01833281&bidPbancOrd=000",
-"how":"api",
-"inPipeline":false,
-"foundOn":"2026-12-05"
-},
-"instGroup":"민간",
-"instType":"협회·조합",
-"sector":"기타"
 },
 {
 "id":"R26BD00301516",
@@ -1041,58 +962,6 @@
 "sector":"교육"
 },
 {
-"id":"R26BD00300891",
-"name":"「지역거점 AX 혁신 기술개발 사업」 AX 혁신 R&D센터 구축 설계 용역",
-"inst":"재단법인 대구디지털혁신진흥원(지역거점 AX혁신 기술개발 사업단)",
-"order":"재단법인 대구디지털혁신진흥원(지역거점 AX혁신 기술개발 사업단)",
-"amount":704000000,
-"rgst":"2026-11-16 14:44",
-"opnClse":"2026-11-19 23:59",
-"bidNos":[
-"R26BK01839783"
-],
-"sw":"N",
-"ofcl":"장지해",
-"tel":"053-219-3745",
-"dlvr":"",
-"dlvrDays":120,
-"div":"기술용역",
-"chg":"2026-11-16 14:44",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00300891",
-"files":[
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300891&fileType=BFDTL&fileSeq=1",
-"name":"사전규격 첨부 1"
-},
-{
-"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300891&fileType=BFDTL&fileSeq=2",
-"name":"사전규격 첨부 2"
-}
-],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":12,
-"keywords":[
-"AX"
-],
-"position":"단독 가능 — 실적요건 50% 기준이면 통과, 100%면 컨소 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-17",
-"bid":{
-"id":"R26BK01839783-000",
-"no":"R26BK01839783",
-"ord":"000",
-"name":"「지역거점 AX 혁신 기술개발 사업」 AX 혁신 R&D센터 구축 설계 용역",
-"closeDt":"2026-12-11 15:00:00",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839783&bidPbancOrd=000",
-"how":"api",
-"inPipeline":false,
-"foundOn":"2026-12-02"
-},
-"instGroup":"공공기관",
-"instType":"진흥원·재단·기타",
-"sector":"기타"
-},
-{
 "id":"R26BD00305349",
 "name":"AX 프라이버시 통합지원 운영",
 "inst":"한국인터넷진흥원",
@@ -1337,50 +1206,6 @@
 "instGroup":"교육",
 "instType":"대학·산학협력단",
 "sector":"교육"
-},
-{
-"id":"R26BD00300685",
-"name":"온디바이스 형태의 AI 의사결정체계 개발 실증 사업",
-"inst":"국방부 국군재정관리단",
-"order":"국방부 국군재정관리단",
-"amount":600000000,
-"rgst":"2026-11-16 10:56",
-"opnClse":"2026-11-18 00:00",
-"bidNos":[
-"R26BK01866360",
-"R26BK01851228"
-],
-"sw":"N",
-"ofcl":"",
-"tel":"",
-"dlvr":"",
-"dlvrDays":0,
-"div":"일반용역",
-"chg":"",
-"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00300685",
-"files":[],
-"bucket":"OPEN",
-"reason":"키워드 적합",
-"score":10,
-"keywords":[
-"AI"
-],
-"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
-"fetchedOn":"2026-11-17",
-"bid":{
-"id":"R26BK01851228-000",
-"no":"R26BK01851228",
-"ord":"000",
-"name":"",
-"closeDt":"",
-"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01851228&bidPbancOrd=000",
-"how":"api",
-"inPipeline":false,
-"foundOn":"2026-12-05"
-},
-"instGroup":"정부",
-"instType":"중앙행정기관",
-"sector":"국방·치안·안전"
 },
 {
 "id":"R26BD00301333",
@@ -2175,6 +2000,54 @@
 "how":"api",
 "inPipeline":false,
 "foundOn":"2026-12-30"
+},
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육"
+},
+{
+"id":"R26BD00319768",
+"name":"(혁신) 신라대학교 AI 기반 미래형 학습플랫폼(LXP) 전환 사업(긴급)",
+"inst":"신라대학교",
+"order":"신라대학교",
+"amount":616000000,
+"rgst":"2026-12-24 13:42",
+"opnClse":"2026-12-29 23:59",
+"bidNos":[
+"R26BK01931569"
+],
+"sw":"Y",
+"ofcl":"강성원",
+"tel":"051-999-5886",
+"dlvr":"2027-07-30 00:00",
+"dlvrDays":0,
+"div":"기술용역",
+"chg":"2026-12-24 13:43",
+"url":"https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00319768",
+"files":[
+{
+"url":"https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00319768&fileType=BFDTL&fileSeq=1",
+"name":"사전규격 첨부 1"
+}
+],
+"bucket":"OPEN",
+"reason":"긴급(경쟁 참여율 하락)",
+"score":10,
+"keywords":[
+"AI"
+],
+"position":"단독 · 공동수급 미기재 · 하도급 공고서 확인(SW사업 50% 상한·사전승인)",
+"fetchedOn":"2026-12-25",
+"bid":{
+"id":"R26BK01931569-000",
+"no":"R26BK01931569",
+"ord":"000",
+"name":"(혁신) 신라대학교 AI 기반 미래형 학습플랫폼(LXP) 전환 사업(긴급)",
+"closeDt":"2027-01-14 13:30:00",
+"url":"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931569&bidPbancOrd=000",
+"how":"api",
+"inPipeline":true,
+"foundOn":"2027-01-01"
 },
 "instGroup":"교육",
 "instType":"대학·산학협력단",

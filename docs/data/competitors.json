@@ -1,5 +1,59 @@
 [
 {
+"id":"R26BK01930537-000",
+"kind":"용역",
+"name":"2027년 이천시 청소년생활문화센터 행복 AI 스터디랩 운영 용역",
+"inst":"경기도 이천시",
+"winner":"주식회사 한국로컬에이아이창업랩",
+"amount":31500000,
+"budget":0,
+"rate":90.91,
+"rateEst":null,
+"bidders":1,
+"score":9,
+"bucket":"DROP",
+"fit":"소액(0.32억 < 1억)",
+"date":"2026-12-31",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"지자체",
+"instType":"기초 지자체",
+"sector":"행정·민원",
+"fetchedOn":"2027-01-01",
+"raw":{
+"bidwinnrNm":"주식회사 한국로컬에이아이창업랩",
+"sucsfbidAmt":"31500000",
+"sucsfbidRate":"90.909"
+}
+},
+{
+"id":"R26BK01930568-000",
+"kind":"용역",
+"name":"수능 통합관리시스템 챗봇 서비스 클라우드 기반 인프라 임차 운영",
+"inst":"한국교육과정평가원",
+"winner":"주식회사 클라비",
+"amount":88600000,
+"budget":0,
+"rate":100.0,
+"rateEst":null,
+"bidders":1,
+"score":15,
+"bucket":"DROP",
+"fit":"소액(0.89억 < 1억)",
+"date":"2026-12-31",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교육",
+"fetchedOn":"2027-01-01",
+"raw":{
+"bidwinnrNm":"주식회사 클라비",
+"sucsfbidAmt":"88600000",
+"sucsfbidRate":"100"
+}
+},
+{
 "id":"R26BK01927925-000",
 "kind":"용역",
 "name":"2027년 전북 AI 평가시스템, 디지털디딤돌반 및 디지털 역량강화 연수 위탁용역(수의시담)",
@@ -50,6 +104,32 @@
 "raw":{
 "bidwinnrNm":"(주)모빌씨앤씨",
 "sucsfbidAmt":"75000000"
+}
+},
+{
+"id":"R26BK01883199-000",
+"kind":"용역",
+"name":"한서대학교 특성화지방대학(글로컬대학사업) AI 기반 첨단실습실 공간 기획 및 시스템 구축 용역",
+"inst":"한서대학교 산학협력단",
+"winner":"신광씨앤티 주식회사",
+"amount":290000000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":2,
+"score":10,
+"bucket":"OPEN",
+"fit":"키워드 적합",
+"date":"2026-12-30",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2027-01-01",
+"raw":{
+"bidwinnrNm":"신광씨앤티 주식회사",
+"sucsfbidAmt":"290000000"
 }
 },
 {
@@ -266,6 +346,60 @@
 }
 },
 {
+"id":"R26BK01895265-001",
+"kind":"용역",
+"name":"예지보전 AI 학습 데이터 관리 시스템 구축 용역",
+"inst":"（재）한국섬유기계융합연구원",
+"winner":"(주)지오소프트",
+"amount":99000000,
+"budget":0,
+"rate":82.5,
+"rateEst":null,
+"bidders":2,
+"score":10,
+"bucket":"DROP",
+"fit":"소액(0.99억 < 1억)",
+"date":"2026-12-29",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"연구",
+"instType":"연구기관·과학기술원",
+"sector":"과학기술·ICT",
+"fetchedOn":"2027-01-01",
+"raw":{
+"bidwinnrNm":"(주)지오소프트",
+"sucsfbidAmt":"99000000",
+"sucsfbidRate":"82.5"
+}
+},
+{
+"id":"R26BK01908008-000",
+"kind":"물품",
+"name":"[경상국립대학교] AI연계 스튜디오 제작관리 플랫폼 구축(긴급)",
+"inst":"경상국립대학교",
+"winner":"주식회사 엠디케이",
+"amount":418000000,
+"budget":0,
+"rate":99.5,
+"rateEst":null,
+"bidders":3,
+"score":11,
+"bucket":"OPEN",
+"fit":"긴급(경쟁 참여율 하락)",
+"date":"2026-12-29",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2027-01-01",
+"raw":{
+"bidwinnrNm":"주식회사 엠디케이",
+"sucsfbidAmt":"418000000",
+"sucsfbidRate":"99.505"
+}
+},
+{
 "id":"R26BK01849452-000",
 "kind":"용역",
 "name":"DSU-AX 플랫품 구축 용역",
@@ -453,6 +587,32 @@
 }
 },
 {
+"id":"R26BK01887213-000",
+"kind":"용역",
+"name":"AI와 근무여건에 대한 실험조사_PA202602895",
+"inst":"서울대학교산학협력단",
+"winner":"주식회사 한국여론리서치",
+"amount":44000000,
+"budget":43636364,
+"rate":null,
+"rateEst":100.8,
+"bidders":4,
+"score":9,
+"bucket":"DROP",
+"fit":"소액(0.44억 < 1억)",
+"date":"2026-12-28",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2027-01-01",
+"raw":{
+"bidwinnrNm":"주식회사 한국여론리서치",
+"sucsfbidAmt":"44000000"
+}
+},
+{
 "id":"R26BK01845527-000",
 "kind":"용역",
 "name":"과학연구자 대상 AI운영환경(AI-OS) 시범 서비스 개발 용역",
@@ -636,6 +796,32 @@
 "raw":{
 "bidwinnrNm":"(주)근림종합건설",
 "sucsfbidAmt":"1495000000"
+}
+},
+{
+"id":"R26BK01881057-000",
+"kind":"용역",
+"name":"국립경국대학교 글로벌 AI 연구역량 강화 프로그램(QI) 운영 용역",
+"inst":"국립경국대학교",
+"winner":"주식회사 네오투어",
+"amount":79999900,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":2,
+"score":9,
+"bucket":"DROP",
+"fit":"소액(0.80억 < 1억)",
+"date":"2026-12-24",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2027-01-01",
+"raw":{
+"bidwinnrNm":"주식회사 네오투어",
+"sucsfbidAmt":"79999900"
 }
 },
 {
@@ -877,6 +1063,32 @@
 "raw":{
 "bidwinnrNm":"주식회사 어빌리티랩",
 "sucsfbidAmt":"126000000"
+}
+},
+{
+"id":"R26BK01883228-000",
+"kind":"용역",
+"name":"한림성심대학교 산학협력단 AI 스마트캠퍼스(VR) 시스템 구축",
+"inst":"한림성심대학교 산학협력단",
+"winner":"유에스브이알 스튜디오",
+"amount":21560000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":3,
+"score":10,
+"bucket":"DROP",
+"fit":"소액(0.22억 < 1억)",
+"date":"2026-12-22",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"교육",
+"instType":"대학·산학협력단",
+"sector":"교육",
+"fetchedOn":"2027-01-01",
+"raw":{
+"bidwinnrNm":"유에스브이알 스튜디오",
+"sucsfbidAmt":"21560000"
 }
 },
 {
@@ -1751,6 +1963,32 @@
 "raw":{
 "bidwinnrNm":"주식회사 심플랫폼",
 "sucsfbidAmt":"198000000"
+}
+},
+{
+"id":"R26BK01830825-000",
+"kind":"용역",
+"name":"방과후 AI 강사 인증·관리 기능 개발",
+"inst":"한국과학창의재단",
+"winner":"온넷소프트(주)",
+"amount":494000000,
+"budget":0,
+"rate":null,
+"rateEst":null,
+"bidders":7,
+"score":10,
+"bucket":"OPEN",
+"fit":"키워드 적합",
+"date":"2026-12-15",
+"result":"낙찰",
+"tag":"competitor",
+"instGroup":"공공기관",
+"instType":"진흥원·재단·기타",
+"sector":"교육",
+"fetchedOn":"2027-01-01",
+"raw":{
+"bidwinnrNm":"온넷소프트(주)",
+"sucsfbidAmt":"494000000"
 }
 },
 {
